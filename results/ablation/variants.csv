@@ -1,0 +1,6 @@
+variant,tau_dev,bal_acc_dev,dev_abstention_recall,dev_coverage,test_uar,test_coverage,test_bal_acc
+a_relevance_only,0.6004,0.8,0.8222,0.7778,0.2667,0.7222,0.7278
+b_term_coverage_only,0.8782,0.7556,0.7333,0.7778,0.2444,0.6667,0.7111
+c_coverage_only,0.8138,0.8667,0.8889,0.8444,0.1778,0.6667,0.7444
+d_coverage_consistency,0.7468,0.8778,0.8667,0.8889,0.1778,0.7,0.7611
+e_full_with_conflict,0.7468,0.8778,0.8667,0.8889,0.1778,0.7,0.7611

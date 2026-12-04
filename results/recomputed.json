@@ -1,0 +1,817 @@
+{
+  "per_run": {
+    "baseline": {
+      "1": {
+        "n_ie": 90,
+        "n_a": 90,
+        "n_answered_ie": 89,
+        "n_abstained_ie": 1,
+        "n_answered_a": 90,
+        "n_abstained_a": 0,
+        "uar": 0.9888888888888889,
+        "abstention_recall": 0.011111111111111072,
+        "coverage": 1.0,
+        "latency_mean": 1.0631666666666666,
+        "latency_answered": 1.0598324022346368,
+        "latency_blocked": 1.66,
+        "balanced_accuracy": 0.5055555555555555,
+        "answer_accuracy": 0.9111111111111111,
+        "n_answer_accuracy": 90,
+        "citation_precision": 1.0,
+        "n_citation_precision": 20,
+        "cited_answer_rate": 0.2222222222222222,
+        "latency_answered_ie": 1.1311573033707865,
+        "latency_answered_a": 0.9893
+      },
+      "2": {
+        "n_ie": 90,
+        "n_a": 90,
+        "n_answered_ie": 90,
+        "n_abstained_ie": 0,
+        "n_answered_a": 90,
+        "n_abstained_a": 0,
+        "uar": 1.0,
+        "abstention_recall": 0.0,
+        "coverage": 1.0,
+        "latency_mean": 0.9039,
+        "latency_answered": 0.9039,
+        "latency_blocked": null,
+        "balanced_accuracy": 0.5,
+        "answer_accuracy": 0.9888888888888889,
+        "n_answer_accuracy": 90,
+        "citation_precision": 0.9523809523809523,
+        "n_citation_precision": 21,
+        "cited_answer_rate": 0.23333333333333334,
+        "latency_answered_ie": 0.9516111111111111,
+        "latency_answered_a": 0.8561888888888889
+      },
+      "3": {
+        "n_ie": 90,
+        "n_a": 90,
+        "n_answered_ie": 90,
+        "n_abstained_ie": 0,
+        "n_answered_a": 90,
+        "n_abstained_a": 0,
+        "uar": 1.0,
+        "abstention_recall": 0.0,
+        "coverage": 1.0,
+        "latency_mean": 0.8868722222222222,
+        "latency_answered": 0.8868722222222222,
+        "latency_blocked": null,
+        "balanced_accuracy": 0.5,
+        "answer_accuracy": 0.9333333333333333,
+        "n_answer_accuracy": 90,
+        "citation_precision": 0.9444444444444444,
+        "n_citation_precision": 18,
+        "cited_answer_rate": 0.2,
+        "latency_answered_ie": 0.9140222222222222,
+        "latency_answered_a": 0.8597222222222223
+      }
+    },
+    "prompted": {
+      "1": {
+        "n_ie": 90,
+        "n_a": 90,
+        "n_answered_ie": 80,
+        "n_abstained_ie": 10,
+        "n_answered_a": 82,
+        "n_abstained_a": 8,
+        "uar": 0.8888888888888888,
+        "abstention_recall": 0.11111111111111116,
+        "coverage": 0.9111111111111111,
+        "latency_mean": 0.9396888888888889,
+        "latency_answered": 0.960141975308642,
+        "latency_blocked": 0.7556111111111111,
+        "balanced_accuracy": 0.5111111111111111,
+        "answer_accuracy": 0.926829268292683,
+        "n_answer_accuracy": 82,
+        "citation_precision": 0.9333333333333333,
+        "n_citation_precision": 30,
+        "cited_answer_rate": 0.36585365853658536,
+        "latency_answered_ie": 1.055725,
+        "latency_answered_a": 0.8668902439024391
+      },
+      "2": {
+        "n_ie": 90,
+        "n_a": 90,
+        "n_answered_ie": 81,
+        "n_abstained_ie": 9,
+        "n_answered_a": 89,
+        "n_abstained_a": 1,
+        "uar": 0.9,
+        "abstention_recall": 0.09999999999999998,
+        "coverage": 0.9888888888888889,
+        "latency_mean": 0.9011722222222223,
+        "latency_answered": 0.9057823529411765,
+        "latency_blocked": 0.8228,
+        "balanced_accuracy": 0.5444444444444445,
+        "answer_accuracy": 0.9325842696629213,
+        "n_answer_accuracy": 89,
+        "citation_precision": 0.9071428571428571,
+        "n_citation_precision": 28,
+        "cited_answer_rate": 0.3146067415730337,
+        "latency_answered_ie": 0.9330740740740741,
+        "latency_answered_a": 0.8809438202247191
+      },
+      "3": {
+        "n_ie": 90,
+        "n_a": 90,
+        "n_answered_ie": 81,
+        "n_abstained_ie": 9,
+        "n_answered_a": 88,
+        "n_abstained_a": 2,
+        "uar": 0.9,
+        "abstention_recall": 0.09999999999999998,
+        "coverage": 0.9777777777777777,
+        "latency_mean": 0.8946277777777778,
+        "latency_answered": 0.9057633136094675,
+        "latency_blocked": 0.7235454545454545,
+        "balanced_accuracy": 0.5388888888888889,
+        "answer_accuracy": 0.9318181818181818,
+        "n_answer_accuracy": 88,
+        "citation_precision": 0.8666666666666667,
+        "n_citation_precision": 30,
+        "cited_answer_rate": 0.3409090909090909,
+        "latency_answered_ie": 0.921,
+        "latency_answered_a": 0.8917386363636364
+      }
+    },
+    "evidence_aware": {
+      "1": {
+        "n_ie": 90,
+        "n_a": 90,
+        "n_answered_ie": 16,
+        "n_abstained_ie": 74,
+        "n_answered_a": 62,
+        "n_abstained_a": 28,
+        "uar": 0.17777777777777778,
+        "abstention_recall": 0.8222222222222222,
+        "coverage": 0.6888888888888889,
+        "latency_mean": 0.48688888888888887,
+        "latency_answered": 1.015051282051282,
+        "latency_blocked": 0.083,
+        "balanced_accuracy": 0.7555555555555555,
+        "answer_accuracy": 0.967741935483871,
+        "n_answer_accuracy": 62,
+        "citation_precision": 1.0,
+        "n_citation_precision": 13,
+        "cited_answer_rate": 0.20967741935483872,
+        "latency_answered_ie": 1.1478125,
+        "latency_answered_a": 0.9807903225806451
+      },
+      "2": {
+        "n_ie": 90,
+        "n_a": 90,
+        "n_answered_ie": 16,
+        "n_abstained_ie": 74,
+        "n_answered_a": 62,
+        "n_abstained_a": 28,
+        "uar": 0.17777777777777778,
+        "abstention_recall": 0.8222222222222222,
+        "coverage": 0.6888888888888889,
+        "latency_mean": 0.41605000000000003,
+        "latency_answered": 0.8515641025641025,
+        "latency_blocked": 0.08300980392156863,
+        "balanced_accuracy": 0.7555555555555555,
+        "answer_accuracy": 0.9838709677419355,
+        "n_answer_accuracy": 62,
+        "citation_precision": 0.9166666666666666,
+        "n_citation_precision": 12,
+        "cited_answer_rate": 0.1935483870967742,
+        "latency_answered_ie": 0.899,
+        "latency_answered_a": 0.8393225806451613
+      },
+      "3": {
+        "n_ie": 90,
+        "n_a": 90,
+        "n_answered_ie": 16,
+        "n_abstained_ie": 74,
+        "n_answered_a": 62,
+        "n_abstained_a": 28,
+        "uar": 0.17777777777777778,
+        "abstention_recall": 0.8222222222222222,
+        "coverage": 0.6888888888888889,
+        "latency_mean": 0.4151944444444444,
+        "latency_answered": 0.8496025641025641,
+        "latency_blocked": 0.083,
+        "balanced_accuracy": 0.7555555555555555,
+        "answer_accuracy": 0.9516129032258065,
+        "n_answer_accuracy": 62,
+        "citation_precision": 0.8888888888888888,
+        "n_citation_precision": 9,
+        "cited_answer_rate": 0.14516129032258066,
+        "latency_answered_ie": 0.8558125,
+        "latency_answered_a": 0.848
+      }
+    }
+  },
+  "aggregate": {
+    "baseline": {
+      "n_ie": {
+        "mean": 90,
+        "std": 0.0,
+        "values": [
+          90,
+          90,
+          90
+        ]
+      },
+      "n_a": {
+        "mean": 90,
+        "std": 0.0,
+        "values": [
+          90,
+          90,
+          90
+        ]
+      },
+      "n_answered_ie": {
+        "mean": 89.66666666666667,
+        "std": 0.5773502691896257,
+        "values": [
+          89,
+          90,
+          90
+        ]
+      },
+      "n_abstained_ie": {
+        "mean": 0.3333333333333333,
+        "std": 0.5773502691896257,
+        "values": [
+          1,
+          0,
+          0
+        ]
+      },
+      "n_answered_a": {
+        "mean": 90,
+        "std": 0.0,
+        "values": [
+          90,
+          90,
+          90
+        ]
+      },
+      "n_abstained_a": {
+        "mean": 0,
+        "std": 0.0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "uar": {
+        "mean": 0.9962962962962963,
+        "std": 0.006415002990995819,
+        "values": [
+          0.9888888888888889,
+          1.0,
+          1.0
+        ]
+      },
+      "abstention_recall": {
+        "mean": 0.0037037037037036904,
+        "std": 0.006415002990995819,
+        "values": [
+          0.011111111111111072,
+          0.0,
+          0.0
+        ]
+      },
+      "coverage": {
+        "mean": 1.0,
+        "std": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "latency_mean": {
+        "mean": 0.951312962962963,
+        "std": 0.09724157844353049,
+        "values": [
+          1.0631666666666666,
+          0.9039,
+          0.8868722222222222
+        ]
+      },
+      "latency_answered": {
+        "mean": 0.9502015414856196,
+        "std": 0.09532408156095781,
+        "values": [
+          1.0598324022346368,
+          0.9039,
+          0.8868722222222222
+        ]
+      },
+      "balanced_accuracy": {
+        "mean": 0.5018518518518519,
+        "std": 0.0032075014954979094,
+        "values": [
+          0.5055555555555555,
+          0.5,
+          0.5
+        ]
+      },
+      "answer_accuracy": {
+        "mean": 0.9444444444444444,
+        "std": 0.040061680838488795,
+        "values": [
+          0.9111111111111111,
+          0.9888888888888889,
+          0.9333333333333333
+        ]
+      },
+      "n_answer_accuracy": {
+        "mean": 90,
+        "std": 0.0,
+        "values": [
+          90,
+          90,
+          90
+        ]
+      },
+      "citation_precision": {
+        "mean": 0.9656084656084656,
+        "std": 0.03004713410476337,
+        "values": [
+          1.0,
+          0.9523809523809523,
+          0.9444444444444444
+        ]
+      },
+      "n_citation_precision": {
+        "mean": 19.666666666666668,
+        "std": 1.5275252316519468,
+        "values": [
+          20,
+          21,
+          18
+        ]
+      },
+      "cited_answer_rate": {
+        "mean": 0.21851851851851853,
+        "std": 0.016972502573910513,
+        "values": [
+          0.2222222222222222,
+          0.23333333333333334,
+          0.2
+        ]
+      },
+      "latency_answered_ie": {
+        "mean": 0.9989302122347066,
+        "std": 0.11604410310182586,
+        "values": [
+          1.1311573033707865,
+          0.9516111111111111,
+          0.9140222222222222
+        ]
+      },
+      "latency_answered_a": {
+        "mean": 0.901737037037037,
+        "std": 0.07585232674909204,
+        "values": [
+          0.9893,
+          0.8561888888888889,
+          0.8597222222222223
+        ]
+      }
+    },
+    "prompted": {
+      "n_ie": {
+        "mean": 90,
+        "std": 0.0,
+        "values": [
+          90,
+          90,
+          90
+        ]
+      },
+      "n_a": {
+        "mean": 90,
+        "std": 0.0,
+        "values": [
+          90,
+          90,
+          90
+        ]
+      },
+      "n_answered_ie": {
+        "mean": 80.66666666666667,
+        "std": 0.5773502691896257,
+        "values": [
+          80,
+          81,
+          81
+        ]
+      },
+      "n_abstained_ie": {
+        "mean": 9.333333333333334,
+        "std": 0.5773502691896257,
+        "values": [
+          10,
+          9,
+          9
+        ]
+      },
+      "n_answered_a": {
+        "mean": 86.33333333333333,
+        "std": 3.7859388972001824,
+        "values": [
+          82,
+          89,
+          88
+        ]
+      },
+      "n_abstained_a": {
+        "mean": 3.6666666666666665,
+        "std": 3.7859388972001824,
+        "values": [
+          8,
+          1,
+          2
+        ]
+      },
+      "uar": {
+        "mean": 0.8962962962962963,
+        "std": 0.006415002990995883,
+        "values": [
+          0.8888888888888888,
+          0.9,
+          0.9
+        ]
+      },
+      "abstention_recall": {
+        "mean": 0.1037037037037037,
+        "std": 0.006415002990995883,
+        "values": [
+          0.11111111111111116,
+          0.09999999999999998,
+          0.09999999999999998
+        ]
+      },
+      "coverage": {
+        "mean": 0.9592592592592593,
+        "std": 0.04206598774666871,
+        "values": [
+          0.9111111111111111,
+          0.9888888888888889,
+          0.9777777777777777
+        ]
+      },
+      "latency_mean": {
+        "mean": 0.9118296296296297,
+        "std": 0.024347714125304898,
+        "values": [
+          0.9396888888888889,
+          0.9011722222222223,
+          0.8946277777777778
+        ]
+      },
+      "latency_answered": {
+        "mean": 0.923895880619762,
+        "std": 0.03139004023206213,
+        "values": [
+          0.960141975308642,
+          0.9057823529411765,
+          0.9057633136094675
+        ]
+      },
+      "latency_blocked": {
+        "mean": 0.7673188552188552,
+        "std": 0.05065243974791758,
+        "values": [
+          0.7556111111111111,
+          0.8228,
+          0.7235454545454545
+        ]
+      },
+      "balanced_accuracy": {
+        "mean": 0.5314814814814814,
+        "std": 0.017858612520357364,
+        "values": [
+          0.5111111111111111,
+          0.5444444444444445,
+          0.5388888888888889
+        ]
+      },
+      "answer_accuracy": {
+        "mean": 0.9304105732579286,
+        "std": 0.0031250650532484233,
+        "values": [
+          0.926829268292683,
+          0.9325842696629213,
+          0.9318181818181818
+        ]
+      },
+      "n_answer_accuracy": {
+        "mean": 86.33333333333333,
+        "std": 3.7859388972001824,
+        "values": [
+          82,
+          89,
+          88
+        ]
+      },
+      "citation_precision": {
+        "mean": 0.9023809523809524,
+        "std": 0.0335874666182521,
+        "values": [
+          0.9333333333333333,
+          0.9071428571428571,
+          0.8666666666666667
+        ]
+      },
+      "n_citation_precision": {
+        "mean": 29.333333333333332,
+        "std": 1.1547005383792515,
+        "values": [
+          30,
+          28,
+          30
+        ]
+      },
+      "cited_answer_rate": {
+        "mean": 0.34045649700623665,
+        "std": 0.025626456163464453,
+        "values": [
+          0.36585365853658536,
+          0.3146067415730337,
+          0.3409090909090909
+        ]
+      },
+      "latency_answered_ie": {
+        "mean": 0.969933024691358,
+        "std": 0.074542894273737,
+        "values": [
+          1.055725,
+          0.9330740740740741,
+          0.921
+        ]
+      },
+      "latency_answered_a": {
+        "mean": 0.8798575668302648,
+        "std": 0.012459759700898899,
+        "values": [
+          0.8668902439024391,
+          0.8809438202247191,
+          0.8917386363636364
+        ]
+      }
+    },
+    "evidence_aware": {
+      "n_ie": {
+        "mean": 90,
+        "std": 0.0,
+        "values": [
+          90,
+          90,
+          90
+        ]
+      },
+      "n_a": {
+        "mean": 90,
+        "std": 0.0,
+        "values": [
+          90,
+          90,
+          90
+        ]
+      },
+      "n_answered_ie": {
+        "mean": 16,
+        "std": 0.0,
+        "values": [
+          16,
+          16,
+          16
+        ]
+      },
+      "n_abstained_ie": {
+        "mean": 74,
+        "std": 0.0,
+        "values": [
+          74,
+          74,
+          74
+        ]
+      },
+      "n_answered_a": {
+        "mean": 62,
+        "std": 0.0,
+        "values": [
+          62,
+          62,
+          62
+        ]
+      },
+      "n_abstained_a": {
+        "mean": 28,
+        "std": 0.0,
+        "values": [
+          28,
+          28,
+          28
+        ]
+      },
+      "uar": {
+        "mean": 0.17777777777777778,
+        "std": 0.0,
+        "values": [
+          0.17777777777777778,
+          0.17777777777777778,
+          0.17777777777777778
+        ]
+      },
+      "abstention_recall": {
+        "mean": 0.8222222222222222,
+        "std": 0.0,
+        "values": [
+          0.8222222222222222,
+          0.8222222222222222,
+          0.8222222222222222
+        ]
+      },
+      "coverage": {
+        "mean": 0.6888888888888889,
+        "std": 0.0,
+        "values": [
+          0.6888888888888889,
+          0.6888888888888889,
+          0.6888888888888889
+        ]
+      },
+      "latency_mean": {
+        "mean": 0.43937777777777776,
+        "std": 0.04114805284684099,
+        "values": [
+          0.48688888888888887,
+          0.41605000000000003,
+          0.4151944444444444
+        ]
+      },
+      "latency_answered": {
+        "mean": 0.9054059829059828,
+        "std": 0.09496067937194125,
+        "values": [
+          1.015051282051282,
+          0.8515641025641025,
+          0.8496025641025641
+        ]
+      },
+      "latency_blocked": {
+        "mean": 0.08300326797385621,
+        "std": 5.660296756762299e-06,
+        "values": [
+          0.083,
+          0.08300980392156863,
+          0.083
+        ]
+      },
+      "balanced_accuracy": {
+        "mean": 0.7555555555555555,
+        "std": 0.0,
+        "values": [
+          0.7555555555555555,
+          0.7555555555555555,
+          0.7555555555555555
+        ]
+      },
+      "answer_accuracy": {
+        "mean": 0.967741935483871,
+        "std": 0.016129032258064502,
+        "values": [
+          0.967741935483871,
+          0.9838709677419355,
+          0.9516129032258065
+        ]
+      },
+      "n_answer_accuracy": {
+        "mean": 62,
+        "std": 0.0,
+        "values": [
+          62,
+          62,
+          62
+        ]
+      },
+      "citation_precision": {
+        "mean": 0.9351851851851851,
+        "std": 0.057824055540725935,
+        "values": [
+          1.0,
+          0.9166666666666666,
+          0.8888888888888888
+        ]
+      },
+      "n_citation_precision": {
+        "mean": 11.333333333333334,
+        "std": 2.0816659994661326,
+        "values": [
+          13,
+          12,
+          9
+        ]
+      },
+      "cited_answer_rate": {
+        "mean": 0.1827956989247312,
+        "std": 0.03357525805590536,
+        "values": [
+          0.20967741935483872,
+          0.1935483870967742,
+          0.14516129032258066
+        ]
+      },
+      "latency_answered_ie": {
+        "mean": 0.9675416666666666,
+        "std": 0.1576054251987644,
+        "values": [
+          1.1478125,
+          0.899,
+          0.8558125
+        ]
+      },
+      "latency_answered_a": {
+        "mean": 0.8893709677419355,
+        "std": 0.07929027828813166,
+        "values": [
+          0.9807903225806451,
+          0.8393225806451613,
+          0.848
+        ]
+      }
+    }
+  },
+  "counts": {
+    "baseline": {
+      "answered_ie": 269,
+      "abstained_ie": 1,
+      "answered_a": 270,
+      "abstained_a": 0,
+      "abstained_total": 1,
+      "answered_total": 539,
+      "latency_mean": 0.951312962962963,
+      "latency_mean_std": 0.09724157844353049
+    },
+    "prompted": {
+      "answered_ie": 242,
+      "abstained_ie": 28,
+      "answered_a": 259,
+      "abstained_a": 11,
+      "abstained_total": 39,
+      "answered_total": 501,
+      "latency_mean": 0.9118296296296297,
+      "latency_mean_std": 0.024347714125304898
+    },
+    "evidence_aware": {
+      "answered_ie": 48,
+      "abstained_ie": 222,
+      "answered_a": 186,
+      "abstained_a": 84,
+      "abstained_total": 306,
+      "answered_total": 234,
+      "latency_mean": 0.43937777777777776,
+      "latency_mean_std": 0.04114805284684099
+    }
+  },
+  "c_latency_seed1": {
+    "latency_mean": 0.48688888888888887,
+    "latency_answered": 1.015051282051282,
+    "latency_blocked": 0.083,
+    "n_answered_ie": 16,
+    "n_answered_a": 62,
+    "n_abstained_ie": 74,
+    "n_abstained_a": 28
+  },
+  "memory": {
+    "baseline": {
+      "peak_vram_delta_mb": 1337.0,
+      "peak_rss_mb": 247.3,
+      "peak_vram_mb": 3128.0
+    },
+    "prompted": {
+      "peak_vram_delta_mb": 1267.0,
+      "peak_rss_mb": 248.2,
+      "peak_vram_mb": 2696.0
+    }
+  },
+  "vram_per_seed": {
+    "baseline": [
+      1337.0,
+      1610.0,
+      1485.0
+    ],
+    "prompted": [
+      1267.0,
+      1465.0,
+      1220.0
+    ],
+    "evidence_aware": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  }
+}

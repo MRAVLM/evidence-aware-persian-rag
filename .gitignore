@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+*.env.local
+*.env.prod
+*.env.secret
+
+# PDF generation logs
+*.log
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+
+# Backup files
+_backup_*
+
+# Temp files
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+
+# Generated PDFs (these are the final deliverables, but we might want to track them)
+# paper_en.pdf
+# paper_fa.pdf
+# paper_bilingual.pdf
+
+# Tectonic cache
+tectonic-cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

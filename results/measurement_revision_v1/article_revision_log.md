@@ -4,8 +4,8 @@ Article and figure changed only after the new tables existed in this folder. Eve
 number below is read from a file in `results/`, never typed from memory.
 
 Build: `paper/paper_en_ieee.tex` → `paper/paper_en_ieee.pdf`
-`md5 508a2bbc86fceccc0303a64c3aec79bb`, 171271-byte PDF, **6 pages**, tectonic rc=0,
-text sha256 `69435c72cd7c4c55e01a2aea57ac45bff84d4dbe8e2ee14f0fd2d322942eb178` (pdftotext -enc UTF-8).
+`md5 9e784fe10b686935b1287e3909a45200`, 171272-byte PDF, **6 pages**, tectonic rc=0,
+text sha256 `f2e066036b5f660f9d224f0b71024a7ffeece85f62da80d8281025b6bb2f05cb` (pdftotext -enc UTF-8).
 The PDF md5 changes whenever the file is rebuilt, because xdvipdfmx embeds the creation date
 and /ID; the text hash is the stable identity of the content.
 0 overfull boxes, 0 missing characters, Amiri-Regular 31 glyphs (the one Persian
@@ -140,5 +140,5 @@ To keep the six pages, three redundant clauses went: the pooling phrase repeated
 Table V caption, the GiB/MiB duplication in the conclusion (1477 MiB stays), and the VRAM
 sentence in V-F kept its numbers while losing its second pointer at Table VI. Rebuild:
 6 pages, 0 overfull boxes, 0 missing characters, md5
-`508a2bbc86fceccc0303a64c3aec79bb`, text sha256
-`69435c72cd7c4c55e01a2aea57ac45bff84d4dbe8e2ee14f0fd2d322942eb178`.
+`9e784fe10b686935b1287e3909a45200`, text sha256
+`f2e066036b5f660f9d224f0b71024a7ffeece85f62da80d8281025b6bb2f05cb`.

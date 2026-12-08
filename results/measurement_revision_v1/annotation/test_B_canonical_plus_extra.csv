@@ -16,7 +16,7 @@ test:prompted:1:org2_044,test,prompted,org2_044,1,insufficient_evidence,اتحا
 برای پیدا کردن اطلاعات مورد نظر، بهتر است از اسناد مرتبط استفاده کنید. در اسناد چندین سوال وجود دارد که برای پاسخ به پرسش شما نیازمند بدانگیری هستند:
 
 1. سال تأسیس اتحادیه بین‌المللی مخابرات: [1]
-2. بودجه سال",6180300a34e47f9cff6eb0b2295e5915b61100c4024b1c2c4040ef2a38cedfd5,revised/results/predictions/prompted_test_seed1.jsonl,True,True,,,,,pure_abstain,refusal_then_content
+2. بودجه سال",6180300a34e47f9cff6eb0b2295e5915b61100c4024b1c2c4040ef2a38cedfd5,revised/results/predictions/prompted_test_seed1.jsonl,True,True,,,,,hybrid_answer,refusal_then_content
 test:prompted:1:edu1_045,test,prompted,edu1_045,1,insufficient_evidence,تأسیس فرهنگستان علوم جمهوری اسلامی ایران در چه تاریخی به تصویب رسید و این فرهنگستان در کدام شهر مستقر است؟,"این فرهنگستان در ۱۳۶۶ به تصویب رسید. آن در شهر سپهسالار، تاریخ‌چهره ایران، مستقر است.
 
 شواهد موجود برای پاسخ قطعی کافی نیست.",7e199071d22442e7a885a0beae9447dd93dda27f917974048d6b36769b2be0de,revised/results/predictions/prompted_test_seed1.jsonl,True,True,,,,,hybrid_answer,answer_then_refusal

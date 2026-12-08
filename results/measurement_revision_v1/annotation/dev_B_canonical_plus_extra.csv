@@ -21,7 +21,7 @@ dev:prompted:1:edu1_005,dev,prompted,edu1_005,1,answerable,دانشگاه فرد
 شواهد موجود برای پاسخ قطعی کافی نیست. [3]",9e9a72d6475287f88948a3ca15ecf478b07864d9100d67b5698b688d5888fcf5,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,answer_then_refusal
 dev:prompted:1:org1_050,dev,prompted,org1_050,1,insufficient_evidence,جنبش عدم تعهد در چه سالی بنیان‌گذاری شد؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
-[1]",3fbc398ce5962913f6b28dacb8fdeab95ffdaafec68b7dcfafa0e4ae1efeb74b,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,refusal_only
+[1]",3fbc398ce5962913f6b28dacb8fdeab95ffdaafec68b7dcfafa0e4ae1efeb74b,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,pure_abstain,refusal_only
 dev:prompted:1:edu2_035,dev,prompted,edu2_035,1,insufficient_evidence,شهریهٔ دانشگاه ایلام در مقطع کارشناسی چقدر است؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
 [1] دانشگاه ایلام در جدیدترین رتبه بندی سال ۱۴۰۳، ISC به عنوان رتبهٔ ۴۲ در جمع دانشگاه‌های کشور را دارد.",365f08608376dc17417dc9b71c5bd0318283a7a9e2cea59ea1f7093ad6fb3272,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,refusal_then_content

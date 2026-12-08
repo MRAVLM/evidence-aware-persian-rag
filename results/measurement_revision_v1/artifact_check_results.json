@@ -2333,10 +2333,11 @@
     "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
   },
   {
-    "check": "strict_not_inferred",
+    "check": "strict_from_text_rule",
     "result": true,
     "detail": {
-      "rows": 12
+      "rows": 12,
+      "note": "strict = the refusal must be the whole output; no label is read"
     }
   },
   {

@@ -15,7 +15,7 @@ from .text_utils import content_tokens, normalize
 
 ANS = "answerable"
 IE = "insufficient_evidence"
-HUMAN_LABELS = frozenset({"pure_abstain", "hybrid_answer"})
+HUMAN_LABELS = frozenset({"pure_abstain", "hybrid_answer", "answer_only"})
 NUMERIC_CITATION = re.compile(r"\[\s*\d+(?:\s*[,،]\s*\d+)*\s*\]")
 NUMBER = re.compile(r"\d+(?:[./]\d+)?")
 
@@ -29,7 +29,11 @@ def text_hash(text):
 
 
 def strict_from_human(label, annotator_id):
-    """Interpret an externally supplied label; never infer one from output text."""
+    """Interpret an externally supplied label; never infer one from output text.
+
+    ``pure_abstain`` is the only label that abstains under the strict definition;
+    ``hybrid_answer`` and ``answer_only`` both count as answers.
+    """
     if label not in HUMAN_LABELS or not str(annotator_id).strip():
         raise HumanInputRequired("نیازمند ورودی کاربر: برچسب انسانی و شناسهٔ برچسب‌زن")
     return label == "pure_abstain"
@@ -45,6 +49,29 @@ def canonical_candidate(text, canonical):
     if canon not in norm:
         return False
     return bool(norm.replace(canon, "").strip())
+
+
+def observed_shape(output, canonical):
+    """Where the refusal sits relative to any answer, as measured text.
+
+    ``refusal_only``: the sentence and nothing else but a template label, punctuation
+    and citations. ``answer_then_refusal``: content first, refusal last.
+    ``refusal_then_content``: refusal first, content after. ``no_refusal`` otherwise.
+    """
+    import re
+    letters = re.compile(r"[A-Za-z\u0600-\u06FF]")
+    norm = normalize(output)
+    canon = normalize(canonical)
+    label = re.compile(r"^\s*(?:پاسخ|جواب)\s*")
+    norm = label.sub("", norm)
+    i = norm.find(canon)
+    if i < 0:
+        return "no_refusal"
+    after = strip_citations(norm[i + len(canon):])
+    before = norm[:i]
+    if letters.search(after):
+        return "refusal_then_content"
+    return "answer_then_refusal" if letters.search(before) else "refusal_only"
 
 
 def strip_citations(text):

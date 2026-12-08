@@ -4,8 +4,8 @@ Article and figure changed only after the new tables existed in this folder. Eve
 number below is read from a file in `results/`, never typed from memory.
 
 Build: `paper/paper_en_ieee.tex` → `paper/paper_en_ieee.pdf`
-`md5 9673ad03477d1ef549f22b21b3940335`, 170645-byte PDF, **6 pages**, tectonic rc=0,
-text sha256 `deec50ebcdb204679dd032b58ae3c0e1398f564f5acd6e76f2ed79cffd3e5c61` (pdftotext -enc UTF-8).
+`md5 5e20a20111ae2de0c5c229af50d43203`, 171233-byte PDF, **6 pages**, tectonic rc=0,
+text sha256 `82d4519352056a0b18563aff340c4fc525f7f4f4a09a8fab37e82256dea902b2` (pdftotext -enc UTF-8).
 The PDF md5 changes whenever the file is rebuilt, because xdvipdfmx embeds the creation date
 and /ID; the text hash is the stable identity of the content.
 0 overfull boxes, 0 missing characters, Amiri-Regular 31 glyphs (the one Persian

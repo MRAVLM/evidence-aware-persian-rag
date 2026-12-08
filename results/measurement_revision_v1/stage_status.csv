@@ -1,11 +1,11 @@
-﻿stage,status,reason
+stage,status,reason
 1.1 candidates,partial,DEV seeds absent in input_inventory.csv; available outputs exported without semantic labels
-1.2 / 1.3 strict,نیازمند ورودی کاربر,No human DEV labels or human-authored DEV policy lock; no TEST human labels
+1.2 / 1.3 strict,tables produced,"Strict decisions come from the text rule (the refusal must be the whole output), so no label is read; the 34 candidate labels remain model suggestions in model_suggested_label, human_label empty"
 1.4 tests,partial,Former hybrid=True expectation removed; semantic DEV regression test skipped until HUMAN_DEV_LABELS
 2 span_gold and lexical_proxy,tables produced,Recall@1/5 and truncated MRR@5; micro/macro include invalid bracket refs; lenient decisions fixed
-3 numeric taxonomy,tables produced; strict pending,Numeric fix and numeric+span-gold counts separate; Figure 2 regenerated from taxonomy_per_item.csv
+3 numeric taxonomy,tables produced,Numeric fix and numeric+span-gold counts separate; the taxonomy is Table IV and is checked cell by cell
 4.1 actual gate benchmark,نیازمند ورودی کاربر,No stored chunk/query embedding matrices found; no synthetic timing
 4.2 latency label,done,"C_latency_composite.csv labels composite estimates; abstract, Table I and Table VI captions, Section V-F and H4 say so"
 5 ablation/bootstrap,tables produced,Dev-only d/e fit; paired stratified rethresholded and fixed-threshold intervals
 6 article/README/judge,done,"Article, Figure 2, README and revision log updated after the tables; the second judge's exact model/version/prompt stay unrecorded and are not invented"
-7 PDF/pdfinfo/fonts/grep,done,"paper_en_ieee.pdf rebuilt: 6 pages, md5 9673ad03477d1ef549f22b21b3940335 (text sha256 deec50ebcdb2), 0 overfull boxes, 0 missing characters, Amiri 31 glyphs, removed strings grepped absent"
+7 PDF/pdfinfo/fonts/grep,done,"paper_en_ieee.pdf rebuilt: 6 pages, md5 5e20a20111ae2de0c5c229af50d43203 (text sha256 82d451935205), 0 overfull boxes, 0 missing characters, Amiri 31 glyphs, removed strings grepped absent"

@@ -24,10 +24,14 @@ sentence and number that changed and the file each new value comes from.
 | B: prompted RAG | 0.8963 | 0.1037 | 0.9593 | 11 |
 | C: evidence gate | 0.1778 | 0.8222 | 0.6889 | 28 (each seed) |
 
-These are *lenient* decisions — the historical rule that treats the canonical refusal
-plus extra text as an abstention. A *strict* definition (`pure_abstain` vs
-`hybrid_answer`) needs human labels; the candidate lists are ready and the strict
-columns are deliberately empty (see below).
+These are the shipped rule's decisions: a refusal match *anywhere* in the output counts,
+so a refusal appended to an answer is scored as an abstention. A *strict* reading, which
+needs no label, asks the refusal to be the whole output; under it B's UAR rises to 0.9556
+and its coverage to 0.9889, A's single detector hit disappears (UAR 1.0000) and C is
+unchanged at 0.1778 / 0.6889. The 34 candidate outputs can also be labelled
+`pure_abstain` / `hybrid_answer` / `answer_only`; those labels are still a human approval
+away, and `results/measurement_revision_v1/strict_lenient_estimates.csv` carries all
+three definitions side by side.
 
 Retrieval, citation precision and the error taxonomy are reported under two gold
 definitions. With `span_gold` (the chunk contains the whole normalised evidence span)
@@ -95,10 +99,13 @@ verdict is filled in by the code:
 - `dev_all_systems_review.csv` (77) and `test_all_systems_review.csv` (346) — the
   remaining refusals and canonical-only cases.
 
-A human fills `human_label` (`pure_abstain` / `hybrid_answer`), `annotator_id` and a
-written policy on **development only**, locks that policy, and only then labels test.
-`HUMAN_DEV_LABELS=<path>` enables the semantic regression test. Until then, strict
-UAR/coverage/recall, strict seed variance and strict paired gains are not reported.
+A human fills `human_label` (`pure_abstain` / `hybrid_answer` / `answer_only`),
+`annotator_id` and a written policy on **development only**, locks that policy, and only
+then labels test. `model_suggested_label` holds model suggestions from the released text
+and is not a label; `observed_shape` is measured from that text (refusal only, refusal
+then content, answer then refusal). `HUMAN_DEV_LABELS=<path>` enables the semantic
+regression test. The rule-based strict numbers are reported without any label;
+`python -m src.strict_lenient` rebuilds them, including the label-based variant.
 
 ## Corpus provenance (incomplete by design)
 

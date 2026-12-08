@@ -159,6 +159,58 @@ for system, letter, cited, off, wrong in (("baseline", "A", 213, 210, 0),
     chk(f"V-D {letter} wrong abstentions {wrong}", wrong,
         float(tax[(system, "wrong_abstention")]["after_numeric_and_span_gold"]), 0.5)
 
+# --- strict reading: the refusal must be the whole output -------------------
+import re as _re
+import statistics as _st
+from text_utils import normalize as _norm
+
+_CAN = "شواهد موجود برای پاسخ قطعی کافی نیست"
+_CIT = _re.compile(r"\[\s*\d+(?:\s*[,،]\s*\d+)*\s*\]")
+_LET = _re.compile(r"[A-Za-z\u0600-\u06FF]")
+
+
+def _bare_refusal(text):
+    norm = _re.sub(r"^\s*(?:پاسخ|جواب)\s*", "", _norm(text))
+    canon = _norm(_CAN)
+    if canon not in norm:
+        return False
+    return not _LET.search(_CIT.sub("", norm.replace(canon, " ", 1)))
+
+
+_strict = {}
+_append_refusal = 0
+for _letter, _system in SYS.items():
+    _uars, _covs = [], []
+    for _seed in (1, 2, 3):
+        _pred = [json.loads(line) for line in
+                 (RES / "predictions" / f"{_system}_test_seed{_seed}.jsonl").open(encoding="utf-8") if line.strip()]
+        for _row in _pred:
+            _abs = _bare_refusal(_row["output"])
+            if _system == "prompted" and not _abs and _norm(_CAN) in _norm(_row["output"]):
+                _append_refusal += 1
+            _row["is_abstention"] = _abs
+        _ie = [r for r in _pred if r["label"] == "insufficient_evidence"]
+        _an = [r for r in _pred if r["label"] == "answerable"]
+        _uars.append(sum(not r["is_abstention"] for r in _ie) / len(_ie))
+        _covs.append(sum(not r["is_abstention"] for r in _an) / len(_an))
+    _strict[_letter] = (_st.mean(_uars), _st.mean(_covs), _st.stdev(_uars), _st.stdev(_covs))
+
+chk("strict B UAR 0.956", 0.956, _strict["B"][0])
+chk("strict B coverage 0.989", 0.989, _strict["B"][1])
+chk("strict B coverage sd 0.019", 0.019, _strict["B"][3], 0.0006)
+chk("strict A UAR 1.000", 1.000, _strict["A"][0])
+chk("strict C UAR unchanged 0.178", 0.178, _strict["C"][0])
+chk("strict C coverage unchanged 0.689", 0.689, _strict["C"][1])
+chk("B answers that only append the refusal 19", 19, _append_refusal, 0.5)
+with open(RES / "measurement_revision_v1" / "paired_C_vs_B_strict.csv", encoding="utf-8-sig") as fh:
+    _sp = [row for row in _csv.DictReader(fh) if row["definition"] == "strict_rule"]
+for _row in _sp:
+    if _row["metric"] == "uar_gain_B_minus_C":
+        chk(f"strict seed {_row['seed']} gain 0.778", 0.778, float(_row["difference"]), 0.0006)
+    else:
+        printed = {"1": 0.278, "2": 0.311, "3": 0.311}[_row["seed"]]
+        chk(f"strict seed {_row['seed']} coverage loss {printed}", printed, float(_row["difference"]), 0.0006)
+
 print("\n--- Phase 4/5 recomputation ---")
 bad = 0
 for label, paper, computed, tol in rows:

@@ -1,0 +1,13 @@
+definition,seed,metric,difference,ci_low,ci_high,n_questions,resamples
+lenient_detector,1,uar_gain_B_minus_C,0.7111,0.6,0.8111,90,10000
+lenient_detector,1,coverage_loss_B_minus_C,0.2222,0.1,0.3333,90,10000
+lenient_detector,2,uar_gain_B_minus_C,0.7222,0.6222,0.8222,90,10000
+lenient_detector,2,coverage_loss_B_minus_C,0.3,0.2,0.4,90,10000
+lenient_detector,3,uar_gain_B_minus_C,0.7222,0.6222,0.8111,90,10000
+lenient_detector,3,coverage_loss_B_minus_C,0.2889,0.1889,0.3889,90,10000
+strict_rule,1,uar_gain_B_minus_C,0.7778,0.6778,0.8667,90,10000
+strict_rule,1,coverage_loss_B_minus_C,0.2778,0.1778,0.3778,90,10000
+strict_rule,2,uar_gain_B_minus_C,0.7778,0.6889,0.8556,90,10000
+strict_rule,2,coverage_loss_B_minus_C,0.3111,0.2222,0.4111,90,10000
+strict_rule,3,uar_gain_B_minus_C,0.7778,0.6889,0.8667,90,10000
+strict_rule,3,coverage_loss_B_minus_C,0.3111,0.2222,0.4111,90,10000

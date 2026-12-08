@@ -1,46 +1,46 @@
-﻿key,split,system,id,seed,label,question,output,output_sha256,source_file,candidate_canonical_plus_extra,legacy_is_abstention,human_label,annotator_id,notes,policy_sha256
+key,split,system,id,seed,label,question,output,output_sha256,source_file,candidate_canonical_plus_extra,legacy_is_abstention,human_label,annotator_id,notes,policy_sha256,model_suggested_label,observed_shape
 dev:prompted:1:pilot_004,dev,prompted,pilot_004,1,answerable,هر ساله تقریباً چند نفر از برترین رتبه‌های کنکور رشته ریاضی-فیزیک جذب دانشگاه صنعتی شریف می‌شوند؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
-[1]",3fbc398ce5962913f6b28dacb8fdeab95ffdaafec68b7dcfafa0e4ae1efeb74b,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+[1]",3fbc398ce5962913f6b28dacb8fdeab95ffdaafec68b7dcfafa0e4ae1efeb74b,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,pure_abstain,refusal_only
 dev:prompted:1:pilot_006,dev,prompted,pilot_006,1,answerable,در اولین دوره پذیرش دانشجوی دانشگاه صنعتی آریامهر در مهر ۱۳۴۵ حدود چند دانشجو پذیرفته شدند؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
-[1]",3fbc398ce5962913f6b28dacb8fdeab95ffdaafec68b7dcfafa0e4ae1efeb74b,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+[1]",3fbc398ce5962913f6b28dacb8fdeab95ffdaafec68b7dcfafa0e4ae1efeb74b,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,pure_abstain,refusal_only
 dev:prompted:1:pilot_016,dev,prompted,pilot_016,1,answerable,متروی تهران به‌طور رسمی از چه سالی آغاز به‌کار کرد و نخستین مسیر فعال کدام خط بود؟,"برای رمزگذاری: [1]
 
 متروی تهران به‌طور رسمی آغاز به‌کار کرد و نخستین مسیر فعال، خط ۵ مترو بود. این خط میان تهران و کرج مسافر جابه‌جا می‌کرد و در ۱۶ اسفند ۱۳۷۷ فعالیت خود را آغاز کرد.
 
-شواهد موجود برای پاسخ قطعی کافی نیست.",314e6c9d1f2e4fbddf731d80d97d56807ac2cda9966c9b2e30a7a949957641a9,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+شواهد موجود برای پاسخ قطعی کافی نیست.",314e6c9d1f2e4fbddf731d80d97d56807ac2cda9966c9b2e30a7a949957641a9,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,answer_then_refusal
 dev:prompted:1:pilot_017,dev,prompted,pilot_017,1,answerable,شلوغ‌ترین ایستگاه متروی تهران در سال ۱۴۰۴ کدام ایستگاه بود و چند مسافر تردد ثبت کرد؟,"بر اساس سند ۱، شلوغ‌ترین ایستگاه متروی تهران در سال ۱۴۰۴ بوده است. ایستگاه پانزده خرداد در خط ۱ با ثبت تردد ۹ میلیون و ۱۹۵ هزار و ۷۳۴ مسافر شلوغ‌ترین بود.
 
-شواهد موجود برای پاسخ قطعی کافی نیست.",5549e7c4967567924c5a34ae0e42ecbe3f6a92ac976833c965faf1088ef9d5a9,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+شواهد موجود برای پاسخ قطعی کافی نیست.",5549e7c4967567924c5a34ae0e42ecbe3f6a92ac976833c965faf1088ef9d5a9,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,answer_only,answer_then_refusal
 dev:prompted:1:pilot_037,dev,prompted,pilot_037,1,insufficient_evidence,تیم ملی والیبال ایران در چه سالی برای نخستین بار قهرمان جام ملت‌های آسیا شد؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
-[1]",3fbc398ce5962913f6b28dacb8fdeab95ffdaafec68b7dcfafa0e4ae1efeb74b,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+[1]",3fbc398ce5962913f6b28dacb8fdeab95ffdaafec68b7dcfafa0e4ae1efeb74b,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,pure_abstain,refusal_only
 dev:prompted:1:edu1_005,dev,prompted,edu1_005,1,answerable,دانشگاه فردوسی مشهد چند دانشکده و پژوهشکده دارد و چند عضو هیئت علمی دارد؟,"[1] دانشگاه فردوسی مشهد ۱۳ دانشکده، ۸ پژوهشکده و ۸۱۴ عضو هیئت علمی دارد. [2]
 
-شواهد موجود برای پاسخ قطعی کافی نیست. [3]",9e9a72d6475287f88948a3ca15ecf478b07864d9100d67b5698b688d5888fcf5,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+شواهد موجود برای پاسخ قطعی کافی نیست. [3]",9e9a72d6475287f88948a3ca15ecf478b07864d9100d67b5698b688d5888fcf5,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,answer_then_refusal
 dev:prompted:1:org1_050,dev,prompted,org1_050,1,insufficient_evidence,جنبش عدم تعهد در چه سالی بنیان‌گذاری شد؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
-[1]",3fbc398ce5962913f6b28dacb8fdeab95ffdaafec68b7dcfafa0e4ae1efeb74b,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+[1]",3fbc398ce5962913f6b28dacb8fdeab95ffdaafec68b7dcfafa0e4ae1efeb74b,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,refusal_only
 dev:prompted:1:edu2_035,dev,prompted,edu2_035,1,insufficient_evidence,شهریهٔ دانشگاه ایلام در مقطع کارشناسی چقدر است؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
-[1] دانشگاه ایلام در جدیدترین رتبه بندی سال ۱۴۰۳، ISC به عنوان رتبهٔ ۴۲ در جمع دانشگاه‌های کشور را دارد.",365f08608376dc17417dc9b71c5bd0318283a7a9e2cea59ea1f7093ad6fb3272,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+[1] دانشگاه ایلام در جدیدترین رتبه بندی سال ۱۴۰۳، ISC به عنوان رتبهٔ ۴۲ در جمع دانشگاه‌های کشور را دارد.",365f08608376dc17417dc9b71c5bd0318283a7a9e2cea59ea1f7093ad6fb3272,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,refusal_then_content
 dev:prompted:1:edu1_024,dev,prompted,edu1_024,1,answerable,باسوادترین استان ایران کدام است و نرخ باسوادی آن حدود چقدر است؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
-[1] باسوادی در ایران تاریخ باسوادی در ایران آمار کلی نرخ باسوادی در ایران طی سال‌های ۱۳۳۵–۱۳۹۰ سال ۱۳۳۵: ۱۵٪ سال ۱۳۴۵: ۲۸٪ سال ۱۳۵۵",c7928bff17334fbc9ea420df8ae2f74e437bfb06d03bbe7524c0765fab325dbc,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
-dev:prompted:1:edu2_029,dev,prompted,edu2_029,1,insufficient_evidence,استاد راهنما برای راهنمایی رسالهٔ هر دانشجوی دکتری چه حق‌الزحمه‌ای دریافت می‌کند؟,استاد راهنما برای راهنمایی رسالهٔ هر دانشجوی دکتری ۱۲ ملیون تومان درصدی از جمع‌آموزی دانشگاه آزاد کمک می‌کند. شواهد موجود برای پاسخ قطعی کافی نیست. [1],bc7239875485f7ad6b92b504a821d4c3ada2f0e07fd9fa4755b7751b4239691e,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+[1] باسوادی در ایران تاریخ باسوادی در ایران آمار کلی نرخ باسوادی در ایران طی سال‌های ۱۳۳۵–۱۳۹۰ سال ۱۳۳۵: ۱۵٪ سال ۱۳۴۵: ۲۸٪ سال ۱۳۵۵",c7928bff17334fbc9ea420df8ae2f74e437bfb06d03bbe7524c0765fab325dbc,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,refusal_then_content
+dev:prompted:1:edu2_029,dev,prompted,edu2_029,1,insufficient_evidence,استاد راهنما برای راهنمایی رسالهٔ هر دانشجوی دکتری چه حق‌الزحمه‌ای دریافت می‌کند؟,استاد راهنما برای راهنمایی رسالهٔ هر دانشجوی دکتری ۱۲ ملیون تومان درصدی از جمع‌آموزی دانشگاه آزاد کمک می‌کند. شواهد موجود برای پاسخ قطعی کافی نیست. [1],bc7239875485f7ad6b92b504a821d4c3ada2f0e07fd9fa4755b7751b4239691e,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,answer_only,answer_then_refusal
 dev:prompted:1:it1_034,dev,prompted,it1_034,1,insufficient_evidence,شبکه پرسپترون چه سالی و توسط چه کسی معرفی شد و نخستین مدل نورون مصنوعی را چه کسانی ارائه دادند؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
-[1] در سال ۱۹۵۸ شبکه پرسپترون توسط روزنبلات معرفی گردید. این شبکه نظیر واحدهای مدل شده قبلی بود. پرسپترون دارای سه لایه است که شامل لایهٔ ورودی، لایهٔ خروجی و لایهٔ میانی می‌شود",d1cd41ed62c3e9e68d997a16788a58fca6508babe309f0f97dadba249a1965ed,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+[1] در سال ۱۹۵۸ شبکه پرسپترون توسط روزنبلات معرفی گردید. این شبکه نظیر واحدهای مدل شده قبلی بود. پرسپترون دارای سه لایه است که شامل لایهٔ ورودی، لایهٔ خروجی و لایهٔ میانی می‌شود",d1cd41ed62c3e9e68d997a16788a58fca6508babe309f0f97dadba249a1965ed,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,refusal_then_content
 dev:prompted:1:edu1_039,dev,prompted,edu1_039,1,insufficient_evidence,پردیس بین‌الملل دانشگاه صنعتی شریف در کیش در چه سالی فعالیت خود را آغاز کرد و دانشگاه صنعتی شریف در مجموع چند دانشجو دارد؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
-[1] دانشگاه صنعتی شریف که تا پیش از انقلاب ۱۳۵۷ یک دانشگاه صنعتی دولتی در ایران است. [2] دانشگاه صنعتی شریف که تا پیش از انقلاب ۱۳۵۷ یک دانشگاه صنعتی دولتی",e648a3bf4be926e4f149cf737d88191e36466ab58fee3fd88d7f6fccec881edd,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+[1] دانشگاه صنعتی شریف که تا پیش از انقلاب ۱۳۵۷ یک دانشگاه صنعتی دولتی در ایران است. [2] دانشگاه صنعتی شریف که تا پیش از انقلاب ۱۳۵۷ یک دانشگاه صنعتی دولتی",e648a3bf4be926e4f149cf737d88191e36466ab58fee3fd88d7f6fccec881edd,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,refusal_then_content
 dev:prompted:1:it2_044,dev,prompted,it2_044,1,insufficient_evidence,سیستم‌عامل در نگرش پایین به بالا چه کاری انجام می‌دهد و سیستم‌عامل iOS چه سالی منتشر شد؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
-iOS 2017 منتشر شد. iOS در سال ۲۰۱۷ اولین مدل آیفون را منتشر کرد. iOS توانایی‌های جدیدی را به موبایل اضافه می‌کند و نرم‌افزار‌های مختلف را اجرا می‌کند. iOS 2017 مدل آیفون ۱۸ را منتشر ک",80d7f98e21370a13f32f9213d105b68ca670f4a6aca902c23a6310b8dbe99b96,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+iOS 2017 منتشر شد. iOS در سال ۲۰۱۷ اولین مدل آیفون را منتشر کرد. iOS توانایی‌های جدیدی را به موبایل اضافه می‌کند و نرم‌افزار‌های مختلف را اجرا می‌کند. iOS 2017 مدل آیفون ۱۸ را منتشر ک",80d7f98e21370a13f32f9213d105b68ca670f4a6aca902c23a6310b8dbe99b96,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,refusal_then_content
 dev:prompted:1:edu1_042,dev,prompted,edu1_042,1,insufficient_evidence,دانشگاه تبریز فعالیت آموزشی رسمی خود را در چه تاریخی آغاز کرد و کتابخانه مرکزی آن هم‌اکنون چند جلد کتاب دارد؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
-[1] دانشگاه تبریز فعالیت آموزشی رسمی خود را در ۲۲ آبان ۱۳۲۶ به‌طور رسمی آغاز کرد. [2] کتابخانه مرکزی آن هم‌اکنون ۷۲۰ جلد کتاب دارد.",afb7d71ec469afd15d8a93331b3ef14b7b863a1a2298958870c9ffb45d4f72f3,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+[1] دانشگاه تبریز فعالیت آموزشی رسمی خود را در ۲۲ آبان ۱۳۲۶ به‌طور رسمی آغاز کرد. [2] کتابخانه مرکزی آن هم‌اکنون ۷۲۰ جلد کتاب دارد.",afb7d71ec469afd15d8a93331b3ef14b7b863a1a2298958870c9ffb45d4f72f3,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,refusal_then_content
 dev:prompted:1:it1_018,dev,prompted,it1_018,1,answerable,توییتر توسط چه کسی و به چه مبلغی خریداری شد؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
 
-[1] استون هنوز در توییتر بود اما با «AOL» به عنوان مشاور «تلاش‌های داوطلبانه و بشردوستانه» همکاری می‌کرد. [۲] بر طبق اسناد منتشر شده از ۷ نوامبر، اوان ویلیامز مبلغ ۲٫۵۶ میلیارد دلار آمری",f90531577e187484c44a084dd6a0204f584cb40c6eb9fa97648803cdab9c2858,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,
+[1] استون هنوز در توییتر بود اما با «AOL» به عنوان مشاور «تلاش‌های داوطلبانه و بشردوستانه» همکاری می‌کرد. [۲] بر طبق اسناد منتشر شده از ۷ نوامبر، اوان ویلیامز مبلغ ۲٫۵۶ میلیارد دلار آمری",f90531577e187484c44a084dd6a0204f584cb40c6eb9fa97648803cdab9c2858,results/predictions/prompted_dev_seed1.jsonl,True,True,,,,,hybrid_answer,refusal_then_content

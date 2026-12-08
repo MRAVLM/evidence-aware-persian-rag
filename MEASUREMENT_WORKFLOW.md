@@ -21,9 +21,11 @@ python -m src.reproduce_measurements preservation --out /tmp/run
    candidates; the `dev_all_systems_review.csv` supplement includes the remaining
    legacy refusals. No proposed verdict is filled in. Extra text is not assumed
    to be an answer: the prompt permits an explanation of missing information.
-2. A **human**, working from DEV only, supplies `pure_abstain` or `hybrid_answer`,
-   `annotator_id`, and a written annotation policy. Canonical-only responses are
-   not silently pre-labelled either. Candidate selection is overinclusive.
+2. A **human**, working from DEV only, supplies `pure_abstain`, `hybrid_answer` or
+   `answer_only`, `annotator_id`, and a written annotation policy. Canonical-only
+   responses are not silently pre-labelled either. Candidate selection is
+   overinclusive. `model_suggested_label` in these files is the model's suggestion
+   and `observed_shape` is measured from the output text; neither is a label.
 3. The completed DEV CSV and written policy must be locked with hashes before
    test labels or strict test results are consumed. A test export is a queue only,
    not a dataset for designing or modifying the policy. The policy can be labelled
@@ -31,8 +33,10 @@ python -m src.reproduce_measurements preservation --out /tmp/run
 4. A human labels TEST using that same locked policy. Any uncertainty is returned
    to the human, not inferred by the agent. The original model's judgement or the
    audit assistant's examples are not human labels.
-5. Until these inputs arrive, strict UAR/coverage/recall, wrong abstentions,
-   strict seed variance and strict paired gains remain **نیازمند ورودی کاربر**.
+5. Until these inputs arrive, the label-based strict numbers remain **نیازمند ورودی
+   کاربر**. A label-free strict reading is reported instead: the refusal must be the
+   whole output (`src/strict_lenient.py`, `decisions_strict_lenient.csv`), which needs
+   no annotation and cannot be tuned on test.
    Supplied labels also feed DEV-only regression tests via `HUMAN_DEV_LABELS`.
 
 Missing dev seed files must be supplied; no additional model runs are performed

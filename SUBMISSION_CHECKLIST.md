@@ -1,0 +1,35 @@
+# Submission checklist
+
+Every line below was read from this working copy on 2026-12-08, not asserted from an
+earlier build. Re-run the command in the right-hand column to reproduce it.
+
+| Item | State | Evidence / command |
+|---|---|---|
+| Final PDF | 6 pages, 171,233 bytes, `md5 5e20a20111ae2de0c5c229af50d43203` | `cd paper && ../.tmpbuild/msvc/tectonic.exe -o . paper_en_ieee.tex` |
+| PDF text hash | `sha256 82d4519352056a0b18563aff340c4fc525f7f4f4a09a8fab37e82256dea902b2` | `pdftotext -enc UTF-8 paper/paper_en_ieee.pdf - \| sha256sum` |
+| Layout | 0 overfull boxes, 0 missing characters | `grep -c Overfull paper/paper_en_ieee.log` |
+| Fonts | 7 faces, all embedded; Amiri only on page 2 | `python src/audit_pdf_fonts.py` |
+| Public repository | `https://github.com/MRAVLM/evidence-aware-persian-rag`, `main` | the paper's release sentence points there |
+| History | rewritten locally with `git filter-repo`; `scripts/find_problems.py`, `scripts/fix_q4.py` and `research_info_form.md` appear in no commit | `git log --all --oneline -- scripts/find_problems.py scripts/fix_q4.py research_info_form.md` (empty) |
+| History scan | no absolute user path, key or token in any commit; `password`/`secret` hits are corpus text | `git rev-list --all \| while read c; do git grep -l -iE "C:\\\\Users\|api[_-]?key\|token\|secret\|password" $c; done` |
+| Licences | MIT for code (`LICENSE`), CC BY-SA 4.0 for data (`DATA_LICENSE`) | both files are in the tree |
+| Corpus provenance | records carry `title` and `doc_id` only; no `oldid`, no download date, stated as such | `README.md` -> "Corpus provenance (incomplete by design)" |
+| Human labels | **not supplied.** 34 candidates carry model suggestions in `model_suggested_label`; `human_label` is empty | `results/measurement_revision_v1/annotation/*_B_canonical_plus_extra.csv` |
+| Strict vs lenient | computed from the text rule; B 0.8963 -> 0.9556 UAR, C 0.1778 unchanged | `python -m src.strict_lenient --labels suggested` |
+| Strict paired gain | `+0.7778` in every seed at 0.2778-0.3111 less coverage | `results/measurement_revision_v1/paired_C_vs_B_strict.csv` |
+| Numbers vs artifacts | 73/73 headline numbers recomputed | `python src/verify_numbers.py` |
+| Tables vs artifacts | 119/119 printed cells agree | `python src/check_tables.py` |
+| Table I definition | agree | `python src/check_table1.py` |
+| Unit tests | 17 pass, 1 skipped (the semantic DEV test needs `HUMAN_DEV_LABELS`) | `python -m unittest discover -s tests` |
+| Stage ledger | `stage_status.csv` equals the generator | `python -c "from src.measurement_delivery import STAGE_STATUS"` |
+| Push | **not done for the rewritten history.** Nothing was pushed or force-pushed; the remote still holds the pre-rewrite history until the author decides | `git status -sb` |
+
+## Deliberately not claimed
+
+- Human labels: the 34 candidate outputs have none; every reported number is either the
+  shipped rule or the label-free strict rule.
+- End-to-end latency and peak memory for C as one process, and the gate's own feature
+  time: the embedding matrices were unavailable.
+- H4 in full: it is reported as untested for the whole gate.
+- Development seeds 2 and 3: the files are absent from the archive and were not invented.
+- Byte-exact corpus reproduction: the records carry no `oldid` or download date.

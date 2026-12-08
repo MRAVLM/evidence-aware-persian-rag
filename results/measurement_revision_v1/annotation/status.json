@@ -1,6 +1,7 @@
 {
   "status": "نیازمند ورودی کاربر",
   "allowed_human_labels": [
+    "answer_only",
     "hybrid_answer",
     "pure_abstain"
   ],
@@ -10,6 +11,10 @@
     "Lock that policy before annotating/applying it to TEST.",
     "The TEST export is a labelling queue, not evidence for policy design.",
     "Extra text can be the permitted explanation of missing information; candidate does not mean hybrid.",
-    "Supplemental queues include legacy refusals/canonical-only cases, since R2 forbids auto pure labels."
-  ]
+    "Supplemental queues include legacy refusals/canonical-only cases, since R2 forbids auto pure labels.",
+    "model_suggested_label holds model suggestions, not labels; human_label stays empty until a human writes it.",
+    "observed_shape is measured from the text: refusal_only, refusal_then_content, answer_then_refusal.",
+    "Every one of the 34 candidate outputs contains the canonical refusal sentence."
+  ],
+  "human_labels_present": 0
 }

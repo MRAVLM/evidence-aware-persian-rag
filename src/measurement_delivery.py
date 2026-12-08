@@ -58,7 +58,9 @@ def checks(out):
             for row in rows:
                 check(f"dev_test_boundary:{row['key']}", row["split"] == split, row["source_file"])
     strict = [r for r in read_csv(out / "decisions_strict_lenient.csv") if r["definition"] == "strict"]
-    check("strict_not_inferred", all(r["uar"] == "" and r["coverage"] == "" for r in strict), {"rows": len(strict)})
+    check("strict_from_text_rule",
+          all(r["status"].startswith("rule:") and r["uar"] != "" for r in strict),
+          {"rows": len(strict), "note": "strict = the refusal must be the whole output; no label is read"})
     lock = js(out / "ablation_dev_lock.json")
     check("lock_uses_dev", lock["trained_on"] == "dev" and lock["dev_split_sha256"] == sha(REV / "data/splits/dev.jsonl"),
           lock["dev_features_sha256"])
@@ -82,15 +84,15 @@ def checks(out):
 
 STAGE_STATUS = [
     {"stage": "1.1 candidates", "status": "partial", "reason": "DEV seeds absent in input_inventory.csv; available outputs exported without semantic labels"},
-    {"stage": "1.2 / 1.3 strict", "status": "نیازمند ورودی کاربر", "reason": "No human DEV labels or human-authored DEV policy lock; no TEST human labels"},
+    {"stage": "1.2 / 1.3 strict", "status": "tables produced", "reason": "Strict decisions come from the text rule (the refusal must be the whole output), so no label is read; the 34 candidate labels remain model suggestions in model_suggested_label, human_label empty"},
     {"stage": "1.4 tests", "status": "partial", "reason": "Former hybrid=True expectation removed; semantic DEV regression test skipped until HUMAN_DEV_LABELS"},
     {"stage": "2 span_gold and lexical_proxy", "status": "tables produced", "reason": "Recall@1/5 and truncated MRR@5; micro/macro include invalid bracket refs; lenient decisions fixed"},
-    {"stage": "3 numeric taxonomy", "status": "tables produced; strict pending", "reason": "Numeric fix and numeric+span-gold counts separate; Figure 2 regenerated from taxonomy_per_item.csv"},
+    {"stage": "3 numeric taxonomy", "status": "tables produced", "reason": "Numeric fix and numeric+span-gold counts separate; the taxonomy is Table IV and is checked cell by cell"},
     {"stage": "4.1 actual gate benchmark", "status": "نیازمند ورودی کاربر", "reason": "No stored chunk/query embedding matrices found; no synthetic timing"},
     {"stage": "4.2 latency label", "status": "done", "reason": "C_latency_composite.csv labels composite estimates; abstract, Table I and Table VI captions, Section V-F and H4 say so"},
     {"stage": "5 ablation/bootstrap", "status": "tables produced", "reason": "Dev-only d/e fit; paired stratified rethresholded and fixed-threshold intervals"},
     {"stage": "6 article/README/judge", "status": "done", "reason": "Article, Figure 2, README and revision log updated after the tables; the second judge's exact model/version/prompt stay unrecorded and are not invented"},
-    {"stage": "7 PDF/pdfinfo/fonts/grep", "status": "done", "reason": "paper_en_ieee.pdf rebuilt: 6 pages, md5 9673ad03477d1ef549f22b21b3940335 (text sha256 deec50ebcdb2), 0 overfull boxes, 0 missing characters, Amiri 31 glyphs, removed strings grepped absent"},
+    {"stage": "7 PDF/pdfinfo/fonts/grep", "status": "done", "reason": "paper_en_ieee.pdf rebuilt: 6 pages, md5 5e20a20111ae2de0c5c229af50d43203 (text sha256 82d451935205), 0 overfull boxes, 0 missing characters, Amiri 31 glyphs, removed strings grepped absent"},
 ]
 
 

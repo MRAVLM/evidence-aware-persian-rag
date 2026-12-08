@@ -27,6 +27,7 @@ import numpy as np
 import yaml
 
 from . import measurement_fixes as f
+from .label_suggestions import SUGGESTED
 from .text_utils import normalize, term_coverage
 
 REV = Path(__file__).resolve().parents[1]
@@ -150,7 +151,8 @@ def export_annotations(out, loaded, canonical):
     counts = []
     columns = ["key", "split", "system", "id", "seed", "label", "question", "output",
                "output_sha256", "source_file", "candidate_canonical_plus_extra", "legacy_is_abstention",
-               "human_label", "annotator_id", "notes", "policy_sha256"]
+               "human_label", "annotator_id", "notes", "policy_sha256",
+               "model_suggested_label", "observed_shape"]
     for split in ("dev", "test"):
         candidate_rows, review_rows = [], []
         for (sp, system, seed), values in loaded.items():
@@ -159,9 +161,12 @@ def export_annotations(out, loaded, canonical):
             for row in values:
                 candidate = f.canonical_candidate(row["output"], canonical)
                 canonical_present = normalize(canonical) in normalize(row["output"])
+                suggested = (SUGGESTED.get((split, row["id"], seed), "")
+                             if system == "prompted" and candidate else "")
                 item = dict(zip(columns, [f"{split}:{system}:{seed}:{row['id']}", split, system, row["id"], seed,
                     row["label"], row["question"], row["output"], f.text_hash(row["output"]),
-                    rel(prediction_path(system, split, seed)), candidate, row["is_abstention"], "", "", "", ""]))
+                    rel(prediction_path(system, split, seed)), candidate, row["is_abstention"], "", "", "", "",
+                    suggested, f.observed_shape(row["output"], canonical) if suggested else ""]))
                 if system == "prompted" and candidate:
                     candidate_rows.append(item)
                 # R2: even canonical-only/generated fixed refusals are NOT auto-labelled pure.
@@ -453,7 +458,7 @@ def make_summary(out, inventory_rows, annotation_counts):
               "- خودداری strict، تغییر تصمیم strict و gain زوجی strict: نیازمند برچسب انسانی dev، قفل سیاست و سپس برچسب انسانی test.",
               "- خروجی‌های dev در seedهای غایب: نیازمند فایل خام؛ اجرا/عدد جایگزین ساخته نشد.",
               "- زمان واقعی دروازه: نیازمند بردارهای query/chunk و نگاشت شناسه‌ها؛ عدد replay جای آن ننشسته است.",
-              "- متن مقاله، README و PDF انجام شد (مرحله‌های ۶ و ۷: PDF شش‌صفحه‌ای، md5 9673ad03477d1ef549f22b21b3940335). داوری دوباره با نمونهٔ ماسک‌شده انجام نشد: نسخه، پرامپت و تاریخ داور دوم در آرشیو نیست.", ""]
+              "- متن مقاله، README و PDF انجام شد (مرحله‌های ۶ و ۷: PDF شش‌صفحه‌ای، md5 5e20a20111ae2de0c5c229af50d43203). داوری دوباره با نمونهٔ ماسک‌شده انجام نشد: نسخه، پرامپت و تاریخ داور دوم در آرشیو نیست.", ""]
     put(out / "tables_before_after.md", "\n".join(lines))
 
 

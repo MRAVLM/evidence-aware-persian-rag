@@ -202,9 +202,9 @@ full gate (frozen $w$) & 0.122 & 0.144 & 0.178 & 0.178 & 0.311 \\
 Fig.~\ref{fig:risk} places the systems in the UAR--coverage plane: C's curve lies below A everywhere and below B up to coverage 0.99: 0.511 at 0.956 (B's), 0.378 at 0.889, 0.178 at 0.689 ($\tau^\ast=0.75$), 0.100 at 0.589, 0.011 at 0.189. Only at the top of the grid does it lose to B: at $\tau=0.10$, the lowest threshold searched, it still refuses five IE items while accepting all 90 answerable ones, giving 0.941 against B's 0.896, and no searched threshold accepts everything. Being monotone, the curve lets a deployment pick its operating point afterwards without retraining---why we compare at matched coverage.
 
 \subsection{Error Analysis}
-\begin{table}[tb]
+\begin{table}[t]
 \centering
-\caption{Primary error type per failing item under the span-gold rule of Section~IV-A, summed over the three seeds (540 item-instances; one type each, cause first); a per-run count is one third of a cell. Three items per system are retrieval failures, the price of requiring the whole span.}
+\caption{Primary error type per failing item under the span-gold rule of Section~IV-A, summed over the three seeds (540 item-instances; one type each, cause first); a per-run count is one third of a cell. Three items per system are retrieval failures, the price of requiring the whole span; the 40, 82 and 243 items left over in the three rows carry no primary error.}
 \label{tab:errors}
 \footnotesize
 \setlength{\tabcolsep}{2pt}
@@ -223,7 +223,7 @@ C: gate & 3 & 81 & 33 & 159 & 15 & 6 \\
 Table~\ref{tab:errors} counts one primary error type per failing item, pooled over the three runs, with citations judged against the gold span as in Table~I. \emph{A:} of its 269 answered IE questions, 59 state a quantity absent from every retrieved chunk and 210 give an \emph{off-target} answer, reusing retrieved wording for a question that was not asked; among answerable answers, 15 contradict the evidence and 213 fail the citation criterion, almost all by citing nothing---only 22\,\% of A's answers cite at all, which a precision over citations (65.7\,\%) hides. \emph{B:} 64 hallucinations, 178 off-target answers and 185 citation errors remain, with 10 wrong abstentions; it cites more than A (34\,\% against 22\,\%) and passes less often (60.3 against 65.7\,\%). \emph{C:} 81 wrong abstentions, 15 hallucinations, 33 off-target answers and 159 citation errors, concentrated on easy items and on information technology, where short list-like chunks hold the answer but overlap the question little; refused answerable items sit at $S=0.676$ against 0.856 for passed ones and 0.555 for IE items, and three further refusals are retrieval failures, keeping the decision-level count at 84 (28 per seed). Residual UAR by IE subtype is 0.111 (missing fact), 0.037 (out of corpus) and 0.407 (partial coverage): a half-answered compound question makes the evidence look sufficient. The lexical proxy of Section~IV-A, which accepts half-span citations, leaves 200, 172 and 148 citation errors instead.
 
 \subsection{Latency and Memory}
-\begin{table}[tb]
+\begin{table}[b]
 \centering
 \caption{Cost. C's latency is a composite estimate (archived retrieval, A's generation, a replay of stored scores), not an end-to-end run, and its gate row is that replay, not feature computation. Latency is the mean per question over three seeds; the VRAM row is the generator's peak above the desktop baseline with the model unloaded. C loads no model: it calls A's generator when the gate passes, so its cell is A's footprint, not a C-only measurement, and the gate itself adds no VRAM.}
 \label{tab:cost}

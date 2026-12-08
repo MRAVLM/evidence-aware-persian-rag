@@ -8,7 +8,7 @@ earlier build. Re-run the command in the right-hand column to reproduce it.
 | Final PDF | 6 pages, 171,233 bytes, `md5 5e20a20111ae2de0c5c229af50d43203` | `cd paper && ../.tmpbuild/msvc/tectonic.exe -o . paper_en_ieee.tex` |
 | PDF text hash | `sha256 82d4519352056a0b18563aff340c4fc525f7f4f4a09a8fab37e82256dea902b2` | `pdftotext -enc UTF-8 paper/paper_en_ieee.pdf - \| sha256sum` |
 | Layout | 0 overfull boxes, 0 missing characters | `grep -c Overfull paper/paper_en_ieee.log` |
-| Fonts | 7 faces, all embedded; Amiri only on page 2 | `python src/audit_pdf_fonts.py` |
+| Fonts | 7 faces, all embedded (`/FontFile*`); Termes 99.6 % of 29,145 characters, Amiri 31 glyphs on page 2 only | `cd paper && python ../src/audit_pdf_fonts.py` |
 | Public repository | `https://github.com/MRAVLM/evidence-aware-persian-rag`, `main` | the paper's release sentence points there |
 | History | rewritten locally with `git filter-repo`; `scripts/find_problems.py`, `scripts/fix_q4.py` and `research_info_form.md` appear in no commit | `git log --all --oneline -- scripts/find_problems.py scripts/fix_q4.py research_info_form.md` (empty) |
 | History scan | no absolute user path, key or token in any commit; `password`/`secret` hits are corpus text | `git rev-list --all \| while read c; do git grep -l -iE "C:\\\\Users\|api[_-]?key\|token\|secret\|password" $c; done` |

@@ -5,7 +5,7 @@ earlier build. Re-run the command in the right-hand column to reproduce it.
 
 | Item | State | Evidence / command |
 |---|---|---|
-| Final PDF | 6 pages, 171,271 bytes, `md5 508a2bbc86fceccc0303a64c3aec79bb` | `cd paper && ../.tmpbuild/msvc/tectonic.exe -o . paper_en_ieee.tex` |
+| Final PDF | 6 pages, 171,271 bytes (12 commits on `main`), `md5 508a2bbc86fceccc0303a64c3aec79bb` | `cd paper && ../.tmpbuild/msvc/tectonic.exe -o . paper_en_ieee.tex` |
 | PDF text hash | `sha256 69435c72cd7c4c55e01a2aea57ac45bff84d4dbe8e2ee14f0fd2d322942eb178` (35,052 characters) | `pdftotext -enc UTF-8 paper/paper_en_ieee.pdf - \| sha256sum` |
 | Layout | 0 overfull boxes, 0 missing characters | `grep -c Overfull paper/paper_en_ieee.log` |
 | Fonts | 7 faces, all embedded (`/FontFile*`); Termes 99.6 % of 29,142 characters, Amiri 31 glyphs on page 2 only | `cd paper && python ../src/audit_pdf_fonts.py` |
@@ -23,7 +23,13 @@ earlier build. Re-run the command in the right-hand column to reproduce it.
 | Table I definition | agree | `python src/check_table1.py` |
 | Unit tests | 17 pass, 1 skipped (the semantic DEV test needs `HUMAN_DEV_LABELS`) | `python -m unittest discover -s tests` |
 | Stage ledger | `stage_status.csv` equals the generator | `python -c "from src.measurement_delivery import STAGE_STATUS"` |
-| Push | **not done for the rewritten history.** Nothing was pushed or force-pushed; the remote still holds the pre-rewrite history until the author decides | `git status -sb` |
+| Push | **not done.** `origin` is configured and `main` tracks `origin/main`, but the tracking ref reads `gone` because no fetch has run since the rewrite; remote `main` is still `39ada9d69d16548a446c065bd1e60f18d9f75977`, the pre-rewrite history, which now shares no commit with the local `main` | `git branch -vv`; `git ls-remote origin main` |
+| Push command, when authorised | `git push --force-with-lease=refs/heads/main:39ada9d69d16548a446c065bd1e60f18d9f75977 -u origin main` | the lease SHA is the remote's current value, so the push aborts if anyone else moved `main` |
+
+A plain `git fetch` was deliberately not run: it would recreate `refs/remotes/origin/main`
+pointing at the pre-rewrite history and re-import into this clone the very commits
+`git filter-repo` removed, so the history scan above would stop holding. The lease SHA above
+is read from `git ls-remote`, which needs no objects.
 
 ## Deliberately not claimed
 

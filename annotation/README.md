@@ -1,0 +1,23 @@
+# Two-coder labelling sheet
+
+Two independent coders label the same 34 outputs; `src/cohen_kappa.py` reports their
+agreement and Cohen's κ.
+
+- `labeling_sheet_coder1.csv`, `labeling_sheet_coder2.csv` — identical rows, one file per
+  coder. Fill only the `human_label` column (and `notes` if you want a reason).
+- Allowed labels: `pure_abstain` (the refusal sentence and nothing else),
+  `hybrid_answer` (refusal first, then content), `answer_only` (an answer with the refusal
+  appended). Every one of the 34 outputs contains the canonical refusal sentence.
+- The sheets are blind: no `model_suggested_label` and no `observed_shape` column, so the
+  model's suggestion cannot anchor the coder. Do not open the other coder's file.
+- Do not label `human_label` in `results/measurement_revision_v1/annotation/*.csv`; that
+  column is published empty until the author writes it.
+
+```
+python src/cohen_kappa.py --validate   # structure only; this is what CI runs
+python src/cohen_kappa.py              # agreement, kappa, CI, and the disagreement list
+python src/cohen_kappa.py --model      # also coder 1 against model_suggested_label
+```
+
+The script writes nothing. Label `dev` rows first and write the policy down before looking
+at `test`, as `results/measurement_revision_v1/annotation/status.json` already asks.

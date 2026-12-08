@@ -1,0 +1,45 @@
+name: checks
+
+# Every push re-derives the paper's numbers from the released artifacts. The four
+# commands below are the ones printed in SUBMISSION_CHECKLIST.md, so the "73/73"
+# and "119/119" counts can be checked by anyone without running anything locally.
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  numbers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          # The results were produced on CPython 3.14; requirements.txt pins the
+          # exact measurement libraries that machine used.
+          python-version: "3.14"
+          cache: pip
+
+      - name: Install the measurement environment
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Numbers against the artifacts
+        run: python src/verify_numbers.py
+
+      - name: Table cells against the artifacts
+        run: python src/check_tables.py
+
+      - name: Table I definition
+        run: python src/check_table1.py
+
+      - name: Labelling sheets are intact
+        run: python src/cohen_kappa.py --validate

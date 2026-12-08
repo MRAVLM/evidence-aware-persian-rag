@@ -4,8 +4,8 @@ Article and figure changed only after the new tables existed in this folder. Eve
 number below is read from a file in `results/`, never typed from memory.
 
 Build: `paper/paper_en_ieee.tex` → `paper/paper_en_ieee.pdf`
-`md5 9e784fe10b686935b1287e3909a45200`, 171272-byte PDF, **6 pages**, tectonic rc=0,
-text sha256 `f2e066036b5f660f9d224f0b71024a7ffeece85f62da80d8281025b6bb2f05cb` (pdftotext -enc UTF-8).
+`md5 a7952aa2a6cd9f609e544fb199d77332`, 171362-byte PDF, **6 pages**, tectonic rc=0,
+text sha256 `bbedda472918306c03ac6d9cb2f3b2d043891a17dc6e988a734162234db520ae` (pdftotext -enc UTF-8).
 The PDF md5 changes whenever the file is rebuilt, because xdvipdfmx embeds the creation date
 and /ID; the text hash is the stable identity of the content.
 0 overfull boxes, 0 missing characters, Amiri-Regular 31 glyphs (the one Persian
@@ -140,5 +140,25 @@ To keep the six pages, three redundant clauses went: the pooling phrase repeated
 Table V caption, the GiB/MiB duplication in the conclusion (1477 MiB stays), and the VRAM
 sentence in V-F kept its numbers while losing its second pointer at Table VI. Rebuild:
 6 pages, 0 overfull boxes, 0 missing characters, md5
-`9e784fe10b686935b1287e3909a45200`, text sha256
-`f2e066036b5f660f9d224f0b71024a7ffeece85f62da80d8281025b6bb2f05cb`.
+`a7952aa2a6cd9f609e544fb199d77332`, text sha256
+`bbedda472918306c03ac6d9cb2f3b2d043891a17dc6e988a734162234db520ae`.
+
+## 10. Claim scope, and the checks that now run on every push
+
+Three sentences changed so the paper does not sell a form the data cannot defend:
+contribution (2) now reads "a transparent, model-free score over retrieval evidence ...
+whose ablation shows the effect comes from relevance and lexical coverage (consistency an
+unresolved margin, conflict none)", Section V-C ends with "We do not claim the three-feature
+form is necessary ...", and the conclusion says what the gate adds "is an inspectable,
+re-thresholdable decision rule rather than a better ranking". No number moved. Five
+redundant clauses in V-C went to hold the six pages: the threshold-on-development sentence
+(the table caption states it), "combining them gives the coverage component", the S=0.749
+aside, the duplicate "full variant returns the consistency variant's numbers", and one
+clause of the conclusion.
+
+Structural additions: `annotation/labeling_sheet_coder1.csv` and `..._coder2.csv` (34 blind
+rows each --- question and output only, `human_label` empty) with `src/cohen_kappa.py` for
+agreement, kappa and the disagreement list; `.github/workflows/checks.yml`, which runs the
+unit tests, `verify_numbers`, `check_tables`, `check_table1` and `cohen_kappa.py --validate`
+on every push; and `CITATION.cff` for the release and its two licences. Rebuild: 6 pages,
+0 overfull boxes, 0 missing characters, md5 `a7952aa2a6cd9f609e544fb199d77332`, text sha256 `bbedda472918306c03ac6d9cb2f3b2d043891a17dc6e988a734162234db520ae`.

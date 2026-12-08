@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this paper, its questions or its measurement code, please cite it as below."
+title: "Evidence-Aware Abstention in Local Persian Retrieval-Augmented Generation"
+type: software
+authors:
+  - family-names: Marjani
+    given-names: Amirali
+    email: Amiralimarjany@gmail.com
+version: 1.0.0
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/MRAVLM/evidence-aware-persian-rag"
+url: "https://github.com/MRAVLM/evidence-aware-persian-rag"
+keywords:
+  - retrieval-augmented generation
+  - abstention
+  - selective prediction
+  - evidence sufficiency
+  - Persian NLP
+abstract: >-
+  Paper, question set, prompts, configurations, raw predictions and the scripts behind every
+  table and figure of a controlled evaluation of evidence-aware abstention in local Persian
+  retrieval-augmented generation. Three systems share one BGE-M3 retriever over 304 Persian
+  Wikipedia articles: a baseline that always answers, a prompt-only abstainer, and a
+  model-free gate that abstains below a development-tuned threshold. Code is released under
+  MIT; the data, including the questions and the retrieved evidence, under CC BY-SA 4.0
+  (see DATA_LICENSE). The 73 headline numbers and the 119 printed table cells are re-derived
+  from the archived results on every push by .github/workflows/checks.yml.
+references:
+  - type: software
+    title: "Model weights and the BGE-M3 checkpoint"
+    notes: >-
+      Not redistributed. Generation itself is not reproducible from this repository; the
+      measurement is, from the archived predictions in results/.

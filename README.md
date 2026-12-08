@@ -75,7 +75,7 @@ python -m src.measurement_supplements       --out /tmp/run
 python src/figures.py                            # Fig. 1 (fig_risk.png); Table IV needs no figure
 python src/verify_numbers.py                     # 60/60 checks against results/ and reports/
 python src/check_table1.py                       # Table I citation column vs Section IV-D definition
-python src/check_tables.py                       # every printed cell of Tables I-IV vs results/ (101 cells)
+python src/check_tables.py                       # every printed cell of Tables I-V vs results/ (119 cells)
 python -m src.export_config                      # regenerate configs/ from configs/config.yaml
 cd paper && tectonic --keep-logs paper_en_ieee.tex
 ```

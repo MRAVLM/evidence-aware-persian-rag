@@ -27,6 +27,10 @@ AG = rec["aggregate"]
 SYS = {"A": "baseline", "B": "prompted", "C": "evidence_aware"}
 LABEL = {"A": "A: Baseline RAG", "B": "B: Prompted RAG", "C": "C: Evidence-aware RAG"}
 
+with (REV / "taxonomy_counts.csv").open(encoding="utf-8-sig") as fh:
+    TAX = {(r["system"], r["error_type"]): r["after_numeric_and_span_gold"]
+           for r in csv.DictReader(fh)}
+
 tex = TEX.read_text(encoding="utf-8")
 
 results: list[tuple[bool, str]] = []
@@ -193,21 +197,31 @@ vram_row = next((r for k, r in t4.items() if k.startswith("VRAM above")), None)
 replay_row = next((r for k, r in t4.items() if k.startswith("Gate replay")), None)
 for i, (letter, system) in enumerate(SYS.items(), start=1):
     lat, lat_sd, _ = pm(lat_row[i])
-    chk(f"IV {letter} mean latency", lat, mean(system, "latency_mean"), 0.006)
+    chk(f"cost {letter} mean latency", lat, mean(system, "latency_mean"), 0.006)
     if lat_sd is not None:
-        chk(f"IV {letter} mean latency sd", lat_sd, sd(system, "latency_mean"), 0.006)
+        chk(f"cost {letter} mean latency sd", lat_sd, sd(system, "latency_mean"), 0.006)
 for i, system in enumerate(["baseline", "prompted"], start=1):
     vram, vram_sd, _ = pm(vram_row[i])
-    chk(f"IV {chr(64 + i)} VRAM above baseline", vram,
+    chk(f"cost {chr(64 + i)} VRAM above baseline", vram,
         sum(rec["vram_per_seed"][system]) / len(rec["vram_per_seed"][system]), 1.0)
 with (REV / "gate_timing_before_after.csv").open(encoding="utf-8-sig") as fh:
     replays = [float(r["before_replay_total_s"]) for r in csv.DictReader(fh)]
-chk("IV C gate replay s/180 q", num(replay_row[3]), max(replays), 0.0006)
-results.append(("reuses A" in vram_row[3], "IV C VRAM cell says it reuses A and adds 0"))
+chk("cost C gate replay s/180 q", num(replay_row[3]), max(replays), 0.0006)
+results.append(("reuses A" in vram_row[3], "cost table C VRAM cell says it reuses A and adds 0"))
+
+# ------------------------------------------------- Table IV: error taxonomy ----
+ERR_ORDER = ["retrieval_failure", "wrong_abstention", "evidence_misjudgment",
+             "citation_error", "hallucinated_answer", "faithfulness_error"]
+t_err = rows("tab:errors")
+assert len(t_err) == 3, f"expected three taxonomy rows, parsed {len(t_err)}"
+for row, system in zip(t_err, SYS.values()):
+    for cell, etype in zip(row[1:], ERR_ORDER):
+        chk(f"taxonomy {system[:9]:9s} {etype[:12]:12s}", num(cell),
+            float(TAX[(system, etype)]), 0.5)
 
 # ----------------------------------------------------------------- print ----
 bad = 0
-print("# Tables I--IV of paper_en_ieee.tex against results/")
+print("# Every printed table of paper_en_ieee.tex against results/")
 print(f"# (Table I citation column: see src/check_table1.py)")
 for ok, line in results:
     bad += not ok

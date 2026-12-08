@@ -38,7 +38,7 @@ $\pm$ 1.7, B 60.3 $\pm$ 3.3, C 60.3 $\pm$ 9.7. The two numbers quoted in Section
 follow the same column, and the caption names the micro denominator instead of
 describing a per-answer average. `src/check_table1.py` recomputes each cell from
 `citations_micro_macro.csv` and fails if the LaTeX and the definition diverge.
-`src/check_tables.py` parses the printed rows of Tables I--IV and compares all 101
+`src/check_tables.py` parses the printed rows of Tables I--V and compares all 119
 cells with `results/recomputed.json`, `results/gate_ablation.json`,
 `results/ablation/matched_coverage.csv`, `results/measurement_revision_v1/` and the
 prediction metadata (`vram_per_seed`, `peak_rss_mb`); it prints PASS/FAIL per cell and

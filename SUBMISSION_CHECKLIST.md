@@ -7,8 +7,9 @@ earlier build. Re-run the command in the right-hand column to reproduce it.
 
 - [x] **Final PDF** — 6 pages, 171,272 bytes, `md5 9e784fe10b686935b1287e3909a45200`,
       text `sha256 f2e066036b5f660f9d224f0b71024a7ffeece85f62da80d8281025b6bb2f05cb`
-- [x] **Public repository with clean history** — `main` holds 13 commits, rewritten locally
-      with `git filter-repo`; the three paths that had to go appear in no commit
+- [x] **Public repository with clean history** — 13 commits pushed to `origin/main` at
+      `1a0a7375` on 2026-12-08, rewritten locally with `git filter-repo`; the three paths
+      that had to go appear in no commit and return 404 on the remote
 - [x] **Licences** — MIT for code (`LICENSE`), CC BY-SA 4.0 for data (`DATA_LICENSE`)
 - [x] **The 34 flagged rows carry corrected labels** — dev #7 (`org1_050`) `pure_abstain`,
       test #5 (`org2_044`, seed 1) `hybrid_answer`, both in `model_suggested_label`;
@@ -17,8 +18,10 @@ earlier build. Re-run the command in the right-hand column to reproduce it.
       C 0.1778 unchanged, paired gain `+0.7778` in every seed
 - [x] **All checks pass** — 73/73 numbers, 119/119 table cells, Table I definition agree,
       17 unit tests pass (1 skipped)
-- [x] **Ready to send** — no push has been run; the author decides
-- [x] **Push command recorded** — printed in full under "Push" below, with the remote SHA it leases on
+- [x] **Ready to send** — pushed to the public repository on 2026-12-08 with the author's
+      authorisation; the PDF in the repository is the one hashed above
+- [x] **Push command recorded** — printed in full under "Push" below, together with its
+      receipt and the remote state it produced
 
 ## Details
 
@@ -50,13 +53,17 @@ earlier build. Re-run the command in the right-hand column to reproduce it.
 
 | Item | State | Evidence / command |
 |---|---|---|
-| Push state | **not done.** `origin` is configured and `main` tracks `origin/main`, but the tracking ref reads `gone` because no fetch has run since the rewrite; remote `main` is still `39ada9d69d16548a446c065bd1e60f18d9f75977`, the pre-rewrite history, which shares no commit with the local `main` | `git branch -vv`; `git ls-remote origin main` |
-| Push command, when authorised | `git push --force-with-lease=refs/heads/main:39ada9d69d16548a446c065bd1e60f18d9f75977 -u origin main` | the lease SHA is the remote's current value, so the push aborts if anyone else moved `main` |
+| Push state | **done on 2026-12-08.** The forced update below moved remote `main` from `39ada9d6` to `1a0a7375` and set the upstream; local and remote agree | `git ls-remote origin main`; `git branch -vv` |
+| Push command that ran | `git push --force-with-lease=refs/heads/main:39ada9d69d16548a446c065bd1e60f18d9f75977 -u origin main` → `+ 39ada9d...1a0a737 main -> main (forced update)`, then `branch 'main' set up to track 'origin/main'` | the lease SHA was the remote's value at the time, so the push would have aborted had anyone else moved `main` |
+| Remote repository | `MRAVLM/evidence-aware-persian-rag`, `"private": false`, `"visibility": "public"`, default branch `main`, `pushed_at 2026-12-08T13:27:15Z`; the pushed tree is this working copy's root, so the paper's PDF is served from `paper/paper_en_ieee.pdf` | `curl -s https://api.github.com/repos/MRAVLM/evidence-aware-persian-rag` |
+| Scrubbed paths on the remote | absent at `main`: `scripts/` and `research_info_form.md` both return 404, so the removed files are not reachable from the pushed history | `curl -s -o /dev/null -w '%{http_code}' .../contents/scripts` |
 
-A plain `git fetch` was deliberately not run: it would recreate `refs/remotes/origin/main`
-pointing at the pre-rewrite history and re-import into this clone the very commits
-`git filter-repo` removed, so the history scan above would stop holding. The lease SHA above
-is read from `git ls-remote`, which needs no objects.
+Before the push no `git fetch` was run: it would have recreated `refs/remotes/origin/main`
+pointing at the pre-rewrite history and re-imported into this clone the very commits
+`git filter-repo` removed, so the history scan above would have stopped holding. The lease
+SHA was read with `git ls-remote`, which needs no objects. One local commit follows the
+push---this checklist update---so `main` is one commit ahead of `origin/main` until that
+file is pushed; every number above is in the pushed `1a0a737`.
 
 ## Deliberately not claimed
 

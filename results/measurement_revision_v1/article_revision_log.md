@@ -4,18 +4,21 @@ Article and figure changed only after the new tables existed in this folder. Eve
 number below is read from a file in `results/`, never typed from memory.
 
 Build: `paper/paper_en_ieee.tex` → `paper/paper_en_ieee.pdf`
-`md5 5e20a20111ae2de0c5c229af50d43203`, 171233-byte PDF, **6 pages**, tectonic rc=0,
-text sha256 `82d4519352056a0b18563aff340c4fc525f7f4f4a09a8fab37e82256dea902b2` (pdftotext -enc UTF-8).
+`md5 508a2bbc86fceccc0303a64c3aec79bb`, 171271-byte PDF, **6 pages**, tectonic rc=0,
+text sha256 `69435c72cd7c4c55e01a2aea57ac45bff84d4dbe8e2ee14f0fd2d322942eb178` (pdftotext -enc UTF-8).
 The PDF md5 changes whenever the file is rebuilt, because xdvipdfmx embeds the creation date
 and /ID; the text hash is the stable identity of the content.
 0 overfull boxes, 0 missing characters, Amiri-Regular 31 glyphs (the one Persian
-sentence), TeX Gyre Termes 99.8 % of all characters.
+sentence), TeX Gyre Termes 99.6 % of all characters.
 
 ## 1. Abstention definition
 
-The paper keeps the historical *lenient* rule and says so; no strict column is
-reported. `decisions_strict_lenient.csv` leaves every strict row empty with
-`نیازمند ورودی کاربر`.
+The paper keeps the historical *lenient* rule as its shipped detector and reports
+the *strict* reading beside it in Section V-B (B 0.8963 -> 0.9556 UAR, C 0.1778
+unchanged). The strict reading is a textual rule with no label read: the refusal
+sentence must constitute the entire output. Section III-D says so in words and
+adds that this is not human judgment; `decisions_strict_lenient.csv` records the
+rule as its status, and `human_label` stays empty beside the model suggestions.
 
 ## 2. Gold chunk
 
@@ -121,3 +124,21 @@ The fixed Persian refusal sentence did not set in reading order: XeTeX laid the 
 left to right, so the words printed in reverse sentence order. `\TeXXeTstate=1` with
 `\beginR … \endR` fixes it; the build was checked against the character x-coordinates in
 the PDF (rightmost word `شواهد`) and by eye on page 2.
+
+## 9. The strict rule is stated as a rule
+
+Section III-D now defines the strict reading in words and not only by name: strict
+abstention is a textual rule, the refusal sentence must constitute the entire output,
+and this is not human judgment. Limitations (vi) carries the other half---the 34 flagged
+outputs await human labels, so the strict/lenient split reported here is rule-based, not
+human-judged, and the suggested labels stay in `model_suggested_label` beside an empty
+`human_label`. No number moved: B 0.9556, C 0.1778, paired gain $+0.7778$ in all three
+seeds. The conclusion now calls the second judge an *adjudicator model*, which is what
+Section IV-E already says it is (a language model, not a human annotator).
+
+To keep the six pages, three redundant clauses went: the pooling phrase repeated from the
+Table V caption, the GiB/MiB duplication in the conclusion (1477 MiB stays), and the VRAM
+sentence in V-F kept its numbers while losing its second pointer at Table VI. Rebuild:
+6 pages, 0 overfull boxes, 0 missing characters, md5
+`508a2bbc86fceccc0303a64c3aec79bb`, text sha256
+`69435c72cd7c4c55e01a2aea57ac45bff84d4dbe8e2ee14f0fd2d322942eb178`.

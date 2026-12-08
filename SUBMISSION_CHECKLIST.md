@@ -5,10 +5,10 @@ earlier build. Re-run the command in the right-hand column to reproduce it.
 
 | Item | State | Evidence / command |
 |---|---|---|
-| Final PDF | 6 pages, 171,233 bytes, `md5 5e20a20111ae2de0c5c229af50d43203` | `cd paper && ../.tmpbuild/msvc/tectonic.exe -o . paper_en_ieee.tex` |
-| PDF text hash | `sha256 82d4519352056a0b18563aff340c4fc525f7f4f4a09a8fab37e82256dea902b2` | `pdftotext -enc UTF-8 paper/paper_en_ieee.pdf - \| sha256sum` |
+| Final PDF | 6 pages, 171,271 bytes, `md5 508a2bbc86fceccc0303a64c3aec79bb` | `cd paper && ../.tmpbuild/msvc/tectonic.exe -o . paper_en_ieee.tex` |
+| PDF text hash | `sha256 69435c72cd7c4c55e01a2aea57ac45bff84d4dbe8e2ee14f0fd2d322942eb178` (35,052 characters) | `pdftotext -enc UTF-8 paper/paper_en_ieee.pdf - \| sha256sum` |
 | Layout | 0 overfull boxes, 0 missing characters | `grep -c Overfull paper/paper_en_ieee.log` |
-| Fonts | 7 faces, all embedded (`/FontFile*`); Termes 99.6 % of 29,145 characters, Amiri 31 glyphs on page 2 only | `cd paper && python ../src/audit_pdf_fonts.py` |
+| Fonts | 7 faces, all embedded (`/FontFile*`); Termes 99.6 % of 29,142 characters, Amiri 31 glyphs on page 2 only | `cd paper && python ../src/audit_pdf_fonts.py` |
 | Public repository | `https://github.com/MRAVLM/evidence-aware-persian-rag`, `main` | the paper's release sentence points there |
 | History | rewritten locally with `git filter-repo`; `scripts/find_problems.py`, `scripts/fix_q4.py` and `research_info_form.md` appear in no commit | `git log --all --oneline -- scripts/find_problems.py scripts/fix_q4.py research_info_form.md` (empty) |
 | History scan | no absolute user path, key or token in any commit; `password`/`secret` hits are corpus text | `git rev-list --all \| while read c; do git grep -l -iE "C:\\\\Users\|api[_-]?key\|token\|secret\|password" $c; done` |
@@ -16,6 +16,7 @@ earlier build. Re-run the command in the right-hand column to reproduce it.
 | Corpus provenance | records carry `title` and `doc_id` only; no `oldid`, no download date, stated as such | `README.md` -> "Corpus provenance (incomplete by design)" |
 | Human labels | **not supplied.** 34 candidates carry model suggestions in `model_suggested_label`; `human_label` is empty | `results/measurement_revision_v1/annotation/*_B_canonical_plus_extra.csv` |
 | Strict vs lenient | computed from the text rule; B 0.8963 -> 0.9556 UAR, C 0.1778 unchanged | `python -m src.strict_lenient --labels suggested` |
+| Strict rule stated as a rule | Section III-D calls strict abstention a textual rule (the refusal must constitute the entire output) and not human judgment; Limitations (vi) says the 34 flagged outputs await human labels, so the split is rule-based | `grep -n "textual rule" paper/paper_en_ieee.tex` |
 | Strict paired gain | `+0.7778` in every seed at 0.2778-0.3111 less coverage | `results/measurement_revision_v1/paired_C_vs_B_strict.csv` |
 | Numbers vs artifacts | 73/73 headline numbers recomputed | `python src/verify_numbers.py` |
 | Tables vs artifacts | 119/119 printed cells agree | `python src/check_tables.py` |

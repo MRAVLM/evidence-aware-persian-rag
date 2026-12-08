@@ -61,9 +61,9 @@ earlier build. Re-run the command in the right-hand column to reproduce it.
 Before the push no `git fetch` was run: it would have recreated `refs/remotes/origin/main`
 pointing at the pre-rewrite history and re-imported into this clone the very commits
 `git filter-repo` removed, so the history scan above would have stopped holding. The lease
-SHA was read with `git ls-remote`, which needs no objects. One local commit follows the
-push---this checklist update---so `main` is one commit ahead of `origin/main` until that
-file is pushed; every number above is in the pushed `1a0a737`.
+SHA was read with `git ls-remote`, which needs no objects. The checklist update recording
+the push followed it as `cf87635` and went to `origin/main` with a plain fast-forward push,
+so `main` and `origin/main` agree; every number above is in the pushed `1a0a737`.
 
 ## Deliberately not claimed
 

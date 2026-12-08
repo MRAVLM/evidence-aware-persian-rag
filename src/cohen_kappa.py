@@ -1,12 +1,16 @@
-"""Cohen's kappa between the two coders of the 34-row labelling sheet, plus a check for CI.
+"""Cohen's kappa between the two coders of the labelling sheet, plus a check for CI.
 
 The sheet is blind on purpose: it carries the question and the system's output, and it has
 no ``model_suggested_label`` column, so a coder is not anchored by the model's suggestion.
 ``human_label`` is written by the coder and by nobody else; this script only reads it.
 
-    python src/cohen_kappa.py             # agreement between the two coders
-    python src/cohen_kappa.py --validate  # structure only, safe to run before anyone labels
-    python src/cohen_kappa.py --model     # also compare coder 1 with the model's suggestions
+Two sheet pairs ship: the full 34 rows, and the 15 development rows alone, because the
+policy has to be written on development before test is looked at.
+
+    python src/cohen_kappa.py --validate      # structure of the 34-row pair; this is what CI runs
+    python src/cohen_kappa.py                 # agreement on the 34-row pair
+    python src/cohen_kappa.py --dev           # agreement on the 15 development rows only
+    python src/cohen_kappa.py --model         # also compare coder 1 with the model's suggestions
 
 Nothing is written. Once both sheets are filled, copy the finished column into the released
 queue by hand if you want it published beside ``model_suggested_label``.
@@ -22,6 +26,8 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ANN = ROOT / "annotation"
 SHEETS = (ANN / "labeling_sheet_coder1.csv", ANN / "labeling_sheet_coder2.csv")
+DEV_SHEETS = (ANN / "labeling_sheet_dev_coder1.csv", ANN / "labeling_sheet_dev_coder2.csv")
+EXPECTED = {SHEETS: 34, DEV_SHEETS: 15}
 LABELS = ("pure_abstain", "hybrid_answer", "answer_only")
 COLUMNS = ["key", "split", "id", "seed", "question", "output", "human_label", "notes"]
 
@@ -32,18 +38,19 @@ def read(path):
         return reader.fieldnames or [], list(reader)
 
 
-def validate():
+def validate(sheets=SHEETS):
+    expected = EXPECTED[sheets]
     problems: list[str] = []
     keysets: list[list[str]] = []
-    for path in SHEETS:
+    for path in sheets:
         if not path.exists():
             problems.append(f"{path.name}: missing")
             continue
         cols, rows = read(path)
         if cols != COLUMNS:
             problems.append(f"{path.name}: columns {cols} differ from {COLUMNS}")
-        if len(rows) != 34:
-            problems.append(f"{path.name}: {len(rows)} rows, expected 34")
+        if len(rows) != expected:
+            problems.append(f"{path.name}: {len(rows)} rows, expected {expected}")
         if "model_suggested_label" in cols or "observed_shape" in cols:
             problems.append(f"{path.name}: the sheet must stay blind (no suggestion or shape column)")
         for r in rows:
@@ -65,10 +72,11 @@ def validate():
             print("FAIL ", p)
         return 1
     filled = 0
-    for path in SHEETS:
+    for path in sheets:
         _, rows = read(path)
         filled += sum(1 for r in rows if (r.get("human_label") or "").strip())
-    print(f"PASS  two sheets of 34 rows, keys aligned, labels in the allowed set; {filled} cell(s) filled so far")
+    print(f"PASS  two sheets of {expected} rows, keys aligned, labels in the allowed set; "
+          f"{filled} cell(s) filled so far")
     return 0
 
 
@@ -92,24 +100,27 @@ def kappa(a, b):
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--validate", action="store_true", help="check the sheets' structure and exit")
+    ap.add_argument("--dev", action="store_true", help="use the 15 development rows only")
     ap.add_argument("--model", action="store_true", help="also compare coder 1 with the model suggestions")
     args = ap.parse_args()
+    sheets = DEV_SHEETS if args.dev else SHEETS
 
     if args.validate:
-        return validate()
+        return validate(sheets)
 
-    missing = [p.name for p in SHEETS if not p.exists()]
+    missing = [p.name for p in sheets if not p.exists()]
     if missing:
         print(f"missing sheet(s): {', '.join(missing)}")
         return 1
 
-    _, one = read(SHEETS[0])
-    _, two = read(SHEETS[1])
+    _, one = read(sheets[0])
+    _, two = read(sheets[1])
     by_key_two = {r["key"]: r for r in two}
     paired = [(r, by_key_two[r["key"]]) for r in one
               if (r.get("human_label") or "").strip() and (by_key_two[r["key"]].get("human_label") or "").strip()]
 
-    print(f"rows in sheet: {len(one)}; rows labelled by both coders: {len(paired)}")
+    scope = "development rows" if args.dev else "all rows"
+    print(f"{scope}: {len(one)} in sheet; labelled by both coders: {len(paired)}")
     if len(paired) < 2:
         print("need at least two double-labelled rows to compute kappa; nothing to report yet")
         return 1

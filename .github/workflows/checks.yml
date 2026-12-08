@@ -19,9 +19,11 @@ jobs:
 
       - uses: actions/setup-python@v5
         with:
-          # The results were produced on CPython 3.14; requirements.txt pins the
-          # exact measurement libraries that machine used.
-          python-version: "3.14"
+          # Pinned to the exact interpreter that produced the results (CPython 3.14.7,
+          # MSC v.1944), not to a floating minor; requirements.txt pins the libraries.
+          # If this patch is ever absent from the runner's manifest, the job fails here
+          # and the fix is to bump this one line.
+          python-version: "3.14.7"
           cache: pip
 
       - name: Install the measurement environment

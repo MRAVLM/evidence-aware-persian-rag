@@ -5,6 +5,9 @@ agreement and Cohen's κ.
 
 - `labeling_sheet_coder1.csv`, `labeling_sheet_coder2.csv` — identical rows, one file per
   coder. Fill only the `human_label` column (and `notes` if you want a reason).
+- `labeling_sheet_dev_coder1.csv`, `labeling_sheet_dev_coder2.csv` — the same 15
+  development rows alone. Label these first and write the policy down before opening the
+  test rows; `python src/cohen_kappa.py --dev` reports agreement on them.
 - Allowed labels: `pure_abstain` (the refusal sentence and nothing else),
   `hybrid_answer` (refusal first, then content), `answer_only` (an answer with the refusal
   appended). Every one of the 34 outputs contains the canonical refusal sentence.
@@ -15,6 +18,7 @@ agreement and Cohen's κ.
 
 ```
 python src/cohen_kappa.py --validate   # structure only; this is what CI runs
+python src/cohen_kappa.py --dev        # the 15 development rows only
 python src/cohen_kappa.py              # agreement, kappa, CI, and the disagreement list
 python src/cohen_kappa.py --model      # also coder 1 against model_suggested_label
 ```

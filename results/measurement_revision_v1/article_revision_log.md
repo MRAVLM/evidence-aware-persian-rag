@@ -4,8 +4,8 @@ Article and figure changed only after the new tables existed in this folder. Eve
 number below is read from a file in `results/`, never typed from memory.
 
 Build: `paper/paper_en_ieee.tex` → `paper/paper_en_ieee.pdf`
-`md5 a7952aa2a6cd9f609e544fb199d77332`, 171362-byte PDF, **6 pages**, tectonic rc=0,
-text sha256 `bbedda472918306c03ac6d9cb2f3b2d043891a17dc6e988a734162234db520ae` (pdftotext -enc UTF-8).
+`md5 d906499d8f1f70c15a0c32a65e5d7c4e`, 171160-byte PDF, **6 pages**, tectonic rc=0,
+text sha256 `91818563f73af576cbc17e0eb22bc3754cca87fc29fefb81be888ed716baf02c` (pdftotext -enc UTF-8).
 The PDF md5 changes whenever the file is rebuilt, because xdvipdfmx embeds the creation date
 and /ID; the text hash is the stable identity of the content.
 0 overfull boxes, 0 missing characters, Amiri-Regular 31 glyphs (the one Persian
@@ -140,8 +140,8 @@ To keep the six pages, three redundant clauses went: the pooling phrase repeated
 Table V caption, the GiB/MiB duplication in the conclusion (1477 MiB stays), and the VRAM
 sentence in V-F kept its numbers while losing its second pointer at Table VI. Rebuild:
 6 pages, 0 overfull boxes, 0 missing characters, md5
-`a7952aa2a6cd9f609e544fb199d77332`, text sha256
-`bbedda472918306c03ac6d9cb2f3b2d043891a17dc6e988a734162234db520ae`.
+`d906499d8f1f70c15a0c32a65e5d7c4e`, text sha256
+`91818563f73af576cbc17e0eb22bc3754cca87fc29fefb81be888ed716baf02c`.
 
 ## 10. Claim scope, and the checks that now run on every push
 
@@ -161,4 +161,20 @@ rows each --- question and output only, `human_label` empty) with `src/cohen_kap
 agreement, kappa and the disagreement list; `.github/workflows/checks.yml`, which runs the
 unit tests, `verify_numbers`, `check_tables`, `check_table1` and `cohen_kappa.py --validate`
 on every push; and `CITATION.cff` for the release and its two licences. Rebuild: 6 pages,
-0 overfull boxes, 0 missing characters, md5 `a7952aa2a6cd9f609e544fb199d77332`, text sha256 `bbedda472918306c03ac6d9cb2f3b2d043891a17dc6e988a734162234db520ae`.
+0 overfull boxes, 0 missing characters, md5 `d906499d8f1f70c15a0c32a65e5d7c4e`, text sha256 `91818563f73af576cbc17e0eb22bc3754cca87fc29fefb81be888ed716baf02c`.
+
+## 11. The development rows are labelled
+
+The author confirmed the 15 development labels, so `human_label` now holds them in the
+released queue and in coder 1's sheets: 4 `pure_abstain`, 9 `hybrid_answer`, 2
+`answer_only`, with `annotator_id = author` and a dated note. Coder 2's sheets stay empty
+on purpose: writing the same person's labels into both files would report a kappa of 1 that
+measures nothing, so `cohen_kappa.py` still says "labelled by both coders: 0" until a
+second coder fills the blind copies.
+
+Limitations (vi) was corrected with the labels: it no longer says all 34 await labels, and
+now says that 15 development candidates carry the author's own labels, the 19 test
+candidates are unlabelled, no second coder has checked either set, and the strict/lenient
+split reads no label. `status.json` records `human_labels_present: 15` and its scope.
+Rebuild: 6 pages, 0 overfull boxes, 0 missing characters, md5 `d906499d8f1f70c15a0c32a65e5d7c4e`, text sha256
+`91818563f73af576cbc17e0eb22bc3754cca87fc29fefb81be888ed716baf02c`.

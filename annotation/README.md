@@ -13,8 +13,10 @@ agreement and Cohen's κ.
   appended). Every one of the 34 outputs contains the canonical refusal sentence.
 - The sheets are blind: no `model_suggested_label` and no `observed_shape` column, so the
   model's suggestion cannot anchor the coder. Do not open the other coder's file.
-- Do not label `human_label` in `results/measurement_revision_v1/annotation/*.csv`; that
-  column is published empty until the author writes it.
+- `human_label` in the released queue now holds the author's labels for the 15 development
+  rows; the 19 test rows are empty. `labeling_sheet_coder1.csv` carries those 15 labels
+  already, `labeling_sheet_coder2.csv` is deliberately empty: copying one person's labels
+  into both files would report a κ of 1 that means nothing. A second coder fills coder 2.
 
 ```
 python src/cohen_kappa.py --validate   # structure only; this is what CI runs

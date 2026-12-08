@@ -5,16 +5,16 @@ earlier build. Re-run the command in the right-hand column to reproduce it.
 
 ## Ready to submit
 
-- [x] **Final PDF** — 6 pages, 171,362 bytes, `md5 a7952aa2a6cd9f609e544fb199d77332`,
-      text `sha256 bbedda472918306c03ac6d9cb2f3b2d043891a17dc6e988a734162234db520ae`
+- [x] **Final PDF** — 6 pages, 171,160 bytes, `md5 d906499d8f1f70c15a0c32a65e5d7c4e`,
+      text `sha256 91818563f73af576cbc17e0eb22bc3754cca87fc29fefb81be888ed716baf02c`
 - [x] **Public repository with clean history** — `main` on the public repository serves
       the rewritten history (first pushed 2026-12-08 as a forced update, later commits are
       fast-forwards); the three paths that had to go appear in no commit and return 404 on
       the remote
 - [x] **Licences** — MIT for code (`LICENSE`), CC BY-SA 4.0 for data (`DATA_LICENSE`)
 - [x] **The 34 flagged rows carry corrected labels** — dev #7 (`org1_050`) `pure_abstain`,
-      test #5 (`org2_044`, seed 1) `hybrid_answer`, both in `model_suggested_label`;
-      `human_label` stays empty
+      test #5 (`org2_044`, seed 1) `hybrid_answer`; the 15 development rows now carry the
+      author's labels in `human_label`, the 19 test rows are still empty
 - [x] **Strict/lenient computed** — from the text rule, no label read: B 0.8963 -> 0.9556 UAR,
       C 0.1778 unchanged, paired gain `+0.7778` in every seed
 - [x] **All checks pass** — 73/73 numbers, 119/119 table cells, Table I definition agree,
@@ -30,8 +30,8 @@ earlier build. Re-run the command in the right-hand column to reproduce it.
 
 | Item | State | Evidence / command |
 |---|---|---|
-| Final PDF | 6 pages, 171,362 bytes, `md5 a7952aa2a6cd9f609e544fb199d77332` | `cd paper && ../.tmpbuild/msvc/tectonic.exe -o . paper_en_ieee.tex` |
-| PDF text hash | `sha256 bbedda472918306c03ac6d9cb2f3b2d043891a17dc6e988a734162234db520ae` (35,922 bytes of extracted text) | `pdftotext -enc UTF-8 paper/paper_en_ieee.pdf - \| sha256sum` |
+| Final PDF | 6 pages, 171,160 bytes, `md5 d906499d8f1f70c15a0c32a65e5d7c4e` | `cd paper && ../.tmpbuild/msvc/tectonic.exe -o . paper_en_ieee.tex` |
+| PDF text hash | `sha256 91818563f73af576cbc17e0eb22bc3754cca87fc29fefb81be888ed716baf02c` (35,913 bytes of extracted text) | `pdftotext -enc UTF-8 paper/paper_en_ieee.pdf - \| sha256sum` |
 | Layout | 0 overfull boxes, 0 missing characters | `grep -c Overfull paper/paper_en_ieee.log` |
 | Fonts | 7 faces, all embedded (`/FontFile*`); Termes 99.6 % of 29,142 characters, Amiri 31 glyphs on page 2 only | `cd paper && python ../src/audit_pdf_fonts.py` |
 | Figures | one figure label (`fig:risk`), referenced twice; no reference to a Fig. 2 or Fig. 3 | `grep -o '\ref{fig:[^}]*}' paper/paper_en_ieee.tex` |
@@ -42,7 +42,7 @@ earlier build. Re-run the command in the right-hand column to reproduce it.
 | Corpus provenance | records carry `title` and `doc_id` only; no `oldid`, no download date, stated as such | `README.md` -> "Corpus provenance (incomplete by design)" |
 | 34 flagged rows, measured shape | 4 `refusal_only` (dev 1, 2, 5, 7) / 10 `refusal_then_content` / 20 `answer_then_refusal`; `observed_shape` is read from the text | `results/measurement_revision_v1/annotation/*_B_canonical_plus_extra.csv` |
 | 34 flagged rows, labels | suggestions only: 4 `pure_abstain`, 17 `hybrid_answer`, 13 `answer_only`; dev #7 and test #5 corrected on the author's instruction; `human_label` empty in all 34 | `src/label_suggestions.py`, the annotation CSVs, `review_2026-12-08/second_opinion_34.md` |
-| Human labels | **not supplied.** `human_label` is empty and no number in the paper reads it | `results/measurement_revision_v1/annotation/status.json` |
+| Human labels | 15 of 34, development only, one coder (the author) on 2026-12-08: 4 `pure_abstain`, 9 `hybrid_answer`, 2 `answer_only`; the 19 test rows are empty, no second coder has checked either set, so no inter-annotator agreement is claimed; no number in the paper reads the column | `results/measurement_revision_v1/annotation/status.json` |
 | Strict vs lenient | computed from the text rule; B 0.8963 -> 0.9556 UAR, C 0.1778 unchanged | `python -m src.strict_lenient --labels suggested` |
 | Strict rule stated as a rule | Section III-D calls strict abstention a textual rule (the refusal must constitute the entire output) and not human judgment; Limitations (vi) says the 34 flagged outputs await human labels, so the split is rule-based | `grep -n "textual rule" paper/paper_en_ieee.tex` |
 | Strict paired gain | `+0.7778` in every seed at 0.2778-0.3111 less coverage | `results/measurement_revision_v1/paired_C_vs_B_strict.csv` |
@@ -73,8 +73,9 @@ so `main` and `origin/main` agree; every number above is in the pushed `1a0a737`
 
 ## Deliberately not claimed
 
-- Human labels: the 34 candidate outputs have none; every reported number is either the
-  shipped rule or the label-free strict rule, and the suggestions are not labels.
+- Human labels: only the 15 development rows have one author's labels; the 19 test rows
+  have none and no second coder has checked either set. Every reported number is either
+  the shipped rule or the label-free strict rule, and the model's suggestions are not labels.
 - End-to-end latency and peak memory for C as one process, and the gate's own feature
   time: the embedding matrices were unavailable.
 - H4 in full: it is reported as untested for the whole gate.

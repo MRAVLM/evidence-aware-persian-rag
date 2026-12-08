@@ -92,7 +92,7 @@ STAGE_STATUS = [
     {"stage": "4.2 latency label", "status": "done", "reason": "C_latency_composite.csv labels composite estimates; abstract, Table I and Table VI captions, Section V-F and H4 say so"},
     {"stage": "5 ablation/bootstrap", "status": "tables produced", "reason": "Dev-only d/e fit; paired stratified rethresholded and fixed-threshold intervals"},
     {"stage": "6 article/README/judge", "status": "done", "reason": "Article, Figure 2, README and revision log updated after the tables; the second judge's exact model/version/prompt stay unrecorded and are not invented"},
-    {"stage": "7 PDF/pdfinfo/fonts/grep", "status": "done", "reason": "paper_en_ieee.pdf rebuilt: 6 pages, md5 a7952aa2a6cd9f609e544fb199d77332 (text sha256 bbedda472918), 0 overfull boxes, 0 missing characters, Amiri 31 glyphs, removed strings grepped absent"},
+    {"stage": "7 PDF/pdfinfo/fonts/grep", "status": "done", "reason": "paper_en_ieee.pdf rebuilt: 6 pages, md5 d906499d8f1f70c15a0c32a65e5d7c4e (text sha256 91818563f73a), 0 overfull boxes, 0 missing characters, Amiri 31 glyphs, removed strings grepped absent"},
 ]
 
 

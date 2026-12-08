@@ -16,5 +16,6 @@
     "observed_shape is measured from the text: refusal_only, refusal_then_content, answer_then_refusal.",
     "Every one of the 34 candidate outputs contains the canonical refusal sentence."
   ],
-  "human_labels_present": 0
+  "human_labels_present": 15,
+  "human_labels_scope": "development only (15 of 34), single coder (the author), 2026-12-08; the 19 test rows are unlabelled and no second coder has checked either set"
 }

@@ -33,4 +33,4 @@ after_numeric_only فقط دو اصلاح مشخص استخراج عدد را ا
 | 4.2 latency label | done | C_latency_composite.csv labels composite estimates; abstract, Table I and Table VI captions, Section V-F and H4 say so |
 | 5 ablation/bootstrap | tables produced | Dev-only d/e fit; paired stratified rethresholded and fixed-threshold intervals |
 | 6 article/README/judge | done | Article, Figure 2, README and revision log updated after the tables; the second judge's exact model/version/prompt stay unrecorded and are not invented |
-| 7 PDF/pdfinfo/fonts/grep | done | paper_en_ieee.pdf rebuilt: 6 pages, md5 a7952aa2a6cd9f609e544fb199d77332 (text sha256 bbedda472918), 0 overfull boxes, 0 missing characters, Amiri 31 glyphs, removed strings grepped absent |
+| 7 PDF/pdfinfo/fonts/grep | done | paper_en_ieee.pdf rebuilt: 6 pages, md5 d906499d8f1f70c15a0c32a65e5d7c4e (text sha256 91818563f73a), 0 overfull boxes, 0 missing characters, Amiri 31 glyphs, removed strings grepped absent |

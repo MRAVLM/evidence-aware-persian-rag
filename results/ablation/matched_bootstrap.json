@@ -1,0 +1,32 @@
+{
+  "0.689": {
+    "k_answerable": 62,
+    "tau_relevance": 0.6863,
+    "tau_gate": 0.7508,
+    "uar_relevance": 0.2111111111111111,
+    "uar_gate": 0.17777777777777778,
+    "diff": 0.033333333333333326,
+    "diff_items_of_90": 3,
+    "ci95": [
+      -0.05405405405405406,
+      0.12359550561797752
+    ],
+    "excludes_zero": false,
+    "resamples": 10000
+  },
+  "0.700": {
+    "k_answerable": 63,
+    "tau_relevance": 0.6844,
+    "tau_gate": 0.7492,
+    "uar_relevance": 0.2222222222222222,
+    "uar_gate": 0.17777777777777778,
+    "diff": 0.044444444444444425,
+    "diff_items_of_90": 4,
+    "ci95": [
+      -0.04597701149425287,
+      0.13749999999999998
+    ],
+    "excludes_zero": false,
+    "resamples": 10000
+  }
+}

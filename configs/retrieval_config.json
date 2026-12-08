@@ -1,0 +1,12 @@
+{
+  "model": "bge-m3",
+  "k": 5,
+  "k_eval": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "metric": "cosine",
+  "score_normalization": "none"
+}

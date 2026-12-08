@@ -1,0 +1,16 @@
+{
+  "config.yaml": "a4d0f614c8f102534ce8469244ffbdfb095c37eadc20277858a6852a14df2248",
+  "revised/src/audit_pdf_fonts.py": "e43737cf14a968d35076151233b615fabccc92f2cdd2cc1980b55c06590884fa",
+  "revised/src/capture_measurement_command.py": "035171468f7d761dedc7b655d99e99f9faa41c8feca4b7b3bf88ed7ae524f5ef",
+  "revised/src/figures.py": "d2b6d5537568830c654603b484e8ad765420ecda5e53536585006df3826c79b6",
+  "revised/src/matched_bootstrap.py": "0c26daa57766df846b27f07b69bd016c9bc941c7ff16f9dafc536cdfb351a653",
+  "revised/src/measurement_delivery.py": "9fe94c5adb70e8292e7e3b4edce776afafecb31575ea437f0c57b0b8adafa347",
+  "revised/src/measurement_fixes.py": "232e4ef67a285c321e518972bd1f6c325ec5884a24a0e048c9b839f475b5e947",
+  "revised/src/measurement_supplements.py": "3c9f74c28e79bb860991a4fcb286a621f1a847fe893146509a1eff998bba27ad",
+  "revised/src/recompute.py": "28de8f20445782d6ff24805c1b445deda6f689bbb1414365c02d1f5ccd910185",
+  "revised/src/reproduce_measurements.py": "a131d15e4d6219e8d6c32a88d8f33acaf63bf6ac6beded4c0f034fe261b4e8d7",
+  "revised/src/text_utils.py": "71995f015f8133d22368ee21af77beeb1141615bc8bfda60e1b2412fccf96ec0",
+  "revised/src/verify_numbers.py": "605faf9e26b3830ea23bd3f44f02a751131ab188bd68e9efb1e91ed824369d43",
+  "revised/tests/test_measurement_fixes.py": "fc02c5924fc0e8a647c4a01dbe41a9d154fe15c463e098a86746c0568938923d",
+  "scripts/test_abstention_detector.py": "b7d833d8443cdd450fe09cc6c7a696903a6ec06c86c5465bfda7137ee6bf4708"
+}

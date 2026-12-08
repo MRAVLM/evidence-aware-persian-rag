@@ -1,0 +1,14 @@
+{
+  "results/predictions/baseline_dev_seed1.jsonl": "7d2e096e31bf000c82a07789aaf822ddf186fbaaaebfd2e72752ec1380489052",
+  "results/predictions/prompted_dev_seed1.jsonl": "432299a443c2dacaa9330d131e53d1629db256eedcb051952c91a4281d4b2027",
+  "results/predictions/evidence_aware_dev_seed1.jsonl": "a587504768de6a15c644262e5a46dc3d798339397eef3aad28904f9d0684ed0c",
+  "revised/results/predictions/baseline_test_seed1.jsonl": "822993a5c987ebdfb3fbdd73e07321bab7a87beedd6e6a6a9de3c07c85c8fe22",
+  "revised/results/predictions/baseline_test_seed2.jsonl": "fa684fb1dda4dad3181254861202b4b3bec6571409af18d7db286aa436522fa6",
+  "revised/results/predictions/baseline_test_seed3.jsonl": "987c9c8a54e58964cd887422aa55839b9baede75e233551b68edf1f388c8057d",
+  "revised/results/predictions/prompted_test_seed1.jsonl": "6416b43c635dd665fb225e57127267ed02167a189453a9b8752be2e382238b5c",
+  "revised/results/predictions/prompted_test_seed2.jsonl": "6d0df97bd7159f494f2897373faff5383dd76f7d8c94473724cf75c56bc5628f",
+  "revised/results/predictions/prompted_test_seed3.jsonl": "4dd12cbc12b93e8537f415d526da671180f851ad8e04e93f5979ce01022a1fdb",
+  "revised/results/predictions/evidence_aware_test_seed1.jsonl": "6536a2a7fe0ec4452d8e64c411811146a8e7d960635443bfad9d65020dadb351",
+  "revised/results/predictions/evidence_aware_test_seed2.jsonl": "f223dfea28609c36e48949dc0d503e271591c36a46a79413c5127409d9125656",
+  "revised/results/predictions/evidence_aware_test_seed3.jsonl": "64fd02f60ca371159fdac10883b1192ccbb9fcf0cf0cbc6a9f991b6a5a8fd9fd"
+}

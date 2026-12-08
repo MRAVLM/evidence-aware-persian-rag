@@ -1,0 +1,22 @@
+test_bootstrap_reestimates_quantile (test_measurement_fixes.AblationTests.test_bootstrap_reestimates_quantile) ... ok
+test_d_really_excludes_conflict (test_measurement_fixes.AblationTests.test_d_really_excludes_conflict) ... ok
+test_e_includes_conflict (test_measurement_fixes.AblationTests.test_e_includes_conflict) ... ok
+test_ties_are_reported_not_broken (test_measurement_fixes.AblationTests.test_ties_are_reported_not_broken) ... ok
+test_complete_span_normalization (test_measurement_fixes.GoldTests.test_complete_span_normalization) ... ok
+test_micro_macro_are_different (test_measurement_fixes.GoldTests.test_micro_macro_are_different) ... ok
+test_overlap_is_only_proxy (test_measurement_fixes.GoldTests.test_overlap_is_only_proxy) ... ok
+test_cannot_accept_missing_human_identity (test_measurement_fixes.HumanBoundaryTests.test_cannot_accept_missing_human_identity) ... ok
+test_canonical_plus_extra_is_candidate_not_label (test_measurement_fixes.HumanBoundaryTests.test_canonical_plus_extra_is_candidate_not_label) ... ok
+test_human_dev_cases (test_measurement_fixes.HumanBoundaryTests.test_human_dev_cases) ... skipped 'نیازمند ورودی کاربر: HUMAN_DEV_LABELS؛ هیچ برچسب انسانی جعل نشده'
+test_no_label_no_strict_decision (test_measurement_fixes.HumanBoundaryTests.test_no_label_no_strict_decision) ... ok
+test_arabic_output_persian_evidence (test_measurement_fixes.NumericTests.test_arabic_output_persian_evidence) ... ok
+test_legacy_digit_bug_is_exposed (test_measurement_fixes.NumericTests.test_legacy_digit_bug_is_exposed) ... ok
+test_new_number_is_still_found (test_measurement_fixes.NumericTests.test_new_number_is_still_found) ... ok
+test_persian_output_latin_evidence (test_measurement_fixes.NumericTests.test_persian_output_latin_evidence) ... ok
+test_reference_denominator_retains_invalid_refs (test_measurement_fixes.NumericTests.test_reference_denominator_retains_invalid_refs) ... ok
+test_reference_only_is_not_quantity (test_measurement_fixes.NumericTests.test_reference_only_is_not_quantity) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.089s
+
+OK (skipped=1)

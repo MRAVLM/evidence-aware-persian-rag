@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "dev": 90,
+  "test": 180,
+  "error_analysis": 30,
+  "pilot_items_in_dev": 39,
+  "strata": {
+    "education|answerable": {
+      "dev": 8,
+      "test": 30,
+      "error_analysis": 5
+    },
+    "education|insufficient_evidence": {
+      "dev": 9,
+      "test": 31,
+      "error_analysis": 5
+    },
+    "it|answerable": {
+      "dev": 8,
+      "test": 30,
+      "error_analysis": 5
+    },
+    "it|insufficient_evidence": {
+      "dev": 9,
+      "test": 31,
+      "error_analysis": 5
+    },
+    "org|answerable": {
+      "dev": 9,
+      "test": 30,
+      "error_analysis": 5
+    },
+    "org|insufficient_evidence": {
+      "dev": 8,
+      "test": 28,
+      "error_analysis": 5
+    }
+  }
+}

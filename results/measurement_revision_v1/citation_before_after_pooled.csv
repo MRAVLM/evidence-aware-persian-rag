@@ -1,0 +1,4 @@
+﻿system,historical_valid_refs_only_micro,historical_valid_refs_only_macro,historical_citation_count,historical_cited_answer_count,lexical_proxy_micro,lexical_proxy_macro,lexical_proxy_correct_citations,lexical_proxy_citation_count,lexical_proxy_cited_answer_count,span_gold_micro,span_gold_macro,span_gold_correct_citations,span_gold_citation_count,span_gold_cited_answer_count
+baseline,0.9666666666666667,0.9661016949152542,60,59,0.9508196721311475,0.95,58,61,60,0.6557377049180327,0.65,40,61,60
+prompted,0.8775510204081632,0.9022727272727273,98,88,0.8514851485148515,0.890909090909091,86,101,88,0.6039603960396039,0.6414772727272727,61,101,88
+evidence_aware,0.9428571428571428,0.9411764705882353,35,34,0.9166666666666666,0.9142857142857143,33,36,35,0.6111111111111112,0.6,22,36,35

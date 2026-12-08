@@ -1,0 +1,25 @@
+{
+  "judge": {
+    "model": "qwen2.5:1.5b-instruct",
+    "quantization": "Q4_K_M",
+    "backend": "ollama",
+    "load_seconds": 2.4,
+    "host": "http://127.0.0.1:11434",
+    "num_ctx": 2048,
+    "vram_baseline_mb": 1431.0,
+    "warmup_seconds": 2.4
+  },
+  "memory": {
+    "peak_rss_mb": 79.9,
+    "peak_vram_mb": 2626.0,
+    "baseline_vram_mb": 1431.0,
+    "peak_vram_delta_mb": 1195.0,
+    "gpu_present": true
+  },
+  "n_items": 180,
+  "n_judged_now": 163,
+  "n_reused_from": 17,
+  "reused_from": "baseline",
+  "seconds": 4.3,
+  "finished_at": "2026-12-03T12:51:53+00:00"
+}

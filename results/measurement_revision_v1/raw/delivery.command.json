@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "python",
+    "-m",
+    "revised.src.measurement_delivery"
+  ],
+  "cwd": "C:\\Users\\amir\\Desktop\\Persian RAG Abstention Project",
+  "exit_code": 0
+}

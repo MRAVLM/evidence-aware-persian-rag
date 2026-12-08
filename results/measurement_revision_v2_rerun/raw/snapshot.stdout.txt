@@ -1,0 +1,1 @@
+{"command": "snapshot", "protected_files": 357, "manifest": "revised\\results\\measurement_revision_v2_rerun\\preservation_manifest.json"}

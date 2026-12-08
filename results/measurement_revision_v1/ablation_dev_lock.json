@@ -1,0 +1,48 @@
+{
+  "trained_on": "dev",
+  "dev_features_sha256": "fd1b38db605aaf77d01476f56d2d7b9ee237efe1856e9a85c0d9f88b8c14d205",
+  "dev_split_sha256": "31c9f44881336e60ea4d38cee8029ac2b489e6134051dcf59ca1537d5a23619c",
+  "selected": {
+    "d_coverage_consistency": {
+      "tau": 0.7468,
+      "dev_balanced_accuracy": 0.8777777777777778,
+      "weights": [
+        0.8,
+        0.2,
+        0.0
+      ],
+      "n_weight_candidates": 11
+    },
+    "e_full_with_conflict": {
+      "tau": 0.7468,
+      "dev_balanced_accuracy": 0.8777777777777778,
+      "weights": [
+        0.8,
+        0.2,
+        0.0
+      ],
+      "n_weight_candidates": 66
+    }
+  },
+  "r_t_bounds_dev": {
+    "r": [
+      0.461021363735199,
+      0.8248558044433594
+    ],
+    "t": [
+      0.3333333333333333,
+      1.0
+    ]
+  },
+  "tie_break": "first maximum BA, weights ascending then tau ascending",
+  "feature_source": "archived calibrated components; not newly computed embeddings",
+  "bootstrap_targets_predeclared": [
+    0.6,
+    0.65,
+    0.689,
+    0.7,
+    0.8
+  ],
+  "bootstrap_resamples": 10000,
+  "rng_seed": 0
+}

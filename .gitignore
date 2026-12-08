@@ -43,3 +43,15 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+# portable TeX toolchain downloaded on 2026-12-05 (122 MB, not part of the paper)
+.tmpbuild/
+
+# local archive of superseded drafts and helper scripts: absolute paths of this machine
+.archive_local/
+
+# rendered page previews used for review, not part of the paper
+review_2026-12-08/
+
+# working copy of the pre-revision project the author dropped in for reference;
+# it duplicates data/ and results/ and carries older drafts
+LAST PROJECT EDIT/

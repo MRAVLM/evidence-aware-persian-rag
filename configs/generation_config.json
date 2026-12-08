@@ -1,0 +1,17 @@
+{
+  "temperature": 0.3,
+  "top_p": 0.9,
+  "top_k": 40,
+  "repeat_penalty": 1.1,
+  "max_tokens": 130,
+  "stop_sequences": [
+    "پرسش:",
+    "\n\n\n"
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "abstention_phrase": "شواهد موجود برای پاسخ قطعی کافی نیست."
+}

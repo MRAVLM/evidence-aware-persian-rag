@@ -1,0 +1,22 @@
+{
+  "judge": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "quantization": "Q4_0",
+    "backend": "llama_cpp",
+    "load_seconds": 0.7,
+    "n_ctx": 2048,
+    "model_size_mb": 1016.8,
+    "gpu_offload_layers": 0
+  },
+  "memory": {
+    "peak_rss_mb": 1955.9,
+    "peak_vram_mb": null,
+    "gpu_present": false
+  },
+  "n_items": 39,
+  "n_judged_now": 7,
+  "n_reused_from": 0,
+  "reused_from": null,
+  "seconds": 7.1,
+  "finished_at": "2026-12-02T16:51:06+00:00"
+}

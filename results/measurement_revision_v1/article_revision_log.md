@@ -1,0 +1,123 @@
+# Article revision log (after the tables were produced)
+
+Article and figure changed only after the new tables existed in this folder. Every
+number below is read from a file in `results/`, never typed from memory.
+
+Build: `paper/paper_en_ieee.tex` → `paper/paper_en_ieee.pdf`
+`md5 9dab572bccefe3ee6c82f4d942b12111`, 170538-byte PDF, **6 pages**, tectonic rc=0,
+text sha256 `57dfb55cfe178cd2d4776103b8fee621a6bf6f4dfe6f7f41092b1d7a896e78dd` (pdftotext -enc UTF-8).
+The PDF md5 changes whenever the file is rebuilt, because xdvipdfmx embeds the creation date
+and /ID; the text hash is the stable identity of the content.
+0 overfull boxes, 0 missing characters, Amiri-Regular 31 glyphs (the one Persian
+sentence), TeX Gyre Termes 99.8 % of all characters.
+
+## 1. Abstention definition
+
+The paper keeps the historical *lenient* rule and says so; no strict column is
+reported. `decisions_strict_lenient.csv` leaves every strict row empty with
+`نیازمند ورودی کاربر`.
+
+## 2. Gold chunk
+
+`retrieval_by_definition.csv`, test, 90 answerable items:
+
+| gold | Recall@1 | Recall@5 | MRR@5 |
+|---|---|---|---|
+| lexical proxy (historical) | 0.9556 | 1.0000 | 0.9713 |
+| span gold (primary) | 0.7667 | 0.9889 | 0.8526 |
+
+Text now names the half-span rule a *lexical proxy* and gives the span-gold numbers
+beside it. Citation precision is stated as micro over all numeric brackets (out-of-range
+counted wrong) and macro over citing answers; `citations_micro_macro.csv`.
+
+Table I's citation column had kept the historical denominator (valid stored references
+only, macro over citing answers: A 96.6, B 90.2, C 93.5), which no longer matched that
+definition. The column now prints the Section IV-D micro average over all numeric
+brackets against span gold, computed over 20, 34 and 12 citations per seed: A 65.7
+$\pm$ 1.7, B 60.3 $\pm$ 3.3, C 60.3 $\pm$ 9.7. The two numbers quoted in Section V-E
+follow the same column, and the caption names the micro denominator instead of
+describing a per-answer average. `src/check_table1.py` recomputes each cell from
+`citations_micro_macro.csv` and fails if the LaTeX and the definition diverge.
+`src/check_tables.py` parses the printed rows of Tables I--IV and compares all 101
+cells with `results/recomputed.json`, `results/gate_ablation.json`,
+`results/ablation/matched_coverage.csv`, `results/measurement_revision_v1/` and the
+prediction metadata (`vram_per_seed`, `peak_rss_mb`); it prints PASS/FAIL per cell and
+exits non-zero on any mismatch. Current run: 101/101 PASS.
+
+## 3. Error taxonomy
+
+`taxonomy_per_item.csv` (`after_numeric_and_span_gold` column) is the source for Figure 2
+and Section V-D: one citation definition everywhere, the whole gold span, as in Table I.
+The proxy column (`after_numeric_only`) is quoted once, as a sensitivity sentence: 200,
+172 and 148 citation errors instead of 213, 185 and 159.
+
+`paper/figures/fig_errors.png` was regenerated from that column by
+`src/figures.py:errors()`, with the `evidence_misjudgment` bar labelled *off-target*
+(the old label *misjudgment* described A's and B's errors wrongly); the archived
+`reports/error_analysis.json` is no longer the source of the bars.
+
+## 4. Gate cost
+
+`gate_timing_before_after.csv` has no measured feature time (no stored embedding
+matrices). The table row “Gate arithmetic” became “Gate replay”, C's latency is called a
+*composite estimate* in the abstract, Table I caption, Table VI caption and Section V-F,
+and the sentence claiming the arithmetic “was timed” is gone. H4 is no longer stated as
+“neither latency nor peak memory rises”.
+
+## 5. Ablation and bootstrap
+
+`ablation_before_after.csv`, `matched_coverage_*.csv`, `bootstrap_estimands.json`. The
+text keeps the frozen τ*=0.75 for the deployed system and describes the 0.7468 grid
+argmax as the same development optimum with one more accepted answerable item.
+
+## 6. Wording
+
+| removed / changed | replacement | evidence |
+|---|---|---|
+| “refuses an answerable one once in 270” | “refuses no answerable one” | `decisions_strict_lenient.csv`: A wrong abstentions 0 |
+| “chunks of at most 110 words” | “aimed at 110 words … 31 exceed that target, the longest 212” | `corpus.jsonl`: 31 chunks > 110, max 212 |
+| “Only where the gate accepts everything … a gate that never abstains” | at τ=0.10 (lowest searched) it still refuses five IE items, coverage 1.00, UAR 0.941 | per-item `S` in the test predictions |
+| “risk–coverage plane / curve” | “UAR–coverage operating curve” | `uar_coverage_operating_curve.csv` (with `ie_share_among_answers`) |
+| “Splits are stratified by label, domain and subtype” | “balanced by domain and label rather than exactly stratified”, with the per-domain counts | `data/splits/*.jsonl` cross-tab |
+| “answer terms checked absent from the corpus” | absent-term list stored for 38/90 test and 20/45 dev IE items; the rest rest on the annotator's note | `verified_absent_terms` field |
+| “reproduces across runtimes”, “transfers across runtimes” | decision is a deterministic function of the frozen scores; no transfer claim | `seeded_decision_changes.csv`, replay note |
+| “accuracy differences remain an upper bound” | “probably optimistic” | judge sample limits |
+| “independent, larger model of a different family” | family-level record only (Claude), version/prompt/date not stored, 30 rows over 23 distinct questions, C's rows repeat A's | `reports/test_judge_validation_sample.json`, `results/acquired/judge_trace.json` |
+| “26 unit tests” | 16 compatibility cases, 9 citation cases, 17 regression tests | `scripts/test_abstention_detector.py`, `tests/` |
+| English refusal sentence ×2 | the Persian sentence once, one English gloss | `configs/prompts/abstention_text_system_c.txt` |
+| “+0.72 … in every seed” | “+0.71 to +0.72 … 0.711, 0.722 and 0.722 by seed” | `paired_C_vs_B.csv` |
+
+## 7. Not done
+
+- Strict abstention metrics: no human labels.
+- Measured gate-feature time: no embedding matrices.
+- Dev seeds 2–3: no files.
+- Re-adjudication with a masked, deduplicated sample and the second model's exact
+  identity: not performed, and the identity is not recoverable from the archive.
+
+## 8. Second review round (twelve items)
+
+| # | item | what changed |
+|---|---|---|
+| 1 | hybrid policy absent | III-D says a refuse-then-answer output counts as an answer under the *lenient* rule and that the strict counts need the 19 test and 15 development labels; Limitations gains (vi) |
+| 2 | two citation definitions | Figure 2, its caption and V-D now use span gold like Table I; the lexical proxy survives as one sensitivity sentence |
+| 3 | draft-history sentences | removed; V-B keeps one clause on the positive class (answerable) |
+| 4 | bootstrap interval | V-B prints the released paired table: $[-0.078,+0.178]$ rethresholded, $[-0.044,+0.133]$ at fixed thresholds, estimand named |
+| 5 | H4 overclaim | “H4 could not be tested for the full gate”, measured parts only |
+| 6 | “Table III settles it” | “Compared at equal coverage (Table III)”, duplicated sentence merged |
+| 7 | “12 % between seeds” | 22, 25 and 7 items of 180 for seed pairs 1–2, 1–3 and 2–3 |
+| 8 | “misjudgment” label | off-target, and the bar chart became Table~IV (3 systems $\times$ 6 types) because 7.6 pt axis type was too small; Fig.~1 was redrawn at 9 pt base so the printed type is 8.5 pt |
+| 9 | conclusion said risk–coverage | UAR–coverage |
+| 10 | unevidenced replay claim in VI | deleted |
+| 11 | per-seed intervals | $+0.711$ $[0.60,0.81]$, $+0.722$ $[0.62,0.82]$, $+0.722$ $[0.62,0.82]$ |
+| 12 | no artefact link | the conclusion points at the project repository; the repository was still empty on 2026-12-08 |
+| — | abstract | replaced with the shorter version; no VRAM is attributed to the gate's own compute |
+
+`src/verify_numbers.py` grew from 34 to 60 checks: the two paired estimands, the
+per-seed C-vs-B gains and intervals, the seed-pair decision changes, and the span-gold
+taxonomy counts now printed in V-D.
+
+The fixed Persian refusal sentence did not set in reading order: XeTeX laid the run out
+left to right, so the words printed in reverse sentence order. `\TeXXeTstate=1` with
+`\beginR … \endR` fixes it; the build was checked against the character x-coordinates in
+the PDF (rightmost word `شواهد`) and by eye on page 2.

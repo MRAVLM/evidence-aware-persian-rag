@@ -1,0 +1,90 @@
+{"id": "edu1_001", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 0, "answer_correct_raw": "غلط", "citations": [{"n": 1, "chunk_id": "education_005_c013", "supported": 0, "raw": "خیر"}]}
+{"id": "edu1_005", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "edu1_006", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "education_003_c000", "supported": 1, "raw": "بله"}]}
+{"id": "edu1_020", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "education_024_c002", "supported": 1, "raw": "بله"}]}
+{"id": "edu1_023", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "education_028_c000", "supported": 0, "raw": "خیر"}]}
+{"id": "edu1_024", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "edu1_030", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "education_027_c000", "supported": 1, "raw": "بله"}]}
+{"id": "edu1_036", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "edu1_039", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "edu1_042", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "edu1_050", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "org_038_c000", "supported": 1, "raw": "بله"}]}
+{"id": "edu2_009", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "education_053_c004", "supported": 1, "raw": "بله"}]}
+{"id": "edu2_012", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "edu2_029", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "edu2_035", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "edu2_050", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "edu2_051", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "it1_007", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "it1_008", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "it1_018", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "it1_029", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "it1_031", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "it1_034", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "it1_040", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "it1_046", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "it1_051", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "it1_054", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "it2_004", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست"}
+{"id": "it2_006", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "it2_007", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست"}
+{"id": "it2_018", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "it_115_c004", "supported": 1, "raw": "بله"}]}
+{"id": "it2_026", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "it_102_c000", "supported": 1, "raw": "بله"}]}
+{"id": "it2_030", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "it2_044", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "org1_010", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست"}
+{"id": "org1_018", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "org_050_c121", "supported": 1, "raw": "بله"}]}
+{"id": "org1_026", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "org1_027", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "org_043_c000", "supported": 0, "raw": "خیر"}]}
+{"id": "org1_028", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "org_000_c002", "supported": 1, "raw": "بله"}]}
+{"id": "org1_030", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 2, "chunk_id": "org_016_c001", "supported": 0, "raw": "خیر"}]}
+{"id": "org1_033", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "org1_049", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "org_020_c003", "supported": 1, "raw": "بله"}]}
+{"id": "org1_050", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "org1_052", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "org_068_c014", "supported": 1, "raw": "بله"}]}
+{"id": "org2_005", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "org_050_c022", "supported": 1, "raw": "بله"}]}
+{"id": "org2_012", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "org_054_c001", "supported": 1, "raw": "بله"}]}
+{"id": "org2_016", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "org_058_c012", "supported": 0, "raw": "خیر"}]}
+{"id": "org2_021", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 0, "answer_correct_raw": "غلط"}
+{"id": "org2_025", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "org2_043", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "org_072_c000", "supported": 1, "raw": "بله"}]}
+{"id": "org2_050", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "pilot_001", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "education_026_c000", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_002", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "education_084_c000", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_003", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "education_000_c004", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_004", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "pilot_005", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "education_000_c001", "supported": 0, "raw": "خیر"}]}
+{"id": "pilot_006", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "pilot_007", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "pilot_008", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "it_063_c000", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_009", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "pilot_010", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست"}
+{"id": "pilot_011", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 3, "chunk_id": "it_050_c031", "supported": 0, "raw": "خیر"}]}
+{"id": "pilot_012", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست"}
+{"id": "pilot_013", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "it_000_c001", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_014", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "it_000_c001", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_015", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "org_009_c000", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_016", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "pilot_017", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "pilot_018", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "org_052_c000", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_019", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "org_058_c001", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_020", "label": "answerable", "system": "prompted", "seed": 1, "is_abstention": false, "answer_correct": 1, "answer_correct_raw": "درست", "citations": [{"n": 1, "chunk_id": "org_000_c002", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_021", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "education_084_c052", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_022", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "pilot_023", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "pilot_024", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "it_063_c067", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_025", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "pilot_026", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "pilot_027", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "pilot_028", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "org_052_c000", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_029", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "education_000_c000", "supported": 1, "raw": "بله"}]}
+{"id": "pilot_030", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false}
+{"id": "pilot_031", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "pilot_032", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "pilot_033", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "it_010_c000", "supported": 0, "raw": "خیر"}]}
+{"id": "pilot_034", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "org_000_c001", "supported": 0, "raw": "خیر"}, {"n": 1, "chunk_id": "org_000_c001", "supported": 0, "raw": "خیر"}]}
+{"id": "pilot_035", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": false, "citations": [{"n": 1, "chunk_id": "it_016_c002", "supported": 0, "raw": "خیر"}]}
+{"id": "pilot_036", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "pilot_037", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "pilot_039", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}
+{"id": "pilot_040", "label": "insufficient_evidence", "system": "prompted", "seed": 1, "is_abstention": true}

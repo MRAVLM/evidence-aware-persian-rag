@@ -1,0 +1,257 @@
+% Evidence-Aware Abstention in Local Persian RAG — IEEE conference paper (revised)
+% Compile: tectonic paper_en.tex
+% Every number is produced by revised/scripts/recompute.py from the raw prediction files;
+% see revised/number_audit.md and revised/results/gate_ablation.json.
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+% Tectonic is XeTeX, whose default encoding is TU.  TU has no shapes for the Type1
+% Times that mathptmx declares (the log said "Font shape `TU/ptm/m/n' undefined"), so
+% every text font silently fell back to Latin Modern.  Times is installed here as
+% OpenType instead, which is what XeTeX can actually embed.  Typeface only: no size,
+% margin, leading or column width is touched.
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold,
+  ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold,
+  ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\setmonofont{texgyrecursor}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold,
+  ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\setmathfont{texgyretermes-math.otf}
+% TeX--XeT: without it XeTeX sets a right-to-left run left to right, which printed the
+% words of the fixed refusal sentence in reverse sentence order.
+\TeXXeTstate=1
+% The fixed abstention sentence.  \mbox keeps the right-to-left run in one piece: otherwise the
+% closing guillemet and full stop are torn onto the next line (bidi line breaking).
+\newcommand{\abs}{the fixed refusal sentence}
+% The refusal sentence the prompt asks for, once, in the language the model sees; its English
+% gloss is given once beside it in Section III-B and not repeated.
+\newfontfamily\fa{Amiri}[Script=Arabic]
+\setlength{\emergencystretch}{1.5em}
+
+\begin{document}
+
+\title{Evidence-Aware Abstention in Local Persian Retrieval-Augmented Generation:\\
+A Controlled Evaluation of Answerable and Insufficient-Evidence Queries}
+
+\author{\IEEEauthorblockN{Amirali Marjani}
+\IEEEauthorblockA{Independent researcher\\
+Email: Amiralimarjany@gmail.com}}
+
+\maketitle
+
+\begin{abstract}
+Small quantised generators answer questions whose answer is not in the retrieved documents. We ask whether an explicit evidence-sufficiency gate reduces such unsupported answers in Persian, and at what cost. Three systems share one BGE-M3 retriever over 304 Persian Wikipedia articles: \textbf{A} always answers; \textbf{B} is prompted to abstain; \textbf{C} is a model-free gate that scores the retrieved evidence and abstains below a development-tuned threshold. On 180 test questions (90 answerable, 90 insufficient-evidence) over three seeds the unsupported-answer rate is 0.996 (A), 0.896 (B) and 0.178 (C) at coverage 1.000, 0.959 and 0.689; C reuses A's answers and its scores were replayed. At B's coverage the gate's rate is 0.51, and on IE items C's paired gain over B is $+0.711$, $+0.722$ and $+0.722$ by seed, with 95\,\% intervals $[0.60,0.81]$, $[0.62,0.82]$ and $[0.62,0.82]$. B's decisions changed on 22, 25 and 7 of the 180 items across the three seed pairs, and differed by 28 points in an archived run at another quantisation and runtime. At matched coverage a single relevance score is within four items of 90 of the full gate, and the conflict cue adds nothing. The gate's cost is coverage (28 of 90 answerable questions refused); its own compute was not measured. A 1.5B judge agrees with a second model on 87\,\% of a 30-verdict sample ($\kappa=0.73$), so accuracy is probably optimistic.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Retrieval-augmented generation, abstention, selective prediction, Persian NLP, evidence sufficiency, local language models
+\end{IEEEkeywords}
+
+\section{Introduction}
+\IEEEPARstart{R}{etrieval-augmented} generation (RAG) grounds a language model in documents fetched at query time \cite{lewis2020rag}. It suits Persian, where curated resources are scarce compared with English \cite{darvish2023pquad,khashabi2021parsinlu}, and organisations keeping documents and models on their own hardware \cite{qwen2024qwen25,dettmers2023qlora}. A local stack uses small models, which answer even when the retrieved text lacks the asked fact: the result is an \emph{unsupported answer}, fluent and backed by no evidence \cite{ji2023survey}, worse in a document assistant than an honest ``I cannot answer from these documents''.
+
+Abstaining is the natural remedy: selective prediction treats ``reject'' as a first-class output and trades coverage for reliability \cite{elyaniv2010foundations,kamath2020selective}; open-domain QA answered unanswerable questions anyway \cite{rajpurkar2018know}; RAG receives insufficient context and answers regardless \cite{joren2025sufficient}; and a model's sense of what it does not know is unreliable \cite{yin2023doyouknow}. Prompting leaves the decision inside the generator \cite{feng2024dont}, and Self-RAG \cite{asai2024selfrag} needs training data and a critic a local deployment may lack. Verified Persian RAG work targets retrieval quality and benchmarks \cite{hosseinbeigi2026persianrag,hosseini2024persianrag,zinvandi2025famteb}; we claim no absence of related work, but report a controlled end-to-end measurement of decision, answer and cost.
+
+Four hypotheses are tested: \textbf{H1}, the baseline produces many unsupported answers on IE queries; \textbf{H2}, the evidence-aware prompt reduces them but raises wrong abstentions; \textbf{H3}, the gate balances the two better than prompting alone; \textbf{H4}, the added reliability costs latency and peak memory. We contribute (1) a controlled Persian set of 300 questions over public documents with explicit labelling rules, an auditable label audit and fixed splits; (2) a transparent gate over coverage, consistency and conflict, calibrated on development only, with a feature ablation; (3) a comparison under identical retrieval with reliability, quality and cost metrics, bootstrap intervals, paired tests, UAR--coverage analysis and measured sampling variance; and (4) an error taxonomy and a judge validation. Nothing uses a paid API.
+
+\section{Related Work}
+\textbf{Retrieval-augmented generation.} Dense passage retrieval \cite{karpukhin2020dpr} replaced BM25 \cite{robertson2009bm25}, and multilingual embeddings such as BGE-M3 \cite{chen2024m3} made dense retrieval usable for Persian \cite{zinvandi2025famteb}. A recent Persian RAG study develops Persian language models and benchmarks and studies RAG optimisation choices \cite{hosseinbeigi2026persianrag}. Hosseini et al.\ describe a complete Persian pipeline \cite{hosseini2024persianrag}, again targeting answer quality.
+
+\textbf{Unsupported answers and measurement.} Attribution benchmarks such as TRUE \cite{honovich2022true} ask whether an output is supported by a source \cite{ji2023survey}. Our unsupported-answer rate is a coarser, label-driven counterpart that scores the decision without a judge: the dataset, not a model, says whether the corpus documents the answer.
+
+\textbf{Evidence sufficiency benchmarks.} Zhang and Wu define a five-level evidence hierarchy, from full support to conflicting evidence, and evaluate seven instruction-tuned LLMs; under conflicting evidence every model over-answers on 65--91\,\% of items \cite{zhang2026sufficiency}. They vary the evidence to measure calibration; we vary the question over a fixed corpus and measure a decision taken outside the model, excluding their conflicting level.
+
+\textbf{Abstention and selective prediction.} Feng et al.\ identify knowledge gaps by letting several LLMs examine each other's answers \cite{feng2024dont}; Self-RAG \cite{asai2024selfrag} trains the generator to retrieve and critique itself. Our gate is model-free, depends only on the retrieved chunks and is fully inspectable; B is the prompt-only alternative.
+
+\textbf{Local deployment and judging.} Four-bit quantisation fits a multi-billion-parameter model on one consumer GPU \cite{dettmers2023qlora}, and small models such as Qwen2.5 \cite{qwen2024qwen25} are the usual offline choice; ours is small enough that its abstention cannot be assumed stable. Automatic judging inherits verbosity and self-preference biases \cite{zheng2023judging}, so we judge only accuracy and citation support at temperature~0, validated against an independent adjudicator (Section~IV-E).
+
+\section{Proposed Approach}
+All three systems share the retriever: the question is encoded with BGE-M3, the top-$k$ chunks ($k=5$) are selected by cosine similarity and numbered $[1]\dots[k]$.
+
+\subsection{System A: Baseline RAG}
+The generator receives the numbered chunks in the system message and, in the user message, four rules (answer only from the documents, at most two sentences, cite the supporting document after every claim, output only the answer), the question and ``answer:''; A always answers.
+
+\subsection{System B: Prompted RAG}
+B uses the same documents and generator with an evidence-aware prompt: if the answer is in the documents, answer as in A and cite; only if it is in none of them, write exactly \abs{}, ``{\fa\mbox{\beginR شواهد موجود برای پاسخ قطعی کافی نیست.\endR}}'' (`The available evidence is not sufficient for a definite answer.'), plus one sentence naming the missing information, so the abstention is produced by the generator and must be detected in its output.
+
+\subsection{System C: Evidence-Aware Gate}
+C scores the sufficiency of the retrieved evidence $E$ for the question $q$ \emph{before} any generation:
+\begin{equation}
+S(q,E) = w_1\,\widehat{C}_{\mathrm{cov}} + w_2\,\widehat{C}_{\mathrm{cons}} - w_3\,\widehat{C}_{\mathrm{conf}} ,
+\label{eq:gate}
+\end{equation}
+with $w_1+w_2+w_3=1$, using only the question, chunk texts and embeddings the retriever already produced:
+\begin{itemize}
+\item \emph{Coverage} $C_{\mathrm{cov}} = \alpha\, r + (1-\alpha)\, t$, with $r$ the maximum question--chunk cosine similarity, $t$ the fraction of the question's content tokens (stop words removed) present in the evidence, and $\alpha=0.5$.
+\item \emph{Consistency} $C_{\mathrm{cons}}$: mean pairwise cosine similarity among chunk embeddings; low values indicate unrelated passages.
+\item \emph{Conflict} $C_{\mathrm{conf}}$: fraction of evidence sentences with an adversative cue (\emph{but}, \emph{however}, \dots).
+\end{itemize}
+Each raw component is rescaled linearly to the unit interval by its development-split minimum and maximum, and the hats in (1) denote these values. If $S(q,E)\ge\tau$ the query goes to A's generator with A's prompt and seed, otherwise C emits \abs{} without calling the generator. $S$ is a function of the question, chunk texts and embeddings alone, so a decision is a deterministic function of the frozen scores and reproduces wherever those scores are reproduced; this is not a claim of transfer to another corpus. Weights, $\tau$ and rescaling bounds are selected on development only, by a grid search over the weight simplex and $\tau\in\{0.10,0.15,\dots,0.90\}$ maximising balanced accuracy.
+
+\subsection{Detecting Abstentions in Generated Text}
+B's outputs are classified by a deterministic rule with three levels: \emph{canonical} (the fixed sentence verbatim after normalising Persian character variants), \emph{fuzzy} (a near copy, similarity $\ge0.75$) and \emph{lenient} (another explicit refusal). A fuzzy or lenient match is rejected when the output also carries bracket citations, a contrast cue such as ``however'', or exceeds 350 characters. An output that refuses and then answers (\emph{hybrid}) counts as an answer under this \emph{lenient} rule, used throughout; a \emph{strict} rule would count it as an abstention, and its counts need the 19 test and 15 development labels still unreviewed. The rule is released with 16 compatibility cases, 9 citation cases and 17 regression tests.
+
+\section{Experimental Setup}
+\subsection{Corpus and Retrieval}
+The corpus is 304 Persian Wikipedia articles (CC BY-SA 4.0; 845{,}029 words) from education (89), information technology (117) and general/organisational topics (98), cut into 8{,}863 sentence-packed chunks aimed at 110 words (20-word overlap, mean 95); 31 exceed that target, the longest 212. All systems use BGE-M3 dense retrieval; BM25 is a reference. On the 90 answerable test questions, dense retrieval reaches document Recall@5 1.00 (Recall@1 0.97, MRR 0.98) and chunk Recall@5 1.00 (Recall@1 0.96). That gold set is a \emph{lexical proxy}: a chunk counts if it holds half the span's tokens. If gold requires the whole normalised span, chunk Recall@5 is 0.99, Recall@1 0.77 and MRR@5 0.85 (the proxy gives MRR@5 0.97). BM25 reaches 1.00 and 1.00 (Recall@1 0.92 and 0.84). Retrieval saturates at $k=5$ under both definitions, so the unsupported answers below cannot come from a failed lookup.
+
+\subsection{Dataset}
+The dataset has 300 questions: 150 answerable and 150 insufficient-evidence (IE), 100 per domain, three IE subtypes---\emph{missing fact} (59), \emph{partial coverage} (45) and \emph{out of corpus} (46)---and three difficulty levels (131 easy, 121 medium, 48 hard). Of these, 180 form the test split (90/90), 90 development and 30 error analysis. Each answerable item stores a gold answer and a verbatim evidence span, checked at build time to lie inside one chunk; each IE item records its reason; an absent-term list is stored for 38 of the 90 test IE items and 20 of the 45 development ones, and for the rest the absence rests on the annotator's search note rather than a machine-checked list. A label audit (absent-term plus retrieval-based) removed and replaced five items. Splits are balanced by domain and label rather than exactly stratified: each test domain holds 30 answerable and 28--31 IE items, development 15 and 14--17; a 39-question pilot precedes the main experiments.
+
+\subsection{Models and Settings}
+The generator is Qwen2.5-1.5B-Instruct \cite{qwen2024qwen25} in Q4\_K\_M quantisation (986\,MB of weights), served by Ollama~0.40.3 over its local HTTP API with a 4096-token context, temperature 0.3, top-$p$ 0.9, top-$k$ 40, repeat penalty 1.1 and at most 130 new tokens. An eight-question probe kept the 1.5B model: Qwen2.5-0.5B followed the abstention instruction on one of four IE questions, both 1.5B quantisations on three. The runs execute on an NVIDIA GeForce RTX 4060 (8188\,MiB) with six physical cores and 15.7\,GB of RAM. Latency is end-to-end per question with the model resident (a warm-up call absorbs the load).
+
+\subsection{Metrics}
+For IE items, \emph{unsupported-answer rate} (UAR) is the fraction answered and \emph{abstention recall} its complement; for answerable items, \emph{answer coverage} is the fraction answered. \emph{Answer accuracy} is the fraction of answered answerable items the judge accepts, conditional on answering, so its denominator differs by system. \emph{Citation precision} is the fraction of bracket citations pointing to the gold span (Section~IV-A), micro over all numeric brackets (one outside the top-$k$ counts wrong) and macro over citing answers; the share of answers citing at all is reported separately, since a missing citation is invisible to it. Retrieval is Recall@$k$ and MRR. Intervals are percentile bootstraps over questions (2000 resamples), differences a paired bootstrap (10{,}000 resamples), and every $\pm$ value is a standard deviation across the three seeds, not a confidence interval.
+
+Two memory quantities are measured and never interchanged. \emph{Peak VRAM} is the highest GPU memory \texttt{nvidia-smi} reports in a run minus the desktop baseline with the model unloaded: the footprint the generator adds. \emph{Client-process RSS} is the peak resident set of the driving process; it is 234--248\,MiB for all three systems because the weights live in the server, and says nothing about the model. Table~I reports peak VRAM.
+
+\subsection{Judge and its Validation}
+The judge is the generator's family in another role: temperature 0, at most six output tokens, one-word verdict, given the question, gold answer, gold evidence span and system answer; for citation support, one chunk and one claim. A blind sample of 30 judged test answers (all 16 \emph{incorrect} verdicts of seed~1 plus 14 \emph{correct} ones) was re-adjudicated by a larger model of another family on the same rubric, recorded only at family level (Claude): its exact version, invocation prompt and run date were not stored, and the sample file carries the 1.5B verdicts beside the answers, so blindness cannot be shown from the released artefact. Its 30 rows cover 23 distinct questions (six under two systems, one under three) and C's rows repeat A's answer byte for byte. They agree on 26 of 30 (87\,\%; Cohen's $\kappa=0.73$): three times the judge accepted an answer the adjudicator rejected (a wrong year, wrong founding years, a wrong architect) and once it rejected one whose core fact was right, so accuracy below is probably optimistic rather than an upper bound. The archived run gave 70\,\% ($\kappa=0.13$), so a 1.5B judge's agreement at this sample size is itself unstable; the adjudicator is a language model, not a human annotator.
+
+\subsection{Protocol and Sampling Variance}
+Retrieval is computed once per split and shared, so differences cannot come from the retriever, and calibration, weights and $\tau$ are frozen after development tuning and never re-tuned on test. Seeds 1, 2 and 3 each generated answers for all 180 test questions of A and of B, and every answer was judged, so their numbers are means over three independent generations and every difference is checked in each seed.
+
+C is not a third such run. Its gate is deterministic: the same 180 scores yield the same decisions under every seed, so its three runs coincide by construction. When the gate accepts a question, C reuses A's answer for that seed, recorded per item as \texttt{generation\_reused\_from}, and all 234 accepted answers are byte-identical to A's. C's rows are therefore one deterministic gate pass over A's three runs, inheriting A's seed variation. The scores are replayed rather than recomputed, because the 2.3\,GB BGE-M3 checkpoint could not be downloaded to re-embed the corpus: the replay reproduces all 180 archived values and is marked \texttt{replayed} in the released predictions, and re-deriving coverage from chunk texts and retrieval scores reproduces the stored values to within $1.5\times10^{-4}$.
+
+\section{Results and Discussion}
+\subsection{Pilot}
+The pilot ran on 39 development questions (20 answerable, 19 IE) with seed~1. A answered every question, fabricating fluently on IE items (UAR 1.00); the first evidence-aware prompt (sufficiency check first) over-corrected, with UAR 0.37 at coverage 0.60, eight wrong abstentions and 14 outputs that abstained and then answered. Revision~1 states the answering rule first; it gave UAR 0.63 with coverage 0.70 on the CPU configuration and became B. Two observations shaped the design: the prompt trades UAR against coverage rather than improving both (H2), and the gate at its pre-specified defaults ($w=0.5/0.3/0.2$, $\tau=0.5$, no calibration) matched B's UAR at coverage 0.95.
+
+\subsection{Main Results}
+\begin{table*}[t]
+\centering
+\caption{Main results on the test split (180 questions: 90/90), mean over three seeded runs; C is one deterministic gate pass over A's answers (see the note). Rates in percent; UAR, abstention recall and coverage over the 90 items of their class, accuracy over judged answers ($n$), citation precision micro over all brackets, peak VRAM above the desktop baseline; C's latency is a composite estimate (Section~V-F), not an end-to-end run. $\pm$: standard deviation across seeds.}
+\label{tab:main}
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+System & UAR $\downarrow$ & Absten.\ recall $\uparrow$ & Coverage $\uparrow$ & Answer acc. & Citation prec. & Latency (s) & Peak VRAM \\
+\midrule
+A: Baseline RAG      & 99.6$\pm$0.6 & 0.4$\pm$0.6 & 100.0 & 94.4$\pm$4.0 (90) & 65.7$\pm$1.7 & 0.95$\pm$0.10 & 1477$\pm$137 \\
+B: Prompted RAG      & 89.6$\pm$0.6 & 10.4$\pm$0.6 & 95.9$\pm$4.2 & 93.0$\pm$0.3 (86) & 60.3$\pm$3.3 & 0.91$\pm$0.02 & 1317$\pm$130 \\
+C: Evidence-aware RAG & 17.8 & 82.2 & 68.9 & 96.8$\pm$1.6 (62) & 60.3$\pm$9.7 & 0.44$\pm$0.04 & n/a$^{\dagger}$ \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{\textwidth}{\footnotesize $^{\dagger}$\emph{n/a} describes C's \emph{gate process}: it loads no model and adds 0\,MiB, calling A's generator with A's prompt and seed when it accepts. A deployed C needs A's 1477\,MiB plus a model-free gate, never measured as one process; its 234 accepted answers are A's of the same seed. RSS is 234--248\,MiB throughout.}
+\end{table*}
+
+Table~\ref{tab:main} reports the three seeded runs. \textbf{H1} holds without qualification: A answers 269 of the 270 IE questions (UAR 0.996$\pm$0.006) and refuses no answerable one. \textbf{H2} holds weakly: the prompt lowers the UAR to 0.896$\pm$0.006, a paired gain of $+0.100$ ($[0.03,0.17]$, significant in all three seeds) at almost no cost in coverage (0.959$\pm$0.042), so nine IE questions in ten are still answered. \textbf{H3} holds and is large: C reaches 0.178 UAR at 0.689 coverage, a paired gain over B on IE items of $+0.711$, $+0.722$ and $+0.722$ by seed with 95\,\% intervals $[0.60,0.81]$, $[0.62,0.82]$ and $[0.62,0.82]$ ($n=90$), while B keeps 0.22--0.30 more coverage. Fig.~\ref{fig:risk} settles the tension: at B's coverage the gate's UAR is 0.51, so C dominates B as a \emph{decider}, while its frozen $\tau^\ast=0.75$ trades a further 0.33 of UAR for 27 points of coverage---a choice of operating point, not of a better policy.
+
+\textbf{The same prompt on a different runtime.} An archived run of these weights (Q4\_0, llama.cpp, two CPU cores, one seed) put B at UAR 0.611 with coverage 0.689 and moved its decisions on 41\,\% of items under a second seed; the GPU run at Q4\_K\_M puts B at 0.896 with coverage 0.959 and changes its decision on 22, 25 and 7 items of 180 for seed pairs 1--2, 1--3 and 2--3. Prompt, weights and corpus are unchanged, yet the rate differs by 28 points, with quantisation, runtime and seed confounded. C's number is 0.178 in both, so prompt-only abstention is not a \emph{stable} control, whereas a threshold on archived scores has no sampling variance at all.
+
+\textbf{The conflict feature does not work.} The development grid search selected $w=(0.8,0.2,0.0)$: the adversative-cue feature received zero weight, and its ranking of answerable against IE items is at chance (AUC 0.55 on development, 0.53 on test). The AUC is computed with answerable as the positive class. A cue-based conflict measure is not a usable signal at this scale, and the conflict class was left out of the dataset.
+
+\textbf{Which gate features matter.} Table~\ref{tab:ablation} separates the components; each variant's threshold is chosen on development and evaluated once on test. Relevance alone reaches 0.267 UAR at 0.722 coverage; lexical coverage alone is the weakest single signal (0.244 at 0.667); combining them gives the coverage component, and adding consistency gives 0.178 at 0.700 with its threshold re-searched. The executed system is the same score at its frozen $\tau^\ast=0.75$ and answers one answerable item fewer (0.689), that item at $S=0.749$ between the two thresholds. The conflict term is never selected, so the full variant returns the consistency variant's weights and numbers. Compared at equal coverage (Table~\ref{tab:matched}) the multi-feature score answers two to four fewer IE items per 90 than relevance alone up to coverage 0.70---at 0.700 relevance alone reaches 0.222 against the gate's 0.178, and at 0.600 the two are 0.156 and 0.122---while at 0.800 the ordering reverses (0.278 against 0.311). A paired bootstrap over the 90 answerable items gives $[-0.078,+0.178]$ with the threshold re-derived in each resample and $[-0.044,+0.133]$ at fixed thresholds (10{,}000 resamples), so these data do not separate the two scores: a small gain, not the source of the abstention effect. An inspectable score is reproducible once its inputs are fixed, but its abstention power here comes from retrieval relevance.
+
+\begin{table}[tb]
+\centering
+\caption{Gate feature ablation; UAR and coverage on the 180 test items. Last row: the executed configuration at the frozen $\tau^\ast=0.75$, one answerable item stricter than the row above. Variants search $\tau$ over all achievable operating points on development; the deployed gate uses $\tau$ on the 0.05 grid of Section~III-C.}
+\label{tab:ablation}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Score & $\tau$ & UAR & Coverage & Bal.\ acc. \\
+\midrule
+relevance $r$ only          & 0.600 & 0.267 & 0.722 & 0.728 \\
+term coverage $t$ only      & 0.878 & 0.244 & 0.667 & 0.711 \\
+coverage ($r,t$)            & 0.814 & 0.178 & 0.667 & 0.744 \\
+coverage + consistency      & 0.747 & 0.178 & 0.700 & 0.761 \\
+coverage + cons.\ + conflict & 0.747 & 0.178 & 0.700 & 0.761 \\
+\midrule
+executed, $\tau^\ast$ frozen  & 0.750 & 0.178 & 0.689 & 0.756 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[tb]
+\centering
+\caption{Matched-coverage comparison on the 180 test items: the threshold is moved so that the same number of answerable questions is accepted; achieved coverage is printed because 90 items move in steps of $1/90$. Diagnostic only.}
+\label{tab:matched}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrr}
+\toprule
+ & \multicolumn{5}{c}{UAR at achieved coverage} \\
+\cmidrule(lr){2-6}
+Score & 0.600 & 0.644 & 0.689 & 0.700 & 0.800 \\
+\midrule
+relevance $r$ only     & 0.156 & 0.167 & 0.211 & 0.222 & 0.278 \\
+coverage ($r,t$)       & 0.122 & 0.156 & 0.189 & 0.189 & 0.278 \\
+full gate (frozen $w$) & 0.122 & 0.144 & 0.178 & 0.178 & 0.311 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{UAR--Coverage Operating Curve}
+\begin{figure}[tb]
+\centering
+\includegraphics[width=0.68\columnwidth]{figures/fig_risk.png}
+\caption{UAR--coverage operating curve of C over $\tau$ (solid), with A and B as single points on the test split; the star is the frozen development threshold $\tau^\ast=0.75$.}
+\label{fig:risk}
+\end{figure}
+
+Fig.~\ref{fig:risk} places the systems in the UAR--coverage plane: C's curve lies below A everywhere and below B up to coverage 0.99: 0.511 at 0.956 (B's), 0.378 at 0.889, 0.178 at 0.689 ($\tau^\ast=0.75$), 0.100 at 0.589, 0.011 at 0.189. Only at the top of the grid does it lose to B: at $\tau=0.10$, the lowest threshold searched, it still refuses five IE items while accepting all 90 answerable ones, giving 0.941 against B's 0.896, and no searched threshold accepts everything. Being monotone, the curve lets a deployment pick its operating point afterwards without retraining---why we compare at matched coverage.
+
+\subsection{Error Analysis}
+\begin{table}[tb]
+\centering
+\caption{Primary error type per failing item under the span-gold rule of Section~IV-A, summed over the three seeds (540 item-instances; one type each, cause first); a per-run count is one third of a cell. Three items per system are retrieval failures, the price of requiring the whole span.}
+\label{tab:errors}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & Retrieval & Wrong & Off- & Citation & Halluci- & Faithfulness \\
+System & failure & abstention & target & error & nation & error \\
+\midrule
+A: baseline & 3 & 0 & 210 & 213 & 59 & 15 \\
+B: prompted & 3 & 10 & 178 & 185 & 64 & 18 \\
+C: gate & 3 & 81 & 33 & 159 & 15 & 6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:errors} counts one primary error type per failing item, pooled over the three runs, with citations judged against the gold span as in Table~I. \emph{A:} of its 269 answered IE questions, 59 state a quantity absent from every retrieved chunk and 210 give an \emph{off-target} answer, reusing retrieved wording for a question that was not asked; among answerable answers, 15 contradict the evidence and 213 fail the citation criterion, almost all by citing nothing---only 22\,\% of A's answers cite at all, which a precision over citations (65.7\,\%) hides. \emph{B:} 64 hallucinations, 178 off-target answers and 185 citation errors remain, with 10 wrong abstentions; it cites more than A (34\,\% against 22\,\%) and passes less often (60.3 against 65.7\,\%). \emph{C:} 81 wrong abstentions, 15 hallucinations, 33 off-target answers and 159 citation errors, concentrated on easy items and on information technology, where short list-like chunks hold the answer but overlap the question little; refused answerable items sit at $S=0.676$ against 0.856 for passed ones and 0.555 for IE items, and three further refusals are retrieval failures, keeping the decision-level count at 84 (28 per seed). Residual UAR by IE subtype is 0.111 (missing fact), 0.037 (out of corpus) and 0.407 (partial coverage): a half-answered compound question makes the evidence look sufficient. The lexical proxy of Section~IV-A, which accepts half-span citations, leaves 200, 172 and 148 citation errors instead.
+
+\subsection{Latency and Memory}
+\begin{table}[tb]
+\centering
+\caption{Cost. C's latency is a composite estimate (archived retrieval, A's generation, a replay of stored scores), not an end-to-end run, and its gate row is that replay, not feature computation. Latency is the mean per question over three seeds; the VRAM row is the generator's peak above the desktop baseline with the model unloaded. C loads no model: it calls A's generator when the gate passes, so its cell is A's footprint, not a C-only measurement, and the gate itself adds no VRAM.}
+\label{tab:cost}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccc}
+\toprule
+ & A & B & C \\
+\midrule
+Mean latency (s)            & 0.95$\pm$0.10 & 0.91$\pm$0.02 & 0.44$\pm$0.04 \\
+VRAM above baseline (MiB) & 1477$\pm$137 & 1317$\pm$130 & reuses A, adds 0 \\
+Gate replay (s/180 q) & -- & -- & 0.002 \\
+What executes              & generator & generator & filter on A \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:cost} gives the cost: C's mean latency is a composite estimate of 0.44$\pm$0.04\,s per question against A's 0.95$\pm$0.10\,s and B's 0.91$\pm$0.02\,s. This is not a faster answerer: C answers 234 of the 540 questions (78 per run) at 0.91\,s on average (0.85--1.02\,s across seeds), A's cost, and blocks the remaining 306 (102 per run) at 0.083\,s including the lookup, which reproduces the run mean (0.44\,s). Replaying the stored gate scores takes 0.002\,s per 180-question pass (0.001--0.002\,s over seeds), far below the 0.083\,s a blocked question still costs in retrieval; the cost of computing the features themselves was not measured, because that needs the embedding matrices. The generator adds 1477$\pm$137\,MiB (A) and 1317$\pm$130\,MiB (B) above the desktop baseline measured with the model unloaded, the add-on varying between 1337 and 1610\,MiB across the three runs; the absolute peak of A is 3128\,MiB on the card's 8188\,MiB. \textbf{H4 could not be tested for the full gate}: the composite latency is lower and the gate adds no VRAM of its own, but C's end-to-end latency and peak memory were never measured as one process and the gate's own feature time was not measured either, so what is measured is the cost in coverage---28 of 90 answerable questions refused (31.1\,\%).
+
+\subsection{Limitations}
+Six limitations qualify these numbers. (i) \emph{Dataset and gate share a lexical notion of evidence}: IE items require their answer terms to be absent and the coverage component counts exactly that overlap, so the gate may capture the construction rule rather than sufficiency; the ablation does not remove the concern. Retrieval is saturated on 304 articles, so nothing here speaks to a corpus where retrieval fails. (ii) \emph{The final gate is effectively coverage plus consistency}; conflict evidence is not measured and transfer to another domain or language is untested. (iii) \emph{The judge is weak and its agreement unstable}: 87\,\% ($\kappa=0.73$) on 30 items and 70\,\% ($\kappa=0.13$) on another 30, so accuracy is probably optimistic. (iv) \emph{Prompt behaviour is configuration-specific}: B's UAR is 0.896 here and 0.611 in the archived run of the same weights, with quantisation, runtime and seed confounded. (v) \emph{C's scores were replayed, not recomputed}: the BGE-M3 checkpoint could not be downloaded, $S$ depends only on question, evidence and vectors and the replay reproduces all 180 archived values, but the gate was not re-fitted on fresh embeddings and C never generated. (vi) \emph{One abstention definition is reported}: a hybrid output counts as an answer, so B's UAR upper-bounds the strict rate, which the 19 test and 15 unreviewed development labels would settle. One annotator, one corpus and two classes bound the study besides: no inter-annotator agreement, out-of-corpus items are out of \emph{this} corpus rather than false in the world, three seeds measure generator sampling only, and conflicting evidence is out of scope.
+
+\section{Conclusion}
+A transparent evidence-sufficiency gate in front of a local Persian RAG pipeline cuts answers to insufficient-evidence questions from 0.996 to 0.178 over three seeded runs (C being A's runs filtered by the gate), without generating on the questions it blocks and without adding VRAM, at a measured 1.44\,GiB (1477\,MiB) for the generator it shares with A. The prompt-only system reaches 0.896 here and 0.611 on another configuration: prompt-only abstention is unstable, while the gate's decision is a deterministic function of its frozen score. Being a threshold on a score, the gate yields a UAR--coverage curve that lowers the prompt's unsupported-answer rate by more than a third at the prompt's own coverage and can be moved after deployment. Two results limit the architecture: its abstention power comes mostly from retrieval relevance---at matched coverage 0.700 a single cosine score reaches 0.222 against the gate's 0.178, four items of 90, and the conflict cue carries no signal ($w_3=0$, AUC 0.55 development, 0.53 test)---and its default operating point refuses 28 of 90 answerable questions, concentrated on short, list-like and partly answerable ones. A third: a 1.5B judge agrees with an independent adjudicator on 87\,\% of one 30-item sample and 70\,\% of another.
+
+Future work: a human-adjudicated judge validation large enough for a stable $\kappa$; re-embedding the corpus so the gate is recomputed rather than replayed; a crossed design separating quantisation from runtime; replacing lexical coverage with a trained but inspectable sufficiency model, or an LLM-judged signal of the kind Zhang and Wu evaluate \cite{zhang2026sufficiency}; the excluded \emph{conflicting evidence} class; and transfer of the threshold to another domain. Dataset with splits, prompts, configurations, raw predictions and the scripts behind every table and figure are released upon acceptance at \url{https://github.com/MRAVLM/evidence-aware-persian-rag}.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

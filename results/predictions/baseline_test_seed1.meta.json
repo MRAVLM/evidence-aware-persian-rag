@@ -1,0 +1,54 @@
+{
+  "split": "test",
+  "seed": 1,
+  "n_items": 180,
+  "started_at": "2026-12-03T12:33:34+00:00",
+  "wall_seconds_now": 183.9,
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 6,
+    "total_ram_gb": 15.7,
+    "torch": "2.14.0+cpu",
+    "cuda_available": false
+  },
+  "generation_settings": {
+    "temperature": 0.3,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1.1,
+    "max_tokens": 130
+  },
+  "retrieval": {
+    "model": "BAAI/bge-m3",
+    "k": 5
+  },
+  "run_mode": "baseline",
+  "system": "baseline",
+  "system_label": "A: Baseline RAG",
+  "prompt_template": "baseline_system_a",
+  "template_hash": "11dae54407fc0394",
+  "n_run_now": 180,
+  "tokens_in_now": 340499,
+  "tokens_out_now": 15938,
+  "model": {
+    "model": "qwen2.5:1.5b-instruct",
+    "quantization": "Q4_K_M",
+    "backend": "ollama",
+    "load_seconds": 2.7,
+    "host": "http://127.0.0.1:11434",
+    "num_ctx": 4096,
+    "vram_baseline_mb": 1791.0,
+    "warmup_seconds": 2.7
+  },
+  "latency_modes": [
+    "standalone"
+  ],
+  "memory": {
+    "peak_rss_mb": 247.3,
+    "peak_vram_mb": 3128.0,
+    "baseline_vram_mb": 1791.0,
+    "peak_vram_delta_mb": 1337.0,
+    "gpu_present": true
+  }
+}

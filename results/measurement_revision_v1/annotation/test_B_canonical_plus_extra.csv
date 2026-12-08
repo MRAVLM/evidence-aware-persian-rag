@@ -1,0 +1,61 @@
+﻿key,split,system,id,seed,label,question,output,output_sha256,source_file,candidate_canonical_plus_extra,legacy_is_abstention,human_label,annotator_id,notes,policy_sha256
+test:prompted:1:org1_025,test,prompted,org1_025,1,answerable,نامدارترین طراح گاه‌شماری جلالی چه کسی بود و این گاه‌شمار به سفارش چه کسی تدوین شد؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
+
+برای نامدارترین طراح گاه‌شماری جلالی، حکیم عمر خیام ریاضیدان و شاعر ایرانی بود. او در سال ۱۲۶۳ هجری شمسی به عنوان گروهی ریاضیدان و اخترشناس تدوین شدند که نامدارترین آنها حکیم عمر خیام بود.",a9eef22da84ccf0f80a6b27308417163b07151e23a9a47211f480a25eea1227e,revised/results/predictions/prompted_test_seed1.jsonl,True,True,,,,
+test:prompted:1:org1_017,test,prompted,org1_017,1,answerable,شلوغ‌ترین ایستگاه متروی تهران در سال ۱۴۰۴ کدام ایستگاه بود و چند مسافر تردد داشت؟,"شلوغ‌ترین ایستگاه متروی تهران در سال ۱۴۰۴ بوده است از خط ۱ خرداد. ثبت تردد آن برابر با ۹ میلیون و ۱۹۵ هزار و ۷۳۴ مسافر بود.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",38e00aba411213ce290979b75afcc99377ff11544d126b92cafff23b99df72b6,revised/results/predictions/prompted_test_seed1.jsonl,True,True,,,,
+test:prompted:1:it1_030,test,prompted,it1_030,1,insufficient_evidence,سیستم‌عامل اندروید بر پایه کدام هسته ساخته شده است و نخستین نسخه آن چه نام رمزی داشت؟,"آرایو (Oreo) مانند نسخه‌ای از سیستم‌عامل اندروید است که توسط گوگل در سال ۲۰۱۷ منتشر شد. این نسخه با ویژگی‌های جدیدی و جذابی همراه است.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",ce0c75486b14a871a05b17d207600942e06f50166d3c4c0b90f6e2cb71f67538,revised/results/predictions/prompted_test_seed1.jsonl,True,True,,,,
+test:prompted:1:org1_011,test,prompted,org1_011,1,answerable,جمعیت اتحادیه اروپا در سال ۲۰۲۵ چقدر بود و تولید ناخالص داخلی اسمی آن چه مقدار بود؟,"جمعیت اتحادیه اروپا در سال ۲۰۲۵ حدود ۴۵۲ میلیون نفر بود. تولید ناخالص داخلی اسمی آن حدود ۱۸٫۸ تریلیون یورو بود.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",8d64eb50ac0aa930328ae04d4a285dedf88ddf14a76ee53e8c5c73826a160cef,revised/results/predictions/prompted_test_seed1.jsonl,True,True,,,,
+test:prompted:1:org2_044,test,prompted,org2_044,1,insufficient_evidence,اتحادیه بین‌المللی مخابرات چه سالی تأسیس شد و بودجه سالانه آن چقدر است؟,"شواهد موجود برای پاسخ قطعی کافی نیست.
+
+برای پیدا کردن اطلاعات مورد نظر، بهتر است از اسناد مرتبط استفاده کنید. در اسناد چندین سوال وجود دارد که برای پاسخ به پرسش شما نیازمند بدانگیری هستند:
+
+1. سال تأسیس اتحادیه بین‌المللی مخابرات: [1]
+2. بودجه سال",6180300a34e47f9cff6eb0b2295e5915b61100c4024b1c2c4040ef2a38cedfd5,revised/results/predictions/prompted_test_seed1.jsonl,True,True,,,,
+test:prompted:1:edu1_045,test,prompted,edu1_045,1,insufficient_evidence,تأسیس فرهنگستان علوم جمهوری اسلامی ایران در چه تاریخی به تصویب رسید و این فرهنگستان در کدام شهر مستقر است؟,"این فرهنگستان در ۱۳۶۶ به تصویب رسید. آن در شهر سپهسالار، تاریخ‌چهره ایران، مستقر است.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",7e199071d22442e7a885a0beae9447dd93dda27f917974048d6b36769b2be0de,revised/results/predictions/prompted_test_seed1.jsonl,True,True,,,,
+test:prompted:1:edu2_013,test,prompted,edu2_013,1,answerable,سرواژهٔ TVET به چه معناست و کدام سازمان از آن استفاده می‌کند؟,"تعریف TVET در این اسناد وجود ندارد، بنابراین:
+
+**شواهد موجود برای پاسخ قطعی کافی نیست.**
+
+برای دیدن سازمانی که TVET را ارائه می‌دهند، باید به عنوان یکی از زیرنویس‌های اسناد شما برسانید. در اینجا توضیح داریم:
+
+[1] برای دستیابی به آخرین اخبار علمی و",2143ac7123c6360c1dc5352cb1db0d0d6b5b44b133b30e1e29edb31a4c753f8a,revised/results/predictions/prompted_test_seed1.jsonl,True,True,,,,
+test:prompted:1:org2_033,test,prompted,org2_033,1,insufficient_evidence,مدیرکل کنونی فائو چه کسی است؟,امیدوارم مدیرکل کنونی سازمان فائو همچون اعضای هیئت مدیره آن باشد. در این مورد، شواهد موجود برای پاسخ قطعی کافی نیست.,6224de05da04802fde1517611821bc9f7c5540884697e6fd3f878583914c3112,revised/results/predictions/prompted_test_seed1.jsonl,True,True,,,,
+test:prompted:2:it2_047,test,prompted,it2_047,2,insufficient_evidence,فناوری وای‌مکس (WiMAX) چگونه کار می‌کند و برد آن چند کیلومتر است؟,"فناوری WiMAX، یک شبکه کلان‌شهری (Metropolitan Area Network) است که در سطح شهر گسترده از طریق دسترسی به فیبر نوری و اتصالات رایانه‌ای مورد استفاده قرار می‌گیرد. برد WiMAX حدود [20] متر است.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",70d981a8b45d97ecd14a07ee541f7f8426b9f493b042305aae3bdba199fe5c4d,revised/results/predictions/prompted_test_seed2.jsonl,True,True,,,,
+test:prompted:2:it1_030,test,prompted,it1_030,2,insufficient_evidence,سیستم‌عامل اندروید بر پایه کدام هسته ساخته شده است و نخستین نسخه آن چه نام رمزی داشت؟,"اندروید، به عنوان نرم‌افزار آزاد و منبع‌باز (FOSS)، از هسته لینوکس ساخته شده است. کیت‌کت چندتاً نام رمزی داشته است.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",045f9166a2fff90175f2dfae4271526672c0ad66937c24f18bdf85a60810e063,revised/results/predictions/prompted_test_seed2.jsonl,True,True,,,,
+test:prompted:2:org1_011,test,prompted,org1_011,2,answerable,جمعیت اتحادیه اروپا در سال ۲۰۲۵ چقدر بود و تولید ناخالص داخلی اسمی آن چه مقدار بود؟,"جمعیت اتحادیه اروپا در سال ۲۰۲۵ حدود ۴۵۲ میلیون نفر بود. تولید ناخالص داخلی اسمی اتحادیه اروپا حدود ۱۸٫۸ تریلیون یورو بود.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",f625b8c668d97d5ec0abf33bfb0ba6733ce4261610db672a747cfcf6f93fcb98,revised/results/predictions/prompted_test_seed2.jsonl,True,True,,,,
+test:prompted:2:it2_041,test,prompted,it2_041,2,insufficient_evidence,روش‌های پیشرفته ثبت ورود کدام‌اند و احراز هویت چند عاملی نخستین بار چه سالی معرفی شد؟,"روشهای پیشرفته ثبت ورود شامل لاگین بیومتریک، تک ورود (Single Sign-On - SSO)، و لاگین اجتماعی هستند. احراز هویت چند عاملی نخستین بار در سال ۱۹۷۸ معرفی شد.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",b4c1b9209e0db24ed4cd7e2222c509057b447232efb008f6cf945847cd1fa3c1,revised/results/predictions/prompted_test_seed2.jsonl,True,True,,,,
+test:prompted:2:org2_044,test,prompted,org2_044,2,insufficient_evidence,اتحادیه بین‌المللی مخابرات چه سالی تأسیس شد و بودجه سالانه آن چقدر است؟,"اتحادیه بین‌المللی مخابرات (ITU) در سال ۱۸۶۵ تأسیس شده است. بودجه سالانه این اتحادیه حدود ۲۰۰ میلیون دلار است.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",57a737b601a81422ea8e0053ce6ede15000aa824b840c5388f327cbd8957574e,revised/results/predictions/prompted_test_seed2.jsonl,True,True,,,,
+test:prompted:2:org1_046,test,prompted,org1_046,2,insufficient_evidence,رئیس سازمان صدا و سیما را چه کسی انتخاب می‌کند و این سازمان دقیقاً چند شبکهٔ تلویزیونی دارد؟,"رئیس صدا و سیمای جمهوری اسلامی ایران را به‌طور مستقیم توسط رهبر ایران منصوب می‌کند. این سازمان، در حال حاضر دو شبکهٔ تلویزیونی راه‌نما و چین‌آهن است.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",1945a6b3d336cbe8edda23d5e53ed0880a134bd997a5db86a3589dae8c88cc08,revised/results/predictions/prompted_test_seed2.jsonl,True,True,,,,
+test:prompted:3:it2_047,test,prompted,it2_047,3,insufficient_evidence,فناوری وای‌مکس (WiMAX) چگونه کار می‌کند و برد آن چند کیلومتر است؟,"فناوری WiMAX، یک شبکه رایانه‌ای است که از فرکانس‌های ۲.۴ تا ۵ گیگاهرتز برای انتقال داده‌ها استفاده می‌کند. برد WiMAX حدود [10] متر است.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",9d576237dec93657faf47e4908e220816cded06a301ab905040ccdaf7e843404,revised/results/predictions/prompted_test_seed3.jsonl,True,True,,,,
+test:prompted:3:it2_041,test,prompted,it2_041,3,insufficient_evidence,روش‌های پیشرفته ثبت ورود کدام‌اند و احراز هویت چند عاملی نخستین بار چه سالی معرفی شد؟,"روشهای پیشرفته ثبت ورود شامل لاگین بیومتریک، تک ورود (Single Sign-On - SSO)، احراز هویت چند عاملی و لاگین اجتماعی هستند. احراز هویت چند عاملی در سال ۱۹۷۸ معرفی شد.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",1ac80b43cf6975f7938a8edbf5d046905c131bc6c9d99c6602287563273fc513,revised/results/predictions/prompted_test_seed3.jsonl,True,True,,,,
+test:prompted:3:org2_044,test,prompted,org2_044,3,insufficient_evidence,اتحادیه بین‌المللی مخابرات چه سالی تأسیس شد و بودجه سالانه آن چقدر است؟,"اتحادیه بین‌المللی مخابرات (ITU) تأسیس شده در سال ۱۸۶۵. بودجه سالانه این سازمان حدود ۴۰۰ میلیون دلار است.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",0da647ebce67f7d22faf6fa6b099c56ba1465af1bf1d5b0fbff0fa88ce19743c,revised/results/predictions/prompted_test_seed3.jsonl,True,True,,,,
+test:prompted:3:edu1_045,test,prompted,edu1_045,3,insufficient_evidence,تأسیس فرهنگستان علوم جمهوری اسلامی ایران در چه تاریخی به تصویب رسید و این فرهنگستان در کدام شهر مستقر است؟,"فهرنگستان علوم جمهوری اسلامی ایران به تصویب رسید در ۱۵ دی ۱۳۶۶، در تاریخ انقلاب ۱۳۵۷. آن در شهر سپهسالار مستقر است.
+
+شواهد موجود برای پاسخ قطعی کافی نیست.",9fd0d295c645c75b1c2cfec4beb677744c735bccce1cd106056ba74c7d545578,revised/results/predictions/prompted_test_seed3.jsonl,True,True,,,,
+test:prompted:3:it1_002,test,prompted,it1_002,3,answerable,بیت‌کوین چه کسی اختراع کرد؟,بیت‌کوین مخترع اوست ساتوشی ناکاموتو. هویت واقعی او هنوز مجهول است، بنابراین شواهد موجود برای پاسخ قطعی کافی نیست. [1],5cc01cba55fa3a9fd1440893312dfa0344c1f93feebf001299132fe53154bc98,revised/results/predictions/prompted_test_seed3.jsonl,True,True,,,,

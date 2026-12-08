@@ -1,0 +1,2540 @@
+[
+  {
+    "check": "human_fields_blank:dev_B_canonical_plus_extra.csv",
+    "result": true,
+    "detail": {
+      "rows": 15
+    }
+  },
+  {
+    "check": "output_hashes:dev_B_canonical_plus_extra.csv",
+    "result": true,
+    "detail": "Hash of untruncated UTF-8 output"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_004",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_006",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_016",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_017",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_037",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu1_005",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:org1_050",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu2_035",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu1_024",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu2_029",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:it1_034",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu1_039",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:it2_044",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu1_042",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:it1_018",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "human_fields_blank:dev_all_systems_review.csv",
+    "result": true,
+    "detail": {
+      "rows": 77
+    }
+  },
+  {
+    "check": "output_hashes:dev_all_systems_review.csv",
+    "result": true,
+    "detail": "Hash of untruncated UTF-8 output"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_004",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_006",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_007",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_009",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_031",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_040",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_016",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_017",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_026",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_032",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_036",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_037",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:pilot_039",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:it2_006",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu1_005",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu1_036",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:org1_050",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:it1_051",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:it1_054",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu2_035",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:it2_030",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:org2_025",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu2_012",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:org1_026",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu1_024",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu2_029",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:it1_034",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu1_039",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:it1_008",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:it1_007",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:it2_044",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:edu1_042",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:prompted:1:it1_018",
+    "result": true,
+    "detail": "results/predictions/prompted_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_022",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:edu1_036",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:org1_050",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_036",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:org1_052",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_011",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_035",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:edu1_001",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:org1_030",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:edu2_050",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:it1_029",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:edu2_051",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:it1_040",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:it1_051",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_024",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:it1_054",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:it2_030",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_029",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_028",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_027",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_039",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_031",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_037",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:org1_028",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:org1_033",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:org2_050",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_014",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:edu2_029",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:org1_049",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:edu1_050",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:it1_034",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_021",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:edu1_039",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:edu1_030",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_033",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_030",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:it2_044",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_008",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:it1_046",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:it2_018",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_023",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_026",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:pilot_040",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:dev:evidence_aware:1:edu1_042",
+    "result": true,
+    "detail": "results/predictions/evidence_aware_dev_seed1.jsonl"
+  },
+  {
+    "check": "human_fields_blank:test_B_canonical_plus_extra.csv",
+    "result": true,
+    "detail": {
+      "rows": 19
+    }
+  },
+  {
+    "check": "output_hashes:test_B_canonical_plus_extra.csv",
+    "result": true,
+    "detail": "Hash of untruncated UTF-8 output"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org1_025",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org1_017",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:it1_030",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org1_011",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org2_044",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:edu1_045",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:edu2_013",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org2_033",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:it2_047",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:it1_030",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:org1_011",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:it2_041",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:org2_044",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:org1_046",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:it2_047",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:it2_041",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:org2_044",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:edu1_045",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:it1_002",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "human_fields_blank:test_all_systems_review.csv",
+    "result": true,
+    "detail": {
+      "rows": 346
+    }
+  },
+  {
+    "check": "output_hashes:test_all_systems_review.csv",
+    "result": true,
+    "detail": "Hash of untruncated UTF-8 output"
+  },
+  {
+    "check": "dev_test_boundary:test:baseline:1:it2_028",
+    "result": true,
+    "detail": "revised/results/predictions/baseline_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:it2_046",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org1_025",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org1_017",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:it2_033",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:edu2_031",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:it1_030",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org1_011",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org1_004",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org2_026",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org1_037",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:edu2_033",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org2_044",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:it1_022",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:edu1_045",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:edu2_013",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org1_006",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:edu2_030",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:1:org2_033",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:org2_049",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:it2_029",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:it2_047",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:it1_043",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:it1_030",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:it2_035",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:org1_011",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:it2_041",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:org2_044",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:2:org1_046",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:org2_049",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:it2_029",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:it2_047",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:it2_008",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:it1_043",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:it2_035",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:it2_041",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:it2_048",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:org2_044",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:edu1_045",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:prompted:3:it1_002",
+    "result": true,
+    "detail": "revised/results/predictions/prompted_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_014",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_032",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_049",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_006",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_029",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_047",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_035",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_029",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_006",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_001",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_049",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_047",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_040",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_043",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_003",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_029",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_008",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_016",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_032",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_035",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_046",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_047",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_037",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_025",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_037",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_037",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_051",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_028",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_015",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_052",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_043",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_028",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_009",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_035",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_052",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_034",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_005",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_047",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_033",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_044",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_052",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_039",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_028",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_054",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_020",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_030",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_031",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_035",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_021",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_031",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_004",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_036",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_049",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_041",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_018",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_039",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_037",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_033",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_042",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_016",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_045",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_003",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_012",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_034",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_005",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_026",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_045",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_017",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_041",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_054",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_052",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_046",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_041",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu1_045",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_012",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org1_007",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_040",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it2_009",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_013",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_012",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_054",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_013",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_030",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:edu2_018",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:org2_033",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:1:it1_041",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed1.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_014",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_032",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_049",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_006",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_029",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_047",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_035",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_029",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_006",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_001",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_049",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_047",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_040",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_043",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_003",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_029",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_008",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_016",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_032",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_035",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_046",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_047",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_037",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_025",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_037",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_037",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_051",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_028",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_015",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_052",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_043",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_028",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_009",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_035",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_052",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_034",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_005",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_047",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_033",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_044",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_052",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_039",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_028",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_054",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_020",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_030",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_031",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_035",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_021",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_031",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_004",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_036",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_049",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_041",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_018",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_039",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_037",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_033",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_042",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_016",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_045",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_003",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_012",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_034",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_005",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_026",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_045",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_017",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_041",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_054",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_052",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_046",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_041",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu1_045",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_012",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org1_007",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_040",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it2_009",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_013",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_012",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_054",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_013",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_030",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:edu2_018",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:org2_033",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:2:it1_041",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed2.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_014",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_032",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_049",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_006",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_029",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_047",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_035",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_029",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_006",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_001",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_049",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_047",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_040",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_043",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_003",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_029",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_008",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_016",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_032",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_035",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_046",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_047",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_037",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_025",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_037",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_037",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_051",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_028",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_015",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_052",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_038",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_043",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_028",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_009",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_035",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_052",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_034",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_005",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_047",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_033",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_044",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_052",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_039",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_028",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_054",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_020",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_030",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_031",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_035",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_021",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_031",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_004",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_036",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_049",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_041",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_018",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_039",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_037",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_033",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_042",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_016",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_045",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_003",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_012",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_034",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_005",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_026",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_045",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_017",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_041",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_054",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_052",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_046",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_041",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu1_045",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_012",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_048",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org1_007",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_040",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_053",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it2_009",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_013",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_012",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_054",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_013",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_030",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:edu2_018",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:org2_033",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "dev_test_boundary:test:evidence_aware:3:it1_041",
+    "result": true,
+    "detail": "revised/results/predictions/evidence_aware_test_seed3.jsonl"
+  },
+  {
+    "check": "strict_not_inferred",
+    "result": true,
+    "detail": {
+      "rows": 12
+    }
+  },
+  {
+    "check": "lock_uses_dev",
+    "result": true,
+    "detail": "fd1b38db605aaf77d01476f56d2d7b9ee237efe1856e9a85c0d9f88b8c14d205"
+  },
+  {
+    "check": "d_constraints",
+    "result": true,
+    "detail": [
+      0.8,
+      0.2,
+      0.0
+    ]
+  },
+  {
+    "check": "legacy_taxonomy:baseline:hallucinated_answer",
+    "result": true,
+    "detail": {
+      "from_raw": 228,
+      "historical": 228
+    }
+  },
+  {
+    "check": "legacy_taxonomy:baseline:faithfulness_error",
+    "result": true,
+    "detail": {
+      "from_raw": 15,
+      "historical": 15
+    }
+  },
+  {
+    "check": "legacy_taxonomy:baseline:citation_error",
+    "result": true,
+    "detail": {
+      "from_raw": 200,
+      "historical": 200
+    }
+  },
+  {
+    "check": "legacy_taxonomy:baseline:evidence_misjudgment",
+    "result": true,
+    "detail": {
+      "from_raw": 41,
+      "historical": 41
+    }
+  },
+  {
+    "check": "taxonomy_partition:baseline:before",
+    "result": true,
+    "detail": {
+      "total": 540,
+      "expected_raw_records": 540
+    }
+  },
+  {
+    "check": "taxonomy_partition:baseline:after_numeric_only",
+    "result": true,
+    "detail": {
+      "total": 540,
+      "expected_raw_records": 540
+    }
+  },
+  {
+    "check": "taxonomy_partition:baseline:after_numeric_and_span_gold",
+    "result": true,
+    "detail": {
+      "total": 540,
+      "expected_raw_records": 540
+    }
+  },
+  {
+    "check": "legacy_taxonomy:prompted:faithfulness_error",
+    "result": true,
+    "detail": {
+      "from_raw": 18,
+      "historical": 18
+    }
+  },
+  {
+    "check": "legacy_taxonomy:prompted:hallucinated_answer",
+    "result": true,
+    "detail": {
+      "from_raw": 211,
+      "historical": 211
+    }
+  },
+  {
+    "check": "legacy_taxonomy:prompted:evidence_misjudgment",
+    "result": true,
+    "detail": {
+      "from_raw": 31,
+      "historical": 31
+    }
+  },
+  {
+    "check": "legacy_taxonomy:prompted:citation_error",
+    "result": true,
+    "detail": {
+      "from_raw": 172,
+      "historical": 172
+    }
+  },
+  {
+    "check": "legacy_taxonomy:prompted:wrong_abstention",
+    "result": true,
+    "detail": {
+      "from_raw": 11,
+      "historical": 11
+    }
+  },
+  {
+    "check": "taxonomy_partition:prompted:before",
+    "result": true,
+    "detail": {
+      "total": 540,
+      "expected_raw_records": 540
+    }
+  },
+  {
+    "check": "taxonomy_partition:prompted:after_numeric_only",
+    "result": true,
+    "detail": {
+      "total": 540,
+      "expected_raw_records": 540
+    }
+  },
+  {
+    "check": "taxonomy_partition:prompted:after_numeric_and_span_gold",
+    "result": true,
+    "detail": {
+      "total": 540,
+      "expected_raw_records": 540
+    }
+  },
+  {
+    "check": "legacy_taxonomy:evidence_aware:wrong_abstention",
+    "result": true,
+    "detail": {
+      "from_raw": 84,
+      "historical": 84
+    }
+  },
+  {
+    "check": "legacy_taxonomy:evidence_aware:hallucinated_answer",
+    "result": true,
+    "detail": {
+      "from_raw": 44,
+      "historical": 44
+    }
+  },
+  {
+    "check": "legacy_taxonomy:evidence_aware:citation_error",
+    "result": true,
+    "detail": {
+      "from_raw": 148,
+      "historical": 148
+    }
+  },
+  {
+    "check": "legacy_taxonomy:evidence_aware:faithfulness_error",
+    "result": true,
+    "detail": {
+      "from_raw": 6,
+      "historical": 6
+    }
+  },
+  {
+    "check": "legacy_taxonomy:evidence_aware:evidence_misjudgment",
+    "result": true,
+    "detail": {
+      "from_raw": 4,
+      "historical": 4
+    }
+  },
+  {
+    "check": "taxonomy_partition:evidence_aware:before",
+    "result": true,
+    "detail": {
+      "total": 540,
+      "expected_raw_records": 540
+    }
+  },
+  {
+    "check": "taxonomy_partition:evidence_aware:after_numeric_only",
+    "result": true,
+    "detail": {
+      "total": 540,
+      "expected_raw_records": 540
+    }
+  },
+  {
+    "check": "taxonomy_partition:evidence_aware:after_numeric_and_span_gold",
+    "result": true,
+    "detail": {
+      "total": 540,
+      "expected_raw_records": 540
+    }
+  }
+]

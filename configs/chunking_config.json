@@ -1,0 +1,15 @@
+{
+  "strategy": "sentence_packed_window",
+  "max_words": 110,
+  "overlap_words": 20,
+  "min_words": 15,
+  "sentence_enders": [
+    "۔",
+    ".",
+    "؟",
+    "!",
+    "?",
+    ";",
+    "؛"
+  ]
+}

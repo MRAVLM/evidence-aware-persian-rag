@@ -1,0 +1,72 @@
+{
+  "n_total": 300,
+  "n_answerable": 150,
+  "n_ie": 150,
+  "n_pilot": 39,
+  "per_domain": {
+    "education|answerable": 50,
+    "education|insufficient_evidence": 50,
+    "it|answerable": 50,
+    "it|insufficient_evidence": 50,
+    "org|answerable": 50,
+    "org|insufficient_evidence": 50
+  },
+  "per_subtype": {
+    "missing_fact": 59,
+    "partial_coverage": 45,
+    "out_of_corpus": 46
+  },
+  "per_difficulty": {
+    "easy": 131,
+    "medium": 121,
+    "hard": 48
+  },
+  "per_batch": {
+    "pilot": 39,
+    "batch_edu_2": 44,
+    "batch_edu_1": 44,
+    "batch_it_1": 45,
+    "batch_it_2": 43,
+    "batch_org_1": 41,
+    "batch_org_2": 44
+  },
+  "pool_after_validation": 363,
+  "unused_pool_items": 59,
+  "dropped_by_label_audit": [
+    {
+      "id": "edu2_032",
+      "domain": "education",
+      "label": "insufficient_evidence",
+      "reason": "label error: the corpus document 'المپیادهای علمی ایران' lists the registration fees per year (10k toman in 1392 ... 110k in 1402), so the fee question is answerable from the corpus (found by the retrieval-based screen of the label audit)"
+    },
+    {
+      "id": "it1_028",
+      "domain": "it",
+      "label": "insufficient_evidence",
+      "reason": "label error: the corpus document 'مرورگر وب' states that Firefox was first released in 2004, so the second half of the question is answerable from the corpus (found by the corpus-wide absent-term check during the label audit)"
+    },
+    {
+      "id": "it1_036",
+      "domain": "it",
+      "label": "insufficient_evidence",
+      "reason": "label error: the corpus document 'گیت‌هاب' states that Microsoft is managed by Satya Nadella, so the question is answerable from the corpus (found by the corpus-wide absent-term check during the label audit)"
+    },
+    {
+      "id": "it1_039",
+      "domain": "it",
+      "label": "insufficient_evidence",
+      "reason": "label error: the corpus document 'گوگل' states that Android Inc. was founded in October 2003, so the question is answerable from the corpus (found by the retrieval-based screen of the label audit)"
+    }
+  ],
+  "rejected": [],
+  "batch_files": [
+    "batch_edu_1.jsonl",
+    "batch_edu_2.jsonl",
+    "batch_it_1.jsonl",
+    "batch_it_2.jsonl",
+    "batch_org_1.jsonl",
+    "batch_org_2.jsonl"
+  ],
+  "quota_per_domain": 100,
+  "selection_seed": 42
+}

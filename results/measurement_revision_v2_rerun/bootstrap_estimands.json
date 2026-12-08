@@ -1,0 +1,11 @@
+{
+  "sampling_unit": "question; paired across scores; independently resampled within answerable and IE strata",
+  "rethresholded_matched_coverage": "FPR of each fixed dev-fitted score at its empirical answerable-score quantile; quantile is re-estimated in each resample",
+  "conditional_fixed_threshold": "FPR conditional on thresholds chosen once at the original TEST answerable quantile; thresholds held fixed in resamples",
+  "ties": "accept all scores >= threshold; achieved coverage and its interval reported; never break ties using IE outcomes",
+  "scope": "diagnostic gate-acceptance estimands, not deployed test-tuned thresholds and not strict abstention metrics",
+  "weights": "fixed at development-only fit; no weight refit in test resamples",
+  "resamples": 10000,
+  "confidence_interval": "percentile 2.5,97.5",
+  "rng_seed": 0
+}

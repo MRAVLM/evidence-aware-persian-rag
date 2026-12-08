@@ -1,0 +1,35 @@
+{
+  "documents": 304,
+  "chunks": 8863,
+  "documents_per_domain": {
+    "education": 89,
+    "it": 117,
+    "org": 98
+  },
+  "chunks_per_domain": {
+    "education": 1841,
+    "it": 4091,
+    "org": 2931
+  },
+  "total_chars": 4342832,
+  "total_words": 845029,
+  "chunk_words_mean": 95.3,
+  "chunk_words_min": 15,
+  "chunk_words_max": 212,
+  "chunking": {
+    "strategy": "sentence_packed_window",
+    "max_words": 110,
+    "overlap_words": 20,
+    "min_words": 15,
+    "sentence_enders": [
+      "۔",
+      ".",
+      "؟",
+      "!",
+      "?",
+      ";",
+      "؛"
+    ]
+  },
+  "built_at": "2026-12-02T13:18:38+00:00"
+}

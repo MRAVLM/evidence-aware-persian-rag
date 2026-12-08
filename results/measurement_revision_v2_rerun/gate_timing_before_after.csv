@@ -1,0 +1,4 @@
+﻿seed,before_replay_total_s,after_actual_feature_median_s_per_query,after_actual_feature_p95_s_per_query,requested_queries,requested_repetitions,status
+1,0.002,,,180,100,نیازمند ورودی کاربر: ماتریس بردار و نگاشت شناسه‌ها
+2,0.002,,,180,100,نیازمند ورودی کاربر: ماتریس بردار و نگاشت شناسه‌ها
+3,0.001,,,180,100,نیازمند ورودی کاربر: ماتریس بردار و نگاشت شناسه‌ها

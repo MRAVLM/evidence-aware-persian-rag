@@ -1,0 +1,39 @@
+Data licence: Creative Commons Attribution-ShareAlike 4.0 International
+(CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0/
+
+Applies to the dataset in this repository:
+  data/splits/{dev,test}.jsonl          questions, gold answers, evidence spans, labels
+  data/processed/corpus.jsonl           retrieved-passage corpus
+  data/processed/*summary.json          corpus and dataset summary counts
+  results/predictions/*.jsonl           archived model outputs for those items
+
+Why this licence
+----------------
+The corpus is Persian Wikipedia text, distributed under CC BY-SA 4.0. The
+chunked passages in data/processed/corpus.jsonl are a derivative of that text,
+so they carry the same licence, and any redistribution of the passages must
+keep it. The question set, labels, evidence spans and archived predictions are
+released under CC BY-SA 4.0 as well so the whole dataset has one licence.
+
+Attribution
+-----------
+Every corpus record carries the Persian article title (`title`) and a document
+id (`doc_id`), which identify the source article on fa.wikipedia.org. Attribute
+the text to "Wikipedia contributors" with the article title and a link to
+https://fa.wikipedia.org/wiki/<title>, and keep this notice. A convenient
+attribution line:
+
+  Corpus text from Persian Wikipedia, CC BY-SA 4.0, via
+  https://github.com/MRAVLM/evidence-aware-persian-rag
+
+ShareAlike
+----------
+If you remix, transform or build upon the dataset, you must distribute your
+contribution under the same licence, and you may not apply legal terms that
+restrict others from doing what the licence permits.
+
+What is not covered
+-------------------
+The model weights (Qwen2.5-1.5B-Instruct, BGE-M3) are not redistributed here
+and keep their own licences. The paper text is not covered by this file; the
+code licence is in LICENSE.

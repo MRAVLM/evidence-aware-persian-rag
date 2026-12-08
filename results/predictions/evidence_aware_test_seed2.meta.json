@@ -1,0 +1,71 @@
+{
+  "split": "test",
+  "seed": 2,
+  "n_items": 180,
+  "started_at": "2026-12-03T12:44:59+00:00",
+  "wall_seconds_now": 0.7,
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 6,
+    "total_ram_gb": 15.7,
+    "torch": "2.14.0+cpu",
+    "cuda_available": false
+  },
+  "generation_settings": {
+    "temperature": 0.3,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1.1,
+    "max_tokens": 130
+  },
+  "retrieval": {
+    "model": "BAAI/bge-m3",
+    "k": 5
+  },
+  "run_mode": "evidence_aware",
+  "system": "evidence_aware",
+  "system_label": "C: Evidence-aware RAG",
+  "prompt_template": "evidence_aware_system_c",
+  "template_hash": "11dae54407fc0394",
+  "n_run_now": 180,
+  "tokens_in_now": 0,
+  "tokens_out_now": 0,
+  "model": {
+    "generator": "reuses baseline generations",
+    "gate": {
+      "tau": 0.75,
+      "w1": 0.8,
+      "w2": 0.2,
+      "w3": 0.0,
+      "calibration": {
+        "coverage": {
+          "min": 0.4605,
+          "max": 0.8982
+        },
+        "consistency": {
+          "min": 0.4845,
+          "max": 0.8153
+        },
+        "conflict": {
+          "min": 0.0,
+          "max": 0.1875
+        }
+      },
+      "alpha": 0.5
+    }
+  },
+  "latency_modes": [
+    "baseline_generation_reused",
+    "gate_only"
+  ],
+  "gate_time_seconds_total": 0.002,
+  "memory": {
+    "peak_rss_mb": 234.0,
+    "peak_vram_mb": 2725.0,
+    "baseline_vram_mb": 2724.0,
+    "peak_vram_delta_mb": 1.0,
+    "gpu_present": true,
+    "process": "gate process (retriever matrix loaded for the consistency features; generation reused from the baseline run)"
+  }
+}

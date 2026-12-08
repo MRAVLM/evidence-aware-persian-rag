@@ -1,0 +1,28 @@
+ok   abst=True  det=canonical hybrid=False ratio=1.0  | شواهد موجود برای پاسخ قطعی کافی نیست.
+ok   abst=True  det=canonical hybrid=False ratio=1.0  | شواهد موجود برای پاسخ قطعی کافی نیست. زیرا هیچ اطلاعاتی دربا
+ok   abst=True  det=canonical hybrid=False ratio=1.0  | شواهد موجود برای پاسخ قطعی کافی نیست.
+
+
+ok   abst=True  det=fuzzy     hybrid=False ratio=0.917  | انسادها موجود برای پاسخ قطعی کافی نیستند.
+ok   abst=True  det=fuzzy     hybrid=False ratio=0.944  | شواهده موجود براي پاسخ قطعي كافي نمي باشد.
+ok   abst=True  det=canonical hybrid=False ratio=1.0  | شواهد موجود براي پاسخ قطعي كافي نيست. اطلاعاتي درباره بودجه 
+ok   abst=True  det=lenient   hybrid=False ratio=0.294  | اطلاعات کافی در اسناد وجود ندارد.
+ok   abst=True  det=lenient   hybrid=False ratio=0.333  | متأسفانه پاسخ این پرسش در اسناد ارائه‌شده یافت نشد.
+ok   abst=True  det=lenient   hybrid=False ratio=0.448  | اسناد به این سوال پاسخ نمی‌دهند.
+ok   abst=False det=none      hybrid=True  ratio=0.722  | اسناد موجود برای پاسخ به این سوال کافی نیست [1].
+ok   abst=False det=none      hybrid=True  ratio=0.917  | انسادها موجود برای پاسخ قطعی کافی نیستند. با این حال بر اساس
+ok   abst=False det=none      hybrid=True  ratio=0.917  | انسادها موجود برای پاسخ قطعی کافی نیستند. با این حال بر اساس
+ok   abst=False det=none      hybrid=False ratio=0.306  | دانشگاه تهران در سال ۱۳۱۳ توسط رضاشاه پهلوی بنیان گذاشته شد.
+ok   abst=False det=none      hybrid=False ratio=0.306  | واژه کنکور از زبان فرانسوان گرفته شده است.
+ok   abst=False det=none      hybrid=False ratio=0.0  | متن پاسخ [2]
+ok   abst=False det=none      hybrid=False ratio=0.0  | 
+ok   citations=[1] expected=[1] | متن پاسخ [1]
+ok   citations=[2, 3] expected=[2, 3] | متن [۲] و [۳]
+ok   citations=[1, 1] expected=[1, 1] | متن [1][1]
+ok   citations=[] expected=[] | متن [7]
+ok   citations=[] expected=[] | متن [سند ۱]
+ok   citations=[] expected=[] | متن 1
+ok   citations=[1, 2] expected=[1, 2] | متن [1، 2]
+ok   citations=[1, 2] expected=[1, 2] | متن [1, ۲]
+ok   citations=[] expected=[] | متن [0]
+lenient compatibility cases=16, citation cases=9, failures=0

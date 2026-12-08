@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "python",
+    "-m",
+    "revised.src.reproduce_measurements",
+    "run"
+  ],
+  "cwd": "C:\\Users\\amir\\Desktop\\Persian RAG Abstention Project",
+  "exit_code": 0
+}

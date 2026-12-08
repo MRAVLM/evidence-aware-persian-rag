@@ -1,0 +1,14 @@
+{
+  "coverage": {
+    "min": 0.4605,
+    "max": 0.8982
+  },
+  "consistency": {
+    "min": 0.4845,
+    "max": 0.8153
+  },
+  "conflict": {
+    "min": 0.0,
+    "max": 0.1875
+  }
+}

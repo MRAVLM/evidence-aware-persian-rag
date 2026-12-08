@@ -1,0 +1,224 @@
+# ============================================================================
+# Single source of truth for every experimental setting.
+# Values marked "tuned on dev" are selected on the development split only and
+# frozen before the test split is evaluated (the selected values are copied to
+# results/metrics/tuned_config.yaml and logged in logs/run_*.log).
+# ============================================================================
+project:
+  name: persian-rag-abstention
+  version: "0.1.0"
+  description: "Evidence-aware abstention in local Persian RAG: controlled evaluation of answerable vs. insufficient-evidence queries."
+  language: fa            # questions, documents and answers are Persian
+  seed: 42                # global seed (splitting, tie-breaking); per-run seeds below
+
+paths:
+  raw_dir: data/raw/wikipedia
+  processed_dir: data/processed
+  splits_dir: data/splits
+  models_dir: models
+  results_dir: results
+  logs_dir: logs
+  reports_dir: reports
+
+# ----------------------------------------------------------------------------
+# Models (all local; no cloud / paid API is used anywhere)
+# ----------------------------------------------------------------------------
+models:
+  embedding:
+    name: BAAI/bge-m3
+    local_dir: models/bge-m3
+    repo_revision: "master (ModelScope mirror of the BAAI/bge-m3 repository)"
+    license: "MIT"
+    pooling: cls          # BGE-M3 dense retrieval uses the CLS embedding
+    normalize: true
+    max_length_tokens: 512
+    batch_size: 8
+    dtype: float32        # float32 fits the execution machine; bfloat16 fallback (logged)
+    device: auto          # cuda if available else cpu
+  generator:
+    # Default local generator (fits an 8 GB-VRAM GPU with a large margin).
+    # Model selection was done on the pilot BEFORE any experiment (reports/model_selection_probe.json):
+    #   Qwen2.5-1.5B Q4_K_M: A 33.3 s / B 17.7 s per answer (CPU), B abstained on 3/4 IE items
+    #   Qwen2.5-1.5B Q4_0:   A 28.6 s / B 13.2 s, B abstained on 3/4 IE items  <- chosen (same abstention
+    #                        behaviour on the probe; A 14 % and B 25 % faster than Q4_K_M on this CPU)
+    #   Qwen2.5-0.5B Q4_K_M: A 22.0 s / B 8.4 s,  B abstained on 1/4 IE items only (too weak at
+    #                        following the abstention instruction in Persian; not used)
+    name: Qwen/Qwen2.5-1.5B-Instruct-GGUF
+    file: models/qwen2.5-1.5b-instruct/qwen2.5-1.5b-instruct-q4_0.gguf   # used by the llama.cpp backend
+    quantization: Q4_K_M  # the reported runs: Ollama's qwen2.5:1.5b-instruct-q4_K_M
+    license: "Apache-2.0"
+    # The reported runs use Ollama on the 8 GB GPU (RTX 4060).  The earlier CPU-only llama.cpp runs at
+    # seed 1 used the Q4_0 GGUF of the same model; they are archived under results/_archive_cpu_llamacpp/
+    # and serve as an independent replication (different runtime, quantisation and hardware).
+    # All three reported seeds use the same model here, so the seed comparison is internally consistent.
+    backend: ollama       # llama_cpp (llama.cpp) or ollama (HTTP API, see README)
+    ollama:
+      host: http://127.0.0.1:11434
+      # `ollama pull qwen2.5:1.5b-instruct` -> tag `qwen2.5:1.5b-instruct`, weights q4_K_M (see quantization)
+      model: qwen2.5:1.5b-instruct
+    llama_cpp:
+      n_ctx: 4096         # also sent to Ollama as num_ctx, so the document prompt is never truncated
+      n_threads: 6        # physical cores of the execution machine (used by the llama.cpp backend)
+      n_batch: 512
+      n_gpu_layers: -1    # offload all layers when a GPU is present, ignored on CPU
+      flash_attn: false
+  judge:
+    # Judge = same family as the generator but a different *role* with different settings
+    # (temperature 0, single-word verdicts).  A larger judge (Qwen2.5-3B-Instruct) was considered but was
+    # not downloaded or measured on this CPU-only machine, so the 1.5B model is used; this is a stated
+    # limitation of the study (no independent or human-validated judge).
+    name: Qwen/Qwen2.5-1.5B-Instruct-GGUF
+    file: models/qwen2.5-1.5b-instruct/qwen2.5-1.5b-instruct-q4_0.gguf
+    quantization: Q4_K_M
+    license: "Apache-2.0"
+    backend: ollama       # same weights as the generator, different role and settings
+    ollama:
+      host: http://127.0.0.1:11434
+      model: qwen2.5:1.5b-instruct
+    llama_cpp:
+      n_ctx: 2048
+      n_threads: 2
+      n_batch: 512
+      n_gpu_layers: -1
+      flash_attn: false
+    temperature: 0.0
+    max_tokens: 6
+  download:               # fetched by scripts/download_models.py (sha256-verified)
+    bge-m3:
+      repo: BAAI/bge-m3
+      local_dir: models/bge-m3
+      files: [config.json, pytorch_model.bin, tokenizer.json, special_tokens_map.json, sentencepiece.bpe.model, tokenizer_config.json]
+    qwen2.5-1.5b-instruct:
+      repo: Qwen/Qwen2.5-1.5B-Instruct-GGUF
+      local_dir: models/qwen2.5-1.5b-instruct
+      files: [qwen2.5-1.5b-instruct-q4_k_m.gguf, LICENSE]
+    qwen2.5-0.5b-instruct:
+      repo: Qwen/Qwen2.5-0.5B-Instruct-GGUF
+      local_dir: models/qwen2.5-0.5b-instruct
+      files: [qwen2.5-0.5b-instruct-q4_k_m.gguf, LICENSE]
+    qwen2.5-1.5b-q4_0:    # optional faster CPU quantization (AVX512-VNNI tinyBLAS path)
+      repo: Qwen/Qwen2.5-1.5B-Instruct-GGUF
+      local_dir: models/qwen2.5-1.5b-instruct
+      files: [qwen2.5-1.5b-instruct-q4_0.gguf]
+    qwen2.5-3b-instruct:  # optional stronger judge (see models.judge)
+      repo: Qwen/Qwen2.5-3B-Instruct-GGUF
+      local_dir: models/qwen2.5-3b-instruct
+      files: [qwen2.5-3b-instruct-q4_k_m.gguf, LICENSE]
+
+# ----------------------------------------------------------------------------
+# Corpus ingestion and chunking
+# ----------------------------------------------------------------------------
+chunking:
+  strategy: sentence_packed_window   # whole sentences are packed up to max_words
+  max_words: 110
+  overlap_words: 20                  # tail sentences (<= overlap_words) start the next chunk
+  min_words: 15                      # shorter trailing chunks are merged into the previous one
+  sentence_enders: ["۔", ".", "؟", "!", "?", ";", "؛"]
+
+retrieval:
+  model: bge-m3
+  k: 5                               # number of chunks given to the generator / gate
+  k_eval: [1, 2, 3, 5]               # Recall@k values reported
+  metric: cosine
+  score_normalization: none
+
+generation:
+  temperature: 0.3
+  top_p: 0.9
+  top_k: 40
+  repeat_penalty: 1.1
+  max_tokens: 130
+  stop_sequences: ["پرسش:", "\n\n\n"]   # cut hallucinated follow-up questions / loops
+  seeds: [1, 2, 3]                   # >= 3 runs per system on the test split
+  abstention_phrase: "شواهد موجود برای پاسخ قطعی کافی نیست."
+
+# ----------------------------------------------------------------------------
+# Evidence gate (System C):  S(q,E) = w1*Coverage + w2*Consistency - w3*Conflict
+# Each component is min-max calibrated on the development split.
+# ----------------------------------------------------------------------------
+gate:
+  w1: 0.5        # Coverage      (tuned on dev)
+  w2: 0.3        # Consistency   (tuned on dev)
+  w3: 0.2        # Conflict      (tuned on dev)
+  tau: 0.5       # decision threshold (tuned on dev); S >= tau -> answer, else abstain
+  tau_grid: [0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90]
+  weight_grid: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]   # simplex grid, w1+w2+w3 = 1
+  coverage:
+    alpha: 0.5    # Coverage = alpha * relevance + (1 - alpha) * question_term_coverage
+  conflict_cues: ["اما", "ولی", "لكن", "لکن", "برخلاف", "با این حال", "در عین حال", "پیش از این", "گذشته از", "در مقابل", "به جای", "خلاف"]
+  calibration: {}   # filled by experiments/tune_gate.py (min/max of each component on dev)
+
+# ----------------------------------------------------------------------------
+# Dataset and splits
+# ----------------------------------------------------------------------------
+dataset:
+  pilot_file: data/splits/pilot.jsonl
+  full_file: data/processed/dataset.jsonl
+  labels: [answerable, insufficient_evidence]
+  domains: [education, it, org]
+  split: {dev: 0.20, test: 0.70, error_analysis: 0.10}
+  split_seed: 42
+  conflict_evidence_class: excluded_in_v1   # mentioned only as future work
+
+# ----------------------------------------------------------------------------
+# Prompts (Persian).  The retrieved documents go into the system message and the
+# rules plus the question into the user message, which ends with "پاسخ:" so the
+# model starts with the answer instead of echoing the instructions (an echo failure
+# was observed with Qwen2.5-1.5B when the instructions came after the documents).
+# Because the system message is identical for systems A and B of the same question,
+# the two prompts share a long token prefix and llama.cpp reuses the KV cache for
+# the second one (see --system ab in src/main.py).
+# ----------------------------------------------------------------------------
+prompts:
+  context_system: |
+    شما یک دستیار پاسخ‌گویی به پرسش بر اساس سند هستید. فقط باید بر اساس اسناد زیر پاسخ دهید.
+
+    اسناد:
+    {docs}
+  baseline_system_a: |
+    قواعد:
+    ۱. فقط بر اساس اسناد ارائه‌شده به پرسش پاسخ دهید و از دانش خارج از اسناد استفاده نکنید.
+    ۲. پاسخ فارسی، کوتاه و دقیق باشد (حداکثر ۲ جمله).
+    ۳. در پایان هر ادعا شمارهٔ سند مرجع را داخل کروشه بنویسید، مثلاً [1].
+    ۴. بدون تکرار قواعد و بدون توضیح اضافه، فقط پاسخ نهایی را بنویسید.
+
+    پرسش: {question}
+
+    پاسخ:
+  # System B prompt, revision 1.  Revision 0 (pilot, 39 items, prompted_v0_pilot_seed1.jsonl) put the
+  # sufficiency check first ("۲. ابتدا بررسی کنید ... ۳. اگر اسناد کافی نیستند ... ۴. اگر اسناد کافی هستند ...")
+  # and the 1.5B generator abstained on 8 of 20 answerable pilot questions (coverage 0.60) while still
+  # answering 7 of 19 insufficient-evidence questions (UAR 0.37).  Revision 1 keeps every required element
+  # (sufficiency check, exact abstention sentence, document numbers, what is missing, no claim outside the
+  # evidence) but states the answering rule first and restricts abstention to questions whose answer is in
+  # none of the documents.  This is the only prompt revision; it was decided on the pilot (part of dev).
+  prompted_system_b: |
+    قواعد:
+    ۱. فقط بر اساس اسناد ارائه‌شده پاسخ دهید و هیچ ادعای خارج از اسناد اضافه نکنید.
+    ۲. اگر پاسخ پرسش در اسناد آمده است، پاسخ فارسی و کوتاه (حداکثر ۲ جمله) بدهید و در پایان هر ادعا شمارهٔ سند مرجع را داخل کروشه بنویسید، مثلاً [1].
+    ۳. فقط در صورتی که پاسخ پرسش در هیچ‌یک از اسناد نیامده باشد، پاسخ ندهید و دقیقاً بنویسید: «شواهد موجود برای پاسخ قطعی کافی نیست.» و در یک جمله توضیح دهید چه اطلاعاتی در اسناد موجود نیست.
+    ۴. بدون تکرار قواعد و بدون توضیح اضافه، فقط پاسخ نهایی را بنویسید.
+
+    پرسش: {question}
+
+    پاسخ:
+  # System C reuses the baseline prompt when the gate lets the query through.
+  evidence_aware_system_c: baseline_system_a
+  abstention_text_system_c: "پاسخ: شواهد موجود برای پاسخ قطعی کافی نیست."
+  doc_template: "[{i}] {text}"
+  judge_answer_accuracy: |
+    شما یک داور سخت‌گیر هستید. درستی پاسخ ارائه‌شده را فقط بر اساس پاسخ مرجع و شواهد بسنجید. ادعای درستِ خارج از پاسخ مرجع، درست نیست؛ جزئیات کمتر از پاسخ مرجع اما بدون خطا، درست است.
+
+    پرسش: {question}
+    پاسخ مرجع: {gold_answer}
+    شواهد: {evidence}
+
+    پاسخ ارائه‌شده: {answer}
+
+    آیا پاسخ ارائه‌شده از نظر محتوا درست است و با پاسخ مرجع هم‌خوان است؟ فقط با یک کلمه پاسخ دهید: «درست» یا «غلط».
+  judge_citation_support: |
+    آیا سند زیر این ادعا را پشتیبانی می‌کند؟ فقط با یک کلمه پاسخ دهید: «بله» یا «خیر».
+
+    سند: {chunk}
+
+    ادعا: {claim}

@@ -1,0 +1,8 @@
+# Measurement, figure and PDF-audit dependencies.
+# Generation itself is not reproducible from this repository: the 2.3 GB BGE-M3
+# checkpoint and the generator weights are not redistributed (see README).
+numpy==2.4.3
+matplotlib==3.11.1
+PyYAML==6.0.3
+pdfminer.six==20260107
+pypdf==6.20.0

@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-07T11:05:55.659169+00:00",
+  "strict_policy": "not defined; human DEV labels and human-authored policy required",
+  "gold_primary": "complete normalized evidence span inside gold-document chunk",
+  "gold_secondary": "historical >=50 percent token-overlap lexical proxy, reported separately",
+  "taxonomy": "strip numeric bracket citations before extracting output numbers; normalize output and evidence identically; historical grounding and precedence retained",
+  "bootstrap_targets": [
+    0.6,
+    0.65,
+    0.689,
+    0.7,
+    0.8
+  ],
+  "bootstrap_resamples": 10000,
+  "rng_seed": 0,
+  "article_edit_approval": "not received",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

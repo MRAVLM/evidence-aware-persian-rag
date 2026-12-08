@@ -1,0 +1,15 @@
+{
+  "status": "نیازمند ورودی کاربر",
+  "allowed_human_labels": [
+    "hybrid_answer",
+    "pure_abstain"
+  ],
+  "instructions": [
+    "Only a human fills human_label/annotator_id; the agent supplies no suggested verdict.",
+    "First label DEV and submit a written policy based on DEV only.",
+    "Lock that policy before annotating/applying it to TEST.",
+    "The TEST export is a labelling queue, not evidence for policy design.",
+    "Extra text can be the permitted explanation of missing information; candidate does not mean hybrid.",
+    "Supplemental queues include legacy refusals/canonical-only cases, since R2 forbids auto pure labels."
+  ]
+}

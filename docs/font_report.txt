@@ -1,0 +1,39 @@
+--- page 1 ---
+    2592 chars  IHAIZV+TeXGyreTermes-Regular           sizes [10.0, 23.9, 11.0]  e.g. 'Evidence-AwareAbstentioninLocalPersian'
+    1504 chars  IXFAWU+TeXGyreTermes-Bold              sizes [9.0, 10.0]  e.g. '\u2014Smallquantisedgeneratorsanswerquestio'
+      22 chars  TQTHRL+TeXGyreTermesMath-Regular       sizes [9.0]  e.g. '+0.72[0.60,0.82]\U0001d705=0.73'
+      18 chars  BZIVMZ+TeXGyreTermes-BoldItalic        sizes [9.0]  e.g. 'AbstractIndexTerms'
+      17 chars  YEUUOC+TeXGyreTermes-Italic            sizes [10.0]  e.g. 'unsupportedanswer'
+--- page 2 ---
+    4167 chars  IHAIZV+TeXGyreTermes-Regular           sizes [10.0, 7.4]  e.g. 'items[21].Theyvarytheevidencetomeasure'
+     255 chars  YEUUOC+TeXGyreTermes-Italic            sizes [10.0]  e.g. 'A.SystemA:BaselineRAGB.SystemB:Prompte'
+     108 chars  TQTHRL+TeXGyreTermesMath-Regular       sizes [10.0, 7.4]  e.g. '\U0001d458\U0001d458=5[1]\u2026[\U0001d458]\U0001d438\U0001d45e\U0001d446(\U0001d45e,\U0001d438)=\U0001d4641\u0302\U0001d436+\U0001d4642\u0302\U0001d436\u2212\U0001d4643\u0302\U0001d436,\U0001d4641+'
+      59 chars  IXFAWU+TeXGyreTermes-Bold              sizes [10.0]  e.g. 'Abstentionandselectiveprediction.Local'
+--- page 3 ---
+    4503 chars  IHAIZV+TeXGyreTermes-Regular           sizes [10.0]  e.g. 'sixphysicalcoresand15.7GBofRAM.Latency'
+     219 chars  YEUUOC+TeXGyreTermes-Italic            sizes [10.0]  e.g. 'D.Metricsunsupported-answerrateabstent'
+     103 chars  TQTHRL+TeXGyreTermesMath-Regular       sizes [10.0, 7.4]  e.g. '\U0001d458\xb1\U0001d705=0.73\U0001d705=0.13\U0001d70f1.5\xd710\u22124\U0001d464=0.5/0.3/0.2\U0001d70f='
+      67 chars  IXFAWU+TeXGyreTermes-Bold              sizes [10.0]  e.g. 'H1H2H3Thesamepromptonadifferentruntime'
+      41 chars  AKHCZK+TeXGyreCursor-Regular           sizes [10.0]  e.g. 'nvidia-smigenera-tion_reused_fromrepla'
+--- page 4 ---
+    4429 chars  IHAIZV+TeXGyreTermes-Regular           sizes [10.0, 8.0, 9.0]  e.g. 'TABLEIMAINRESULTSONTHETESTSPLIT(180QUE'
+      97 chars  TQTHRL+TeXGyreTermesMath-Regular       sizes [10.0, 8.0, 9.0, 6.0]  e.g. '\U0001d45b\xb1\u2193\u2191\u2191\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\u2020\u2020\U0001d45b1\u22120.55\U0001d70f\u2217=0.75\U0001d446'
+      66 chars  YEUUOC+TeXGyreTermes-Italic            sizes [10.0, 8.0]  e.g. 'n/agateprocessC.Risk\u2013CoverageD.ErrorAn'
+      24 chars  IXFAWU+TeXGyreTermes-Bold              sizes [10.0]  e.g. 'Whichgatefeaturesmatter.'
+--- page 5 ---
+    3430 chars  IHAIZV+TeXGyreTermes-Regular           sizes [10.0, 8.0]  e.g. 'includingthelookup,whichreproducesther'
+     233 chars  YEUUOC+TeXGyreTermes-Italic            sizes [10.0]  e.g. 'F.LimitationsDatasetandgatesharealexic'
+      34 chars  TQTHRL+TeXGyreTermesMath-Regular       sizes [10.0, 8.0, 6.0]  e.g. '\xb1\xb1\U0001d70f\U0001d70f\u2217=0.75\U0001d705=0.73\U0001d705=0.13\U0001d446\U0001d458=5\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1'
+      16 chars  IXFAWU+TeXGyreTermes-Bold              sizes [10.0]  e.g. 'H4isnotsupported'
+--- page 6 ---
+    3688 chars  IHAIZV+TeXGyreTermes-Regular           sizes [8.0, 10.0]  e.g. ',2026,pp.7320\u20137330.[15]H.Hosseini,M.S.'
+    1388 chars  YEUUOC+TeXGyreTermes-Italic            sizes [8.0, 10.0]  e.g. 'ResourcesandEvaluationConference(LREC2'
+       5 chars  TQTHRL+TeXGyreTermesMath-Regular       sizes [10.0, 7.4]  e.g. '\U0001d4643=0\U0001d705'
+=== totals over the document ===
+    22809  IHAIZV+TeXGyreTermes-Regular
+     2178  YEUUOC+TeXGyreTermes-Italic
+     1670  IXFAWU+TeXGyreTermes-Bold
+      369  TQTHRL+TeXGyreTermesMath-Regular
+       41  AKHCZK+TeXGyreCursor-Regular
+       18  BZIVMZ+TeXGyreTermes-BoldItalic
+Total characters: 27085; TeX Gyre Termes (Times): 27044 (99.8%)

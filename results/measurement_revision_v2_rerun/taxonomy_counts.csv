@@ -1,0 +1,25 @@
+﻿system,error_type,before,after_numeric_only,after_numeric_and_span_gold,decision_definition
+baseline,retrieval_failure,0,0,3,lenient; strict pending human input
+baseline,wrong_abstention,0,0,0,lenient; strict pending human input
+baseline,faithfulness_error,15,15,15,lenient; strict pending human input
+baseline,citation_error,200,200,213,lenient; strict pending human input
+baseline,hallucinated_answer,228,59,59,lenient; strict pending human input
+baseline,evidence_misjudgment,41,210,210,lenient; strict pending human input
+baseline,needs_judge_input,0,0,0,lenient; strict pending human input
+baseline,no_primary_error,56,56,40,lenient; strict pending human input
+prompted,retrieval_failure,0,0,3,lenient; strict pending human input
+prompted,wrong_abstention,11,11,10,lenient; strict pending human input
+prompted,faithfulness_error,18,18,18,lenient; strict pending human input
+prompted,citation_error,172,172,185,lenient; strict pending human input
+prompted,hallucinated_answer,211,64,64,lenient; strict pending human input
+prompted,evidence_misjudgment,31,178,178,lenient; strict pending human input
+prompted,needs_judge_input,0,0,0,lenient; strict pending human input
+prompted,no_primary_error,97,97,82,lenient; strict pending human input
+evidence_aware,retrieval_failure,0,0,3,lenient; strict pending human input
+evidence_aware,wrong_abstention,84,84,81,lenient; strict pending human input
+evidence_aware,faithfulness_error,6,6,6,lenient; strict pending human input
+evidence_aware,citation_error,148,148,159,lenient; strict pending human input
+evidence_aware,hallucinated_answer,44,15,15,lenient; strict pending human input
+evidence_aware,evidence_misjudgment,4,33,33,lenient; strict pending human input
+evidence_aware,needs_judge_input,0,0,0,lenient; strict pending human input
+evidence_aware,no_primary_error,254,254,243,lenient; strict pending human input

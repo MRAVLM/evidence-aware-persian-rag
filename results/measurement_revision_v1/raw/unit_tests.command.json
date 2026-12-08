@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "revised/tests",
+    "-v"
+  ],
+  "cwd": "C:\\Users\\amir\\Desktop\\Persian RAG Abstention Project",
+  "exit_code": 0
+}

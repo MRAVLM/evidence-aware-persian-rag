@@ -1,0 +1,83 @@
+{"preservation_check": {"checked_files": 236, "changed_files": 0, "changes": []}}
+{"preservation_check": {"checked_files": 236, "changed_files": 0, "changes": []}}
+{
+  "command": "run",
+  "output": "revised/results/measurement_revision_v1",
+  "annotation_exports": [
+    {
+      "split": "dev",
+      "B_candidates": 15,
+      "all_systems_review": 77
+    },
+    {
+      "split": "test",
+      "B_candidates": 19,
+      "all_systems_review": 346
+    }
+  ],
+  "missing_prediction_files": [
+    {
+      "split": "dev",
+      "system": "baseline",
+      "seed": 2,
+      "status": "نیازمند ورودی کاربر: فایل پیش‌بینی موجود نیست",
+      "n_rows": 0,
+      "path": "",
+      "backend": "",
+      "quantization": ""
+    },
+    {
+      "split": "dev",
+      "system": "baseline",
+      "seed": 3,
+      "status": "نیازمند ورودی کاربر: فایل پیش‌بینی موجود نیست",
+      "n_rows": 0,
+      "path": "",
+      "backend": "",
+      "quantization": ""
+    },
+    {
+      "split": "dev",
+      "system": "prompted",
+      "seed": 2,
+      "status": "نیازمند ورودی کاربر: فایل پیش‌بینی موجود نیست",
+      "n_rows": 0,
+      "path": "",
+      "backend": "",
+      "quantization": ""
+    },
+    {
+      "split": "dev",
+      "system": "prompted",
+      "seed": 3,
+      "status": "نیازمند ورودی کاربر: فایل پیش‌بینی موجود نیست",
+      "n_rows": 0,
+      "path": "",
+      "backend": "",
+      "quantization": ""
+    },
+    {
+      "split": "dev",
+      "system": "evidence_aware",
+      "seed": 2,
+      "status": "نیازمند ورودی کاربر: فایل پیش‌بینی موجود نیست",
+      "n_rows": 0,
+      "path": "",
+      "backend": "",
+      "quantization": ""
+    },
+    {
+      "split": "dev",
+      "system": "evidence_aware",
+      "seed": 3,
+      "status": "نیازمند ورودی کاربر: فایل پیش‌بینی موجود نیست",
+      "n_rows": 0,
+      "path": "",
+      "backend": "",
+      "quantization": ""
+    }
+  ],
+  "strict_status": "نیازمند ورودی کاربر",
+  "gate_benchmark_status": "نیازمند بردار ذخیره‌شده",
+  "article_and_pdf": "not changed; waiting for table approval"
+}

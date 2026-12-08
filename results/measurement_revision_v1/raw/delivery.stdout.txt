@@ -1,0 +1,7 @@
+# Pooled citation before/after (raw-derived)
+| system | historical_valid_refs_only_micro | historical_valid_refs_only_macro | lexical_proxy_micro | lexical_proxy_macro | span_gold_micro | span_gold_macro |
+|---|---|---|---|---|---|---|
+| baseline | 0.966667 | 0.966102 | 0.950820 | 0.950000 | 0.655738 | 0.650000 |
+| prompted | 0.877551 | 0.902273 | 0.851485 | 0.890909 | 0.603960 | 0.641477 |
+| evidence_aware | 0.942857 | 0.941176 | 0.916667 | 0.914286 | 0.611111 | 0.600000 |
+{"artifact_checks": 491, "false_results": 0, "strict": "نیازمند ورودی کاربر", "article_or_pdf_changed": false}

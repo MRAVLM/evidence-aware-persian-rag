@@ -1,0 +1,19 @@
+﻿split,system,seed,status,n_rows,path,backend,quantization
+dev,baseline,1,present,90,results/predictions/baseline_dev_seed1.jsonl,llama_cpp,Q4_0
+dev,baseline,2,نیازمند ورودی کاربر: فایل پیش‌بینی موجود نیست,0,,,
+dev,baseline,3,نیازمند ورودی کاربر: فایل پیش‌بینی موجود نیست,0,,,
+dev,prompted,1,present,90,results/predictions/prompted_dev_seed1.jsonl,llama_cpp,Q4_0
+dev,prompted,2,نیازمند ورودی کاربر: فایل پیش‌بینی موجود نیست,0,,,
+dev,prompted,3,نیازمند ورودی کاربر: فایل پیش‌بینی موجود نیست,0,,,
+dev,evidence_aware,1,present,90,results/predictions/evidence_aware_dev_seed1.jsonl,,
+dev,evidence_aware,2,نیازمند ورودی کاربر: فایل پیش‌بینی موجود نیست,0,,,
+dev,evidence_aware,3,نیازمند ورودی کاربر: فایل پیش‌بینی موجود نیست,0,,,
+test,baseline,1,present,180,revised/results/predictions/baseline_test_seed1.jsonl,ollama,Q4_K_M
+test,baseline,2,present,180,revised/results/predictions/baseline_test_seed2.jsonl,ollama,Q4_K_M
+test,baseline,3,present,180,revised/results/predictions/baseline_test_seed3.jsonl,ollama,Q4_K_M
+test,prompted,1,present,180,revised/results/predictions/prompted_test_seed1.jsonl,ollama,Q4_K_M
+test,prompted,2,present,180,revised/results/predictions/prompted_test_seed2.jsonl,ollama,Q4_K_M
+test,prompted,3,present,180,revised/results/predictions/prompted_test_seed3.jsonl,ollama,Q4_K_M
+test,evidence_aware,1,present,180,revised/results/predictions/evidence_aware_test_seed1.jsonl,,
+test,evidence_aware,2,present,180,revised/results/predictions/evidence_aware_test_seed2.jsonl,,
+test,evidence_aware,3,present,180,revised/results/predictions/evidence_aware_test_seed3.jsonl,,

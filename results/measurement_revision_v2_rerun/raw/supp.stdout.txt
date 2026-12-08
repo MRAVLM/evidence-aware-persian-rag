@@ -1,0 +1,13 @@
+| variant | target | estimand | achieved_coverage | uar | uar_ci_low | uar_ci_high |
+|---|---|---|---|---|---|---|
+| term_coverage_only | 0.600000 | rethreshold | 0.666667 | 0.244444 | 0.155556 | 0.344444 |
+| term_coverage_only | 0.600000 | fixed | 0.666667 | 0.244444 | 0.155556 | 0.333333 |
+| term_coverage_only | 0.650000 | rethreshold | 0.666667 | 0.244444 | 0.166667 | 0.366667 |
+| term_coverage_only | 0.650000 | fixed | 0.666667 | 0.244444 | 0.155556 | 0.333333 |
+| term_coverage_only | 0.689000 | rethreshold | 0.711111 | 0.288889 | 0.177778 | 0.422222 |
+| term_coverage_only | 0.689000 | fixed | 0.711111 | 0.288889 | 0.200000 | 0.388889 |
+| term_coverage_only | 0.700000 | rethreshold | 0.711111 | 0.288889 | 0.177778 | 0.433333 |
+| term_coverage_only | 0.700000 | fixed | 0.711111 | 0.288889 | 0.200000 | 0.388889 |
+| term_coverage_only | 0.800000 | rethreshold | 0.877778 | 0.488889 | 0.255556 | 0.577778 |
+| term_coverage_only | 0.800000 | fixed | 0.877778 | 0.488889 | 0.388889 | 0.588889 |
+code_and_configuration_sha256 entries=14

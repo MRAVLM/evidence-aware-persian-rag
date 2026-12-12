@@ -1,0 +1,1 @@
+The revised manuscript and supplements are released at https: //github.com/MRAVLM/evidence-aware-persian-rag.

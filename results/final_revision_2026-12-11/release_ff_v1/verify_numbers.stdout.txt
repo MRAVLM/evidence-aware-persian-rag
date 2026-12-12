@@ -1,0 +1,109 @@
+matched-coverage variants in the CSV: ['a_relevance_only', 'b_term_coverage_only', 'c_coverage_only', 'd_coverage_consistency', 'deployed_frozen_tau_0.75', 'e_full_with_conflict']
+
+--- Phase 5 bootstrap, coverage 0.700 ---
+  comparison          UAR(relevance) - UAR(gate) = 0.2222 - 0.1778 = +0.0444
+  resampling unit     question, stratified over 90 answerable and 90 IE items
+  resamples           10000
+  paper prints        rethresholded [-0.078, +0.178], fixed thresholds [-0.044, +0.133]
+  includes zero       True
+
+--- Phase 4/5 recomputation ---
+  PASS  A UAR 0.996                                  paper    0.9960  computed    0.9963
+  PASS  B UAR 0.896                                  paper    0.8960  computed    0.8963
+  PASS  C UAR 0.178                                  paper    0.1780  computed    0.1778
+  PASS  A coverage 1.000                             paper    1.0000  computed    1.0000
+  PASS  B coverage 0.959                             paper    0.9590  computed    0.9593
+  PASS  C coverage 0.689                             paper    0.6890  computed    0.6889
+  PASS  A latency 0.95 s                             paper    0.9500  computed    0.9513
+  PASS  B latency 0.91 s                             paper    0.9100  computed    0.9118
+  PASS  C latency 0.44 s                             paper    0.4400  computed    0.4394
+  PASS  A latency sd 0.10                            paper    0.1000  computed    0.0972
+  PASS  B latency sd 0.02                            paper    0.0200  computed    0.0243
+  PASS  C latency sd 0.04                            paper    0.0400  computed    0.0411
+  PASS  A added VRAM 1477 MiB                        paper 1477.0000  computed 1477.3333
+  PASS  B added VRAM 1317 MiB                        paper 1317.0000  computed 1317.3333
+  PASS  A added VRAM range low 1337                  paper 1337.0000  computed 1337.0000
+  PASS  A added VRAM range high 1610                 paper 1610.0000  computed 1610.0000
+  PASS  A absolute peak 3128 MiB                     paper 3128.0000  computed 3128.0000
+  PASS  B absolute peak 2696 MiB                     paper 2696.0000  computed 2696.0000
+  PASS  A process RSS 247 MiB                        paper  247.0000  computed  247.3000
+  PASS  C wrong abstentions 84 over 3 seeds          paper   84.0000  computed   84.0000
+  PASS  C wrong abstentions per seed 28              paper   28.0000  computed   28.0000
+  PASS  C wrong-abstention rate 31.1 %               paper    0.3110  computed    0.3111
+  PASS  Table I C UAR (frozen tau) 0.178             paper    0.1780  computed    0.1778
+  PASS  Table I C coverage (frozen tau) 0.689        paper    0.6890  computed    0.6889
+  PASS  TIII 0.600 relevance r only 0.156            paper    0.1560  computed    0.1556
+  PASS  TIII 0.644 relevance r only 0.167            paper    0.1670  computed    0.1667
+  PASS  TIII 0.689 relevance r only 0.211            paper    0.2110  computed    0.2111
+  PASS  TIII 0.700 relevance r only 0.222            paper    0.2220  computed    0.2222
+  PASS  TIII 0.800 relevance r only 0.278            paper    0.2780  computed    0.2778
+  PASS  TIII 0.600 full gate 0.122                   paper    0.1220  computed    0.1222
+  PASS  TIII 0.689 full gate 0.178                   paper    0.1780  computed    0.1778
+  PASS  TIII 0.700 full gate 0.178                   paper    0.1780  computed    0.1778
+  PASS  TIII 0.800 full gate 0.311                   paper    0.3110  computed    0.3111
+  PASS  bootstrap diff at 0.700 = 4 items (0.0444)   paper    0.0444  computed    0.0444
+  PASS  paired difference at 0.700 = 4 items (0.0444) paper    0.0444  computed    0.0444
+  PASS  rethresholded interval low -0.078            paper   -0.0780  computed   -0.0778
+  PASS  rethresholded interval high +0.178           paper    0.1780  computed    0.1778
+  PASS  fixed-threshold interval low -0.044          paper   -0.0440  computed   -0.0444
+  PASS  fixed-threshold interval high +0.133         paper    0.1330  computed    0.1333
+  PASS  seed 1 C-vs-B gain 0.711                     paper    0.7110  computed    0.7111
+  PASS  seed 1 gain interval low 0.6                 paper    0.6000  computed    0.6000
+  PASS  seed 1 gain interval high 0.81               paper    0.8100  computed    0.8111
+  PASS  seed 2 C-vs-B gain 0.722                     paper    0.7220  computed    0.7222
+  PASS  seed 2 gain interval low 0.62                paper    0.6200  computed    0.6222
+  PASS  seed 2 gain interval high 0.82               paper    0.8200  computed    0.8222
+  PASS  seed 3 C-vs-B gain 0.722                     paper    0.7220  computed    0.7222
+  PASS  seed 3 gain interval low 0.62                paper    0.6200  computed    0.6222
+  PASS  seed 3 gain interval high 0.82               paper    0.8200  computed    0.8222
+  PASS  B decisions changed 1-2 = 22                 paper   22.0000  computed   22.0000
+  PASS  B decisions changed 1-3 = 25                 paper   25.0000  computed   25.0000
+  PASS  B decisions changed 2-3 = 7                  paper    7.0000  computed    7.0000
+  PASS  V-D A citation errors 213                    paper  213.0000  computed  213.0000
+  PASS  V-D A off-target answers 210                 paper  210.0000  computed  210.0000
+  PASS  V-D A wrong abstentions 0                    paper    0.0000  computed    0.0000
+  PASS  V-D B citation errors 185                    paper  185.0000  computed  185.0000
+  PASS  V-D B off-target answers 178                 paper  178.0000  computed  178.0000
+  PASS  V-D B wrong abstentions 10                   paper   10.0000  computed   10.0000
+  PASS  V-D C citation errors 159                    paper  159.0000  computed  159.0000
+  PASS  V-D C off-target answers 33                  paper   33.0000  computed   33.0000
+  PASS  V-D C wrong abstentions 81                   paper   81.0000  computed   81.0000
+  PASS  strict B UAR 0.956                           paper    0.9560  computed    0.9556
+  PASS  strict B coverage 0.989                      paper    0.9890  computed    0.9889
+  PASS  strict B coverage sd 0.019                   paper    0.0190  computed    0.0192
+  PASS  strict A UAR 1.000                           paper    1.0000  computed    1.0000
+  PASS  strict C UAR unchanged 0.178                 paper    0.1780  computed    0.1778
+  PASS  strict C coverage unchanged 0.689            paper    0.6890  computed    0.6889
+  PASS  B canonical-plus-content TEST outputs 19     paper   19.0000  computed   19.0000
+  PASS  tau=0.10 seed 1 answered IE 84               paper   84.0000  computed   84.0000
+  PASS  tau=0.10 seed 1 refused IE 6                 paper    6.0000  computed    6.0000
+  PASS  tau=0.10 seed 1 UAR 0.933                    paper    0.9330  computed    0.9333
+  PASS  tau=0.10 seed 1 coverage 1.000               paper    1.0000  computed    1.0000
+  PASS  tau=0.10 seed 2 answered IE 85               paper   85.0000  computed   85.0000
+  PASS  tau=0.10 seed 2 refused IE 5                 paper    5.0000  computed    5.0000
+  PASS  tau=0.10 seed 2 UAR 0.944                    paper    0.9440  computed    0.9444
+  PASS  tau=0.10 seed 2 coverage 1.000               paper    1.0000  computed    1.0000
+  PASS  tau=0.10 seed 3 answered IE 85               paper   85.0000  computed   85.0000
+  PASS  tau=0.10 seed 3 refused IE 5                 paper    5.0000  computed    5.0000
+  PASS  tau=0.10 seed 3 UAR 0.944                    paper    0.9440  computed    0.9444
+  PASS  tau=0.10 seed 3 coverage 1.000               paper    1.0000  computed    1.0000
+  PASS  tau=0.10 pooled answered IE 254              paper  254.0000  computed  254.0000
+  PASS  tau=0.10 mean UAR 0.941                      paper    0.9410  computed    0.9407
+  PASS  tau=0.10 mean coverage 1.000                 paper    1.0000  computed    1.0000
+  PASS  C UAR at nearest B coverage 0.51             paper    0.5100  computed    0.5111
+  PASS  C nearest B coverage 0.956                   paper    0.9560  computed    0.9556
+  PASS  strict B canonical_changes_ie 13             paper   13.0000  computed   13.0000
+  PASS  strict B canonical_changes_answerable 6      paper    6.0000  computed    6.0000
+  PASS  strict B noncanonical_changes_ie 3           paper    3.0000  computed    3.0000
+  PASS  strict B noncanonical_changes_answerable 2   paper    2.0000  computed    2.0000
+  PASS  strict B changed_instances 24                paper   24.0000  computed   24.0000
+  PASS  strict B changed IE instances 16             paper   16.0000  computed   16.0000
+  PASS  strict B changed answerable instances 8      paper    8.0000  computed    8.0000
+  PASS  strict seed 1 gain 0.778                     paper    0.7780  computed    0.7778
+  PASS  strict seed 1 coverage loss 0.278            paper    0.2780  computed    0.2778
+  PASS  strict seed 2 gain 0.778                     paper    0.7780  computed    0.7778
+  PASS  strict seed 2 coverage loss 0.311            paper    0.3110  computed    0.3111
+  PASS  strict seed 3 gain 0.778                     paper    0.7780  computed    0.7778
+  PASS  strict seed 3 coverage loss 0.311            paper    0.3110  computed    0.3111
+
+97/97 checks pass; 0 fail

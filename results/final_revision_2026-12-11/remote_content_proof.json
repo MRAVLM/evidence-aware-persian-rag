@@ -1,0 +1,15 @@
+{
+  "remote_head": "ca3a7b6ced0aae68726d44a7ef00fb698d17cfe6",
+  "remote_tex_sha256": "cc80cca59283bd79f28cc74489c74deaeabe349a139d5b36059325f5dde5b26c",
+  "local_tex_sha256": "7ac802d2bf24e868b98f79d3c7770115335a639832423480a9faad073fa1e3c3",
+  "missing_paths": [
+    {
+      "path": "results/review_revision_2026-12-10_v3",
+      "ls_tree_stdout": ""
+    },
+    {
+      "path": "results/live_e2e_2026-12-11_v1",
+      "ls_tree_stdout": ""
+    }
+  ]
+}

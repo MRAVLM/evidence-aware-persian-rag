@@ -1,0 +1,218 @@
+[
+  {
+    "seed": 1,
+    "id": "org1_025",
+    "label": "answerable",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 1,
+    "id": "org1_017",
+    "label": "answerable",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 1,
+    "id": "it2_033",
+    "label": "insufficient_evidence",
+    "canonical": false,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "fuzzy"
+  },
+  {
+    "seed": 1,
+    "id": "it1_030",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 1,
+    "id": "org1_011",
+    "label": "answerable",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 1,
+    "id": "org2_026",
+    "label": "answerable",
+    "canonical": false,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "fuzzy"
+  },
+  {
+    "seed": 1,
+    "id": "edu2_033",
+    "label": "insufficient_evidence",
+    "canonical": false,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "lenient"
+  },
+  {
+    "seed": 1,
+    "id": "org2_044",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 1,
+    "id": "edu1_045",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 1,
+    "id": "edu2_013",
+    "label": "answerable",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 1,
+    "id": "org2_033",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 2,
+    "id": "it2_047",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 2,
+    "id": "it1_030",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 2,
+    "id": "org1_011",
+    "label": "answerable",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 2,
+    "id": "it2_041",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 2,
+    "id": "org2_044",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 2,
+    "id": "org1_046",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 3,
+    "id": "it2_047",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 3,
+    "id": "it2_008",
+    "label": "answerable",
+    "canonical": false,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "fuzzy"
+  },
+  {
+    "seed": 3,
+    "id": "it2_041",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 3,
+    "id": "it2_048",
+    "label": "insufficient_evidence",
+    "canonical": false,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "fuzzy"
+  },
+  {
+    "seed": 3,
+    "id": "org2_044",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 3,
+    "id": "edu1_045",
+    "label": "insufficient_evidence",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  },
+  {
+    "seed": 3,
+    "id": "it1_002",
+    "label": "answerable",
+    "canonical": true,
+    "lenient_abstained": true,
+    "strict_abstained": false,
+    "detector": "canonical"
+  }
+]

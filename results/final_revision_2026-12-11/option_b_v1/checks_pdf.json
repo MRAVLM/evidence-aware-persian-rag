@@ -1,0 +1,18 @@
+[
+  {
+    "name": "live_alignment",
+    "rc": 0,
+    "stdout": "live_alignment.stdout.txt",
+    "stderr": "live_alignment.stderr.txt",
+    "pass_lines": 30,
+    "fail_lines": 0
+  },
+  {
+    "name": "fonts",
+    "rc": 0,
+    "stdout": "fonts.stdout.txt",
+    "stderr": "fonts.stderr.txt",
+    "pass_lines": 7,
+    "fail_lines": 0
+  }
+]

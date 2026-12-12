@@ -1,0 +1,68 @@
+[
+  {
+    "name": "verify_numbers",
+    "exit": 0,
+    "pass": 97,
+    "fail": 0,
+    "stdout": "verify_numbers.stdout.txt",
+    "stderr": "verify_numbers.stderr.txt"
+  },
+  {
+    "name": "check_tables",
+    "exit": 0,
+    "pass": 127,
+    "fail": 0,
+    "stdout": "check_tables.stdout.txt",
+    "stderr": "check_tables.stderr.txt"
+  },
+  {
+    "name": "check_table1",
+    "exit": 0,
+    "pass": 9,
+    "fail": 0,
+    "stdout": "check_table1.stdout.txt",
+    "stderr": "check_table1.stderr.txt"
+  },
+  {
+    "name": "check_live_alignment",
+    "exit": 0,
+    "pass": 30,
+    "fail": 0,
+    "stdout": "check_live_alignment.stdout.txt",
+    "stderr": "check_live_alignment.stderr.txt"
+  },
+  {
+    "name": "unit_tests",
+    "exit": 0,
+    "pass": 0,
+    "fail": 0,
+    "stdout": "unit_tests.stdout.txt",
+    "stderr": "unit_tests.stderr.txt",
+    "discovered": 50,
+    "passed": 49,
+    "skipped": 1
+  },
+  {
+    "name": "fonts",
+    "exit": 0,
+    "pass": 7,
+    "fail": 0,
+    "stdout": "fonts.stdout.txt",
+    "stderr": "fonts.stderr.txt"
+  },
+  {
+    "name": "check_review_supplement",
+    "exit": 1,
+    "pass": 28,
+    "fail": 1,
+    "stdout": "check_review_supplement.stdout.txt",
+    "stderr": "check_review_supplement.stderr.txt",
+    "historical_changed_files": [
+      "results/measurement_revision_v1/annotation/dev_B_canonical_plus_extra.csv",
+      "results/measurement_revision_v1/annotation/dev_all_systems_review.csv",
+      "results/measurement_revision_v1/article_revision_log.md",
+      "results/measurement_revision_v1/stage_status.csv"
+    ],
+    "expected_failure_only": true
+  }
+]

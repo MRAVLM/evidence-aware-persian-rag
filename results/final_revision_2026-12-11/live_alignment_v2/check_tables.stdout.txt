@@ -1,0 +1,131 @@
+# Every printed table of paper_en_ieee.tex against results/
+# (Table I citation column: see src/check_table1.py)
+PASS  I A UAR                                              printed    99.600  computed    99.630
+PASS  I A UAR sd                                           printed     0.600  computed     0.642
+PASS  I A abstention recall                                printed     0.400  computed     0.370
+PASS  I A abstention recall sd                             printed     0.600  computed     0.642
+PASS  I A coverage                                         printed   100.000  computed   100.000
+PASS  I A answer accuracy                                  printed    94.400  computed    94.444
+PASS  I A answer accuracy sd                               printed     4.000  computed     4.006
+PASS  I A judged answers (n)                               printed    90.000  computed    90.000
+PASS  I A latency                                          printed     0.950  computed     0.951
+PASS  I A latency sd                                       printed     0.100  computed     0.097
+PASS  I A peak VRAM                                        printed  1477.000  computed  1477.333
+PASS  I A peak VRAM sd                                     printed   137.000  computed   136.661
+PASS  I B UAR                                              printed    89.600  computed    89.630
+PASS  I B UAR sd                                           printed     0.600  computed     0.642
+PASS  I B abstention recall                                printed    10.400  computed    10.370
+PASS  I B abstention recall sd                             printed     0.600  computed     0.642
+PASS  I B coverage                                         printed    95.900  computed    95.926
+PASS  I B coverage sd                                      printed     4.200  computed     4.207
+PASS  I B answer accuracy                                  printed    93.000  computed    93.041
+PASS  I B answer accuracy sd                               printed     0.300  computed     0.313
+PASS  I B judged answers (n)                               printed    86.000  computed    86.333
+PASS  I B latency                                          printed     0.910  computed     0.912
+PASS  I B latency sd                                       printed     0.020  computed     0.024
+PASS  I B peak VRAM                                        printed  1317.000  computed  1317.333
+PASS  I B peak VRAM sd                                     printed   130.000  computed   130.024
+PASS  I C UAR                                              printed    17.800  computed    17.778
+PASS  I C abstention recall                                printed    82.200  computed    82.222
+PASS  I C coverage                                         printed    68.900  computed    68.889
+PASS  I C answer accuracy                                  printed    96.800  computed    96.774
+PASS  I C answer accuracy sd                               printed     1.600  computed     1.613
+PASS  I C judged answers (n)                               printed    62.000  computed    62.000
+PASS  I C latency                                          printed     0.440  computed     0.439
+PASS  I C latency sd                                       printed     0.040  computed     0.041
+PASS  I C peak VRAM printed as n/a (full stack not measured)
+PASS  I footnote  C's 234 accepted answers  computed 234
+PASS  I footnote  RSS 234--248 MiB  computed 233.6--248.2
+PASS  V-B  A answers 269 of 270 IE  computed 269/270
+PASS  II a_relevance_only       tau                        printed     0.600  computed     0.600
+PASS  II a_relevance_only       UAR                        printed     0.267  computed     0.267
+PASS  II a_relevance_only       coverage                   printed     0.722  computed     0.722
+PASS  II a_relevance_only       balanced acc.              printed     0.728  computed     0.728
+PASS  II b_term_coverage_only   tau                        printed     0.878  computed     0.878
+PASS  II b_term_coverage_only   UAR                        printed     0.244  computed     0.244
+PASS  II b_term_coverage_only   coverage                   printed     0.667  computed     0.667
+PASS  II b_term_coverage_only   balanced acc.              printed     0.711  computed     0.711
+PASS  II c_coverage_only        tau                        printed     0.814  computed     0.814
+PASS  II c_coverage_only        UAR                        printed     0.178  computed     0.178
+PASS  II c_coverage_only        coverage                   printed     0.667  computed     0.667
+PASS  II c_coverage_only        balanced acc.              printed     0.744  computed     0.744
+PASS  II d_coverage_consistency tau                        printed     0.747  computed     0.747
+PASS  II d_coverage_consistency UAR                        printed     0.178  computed     0.178
+PASS  II d_coverage_consistency coverage                   printed     0.700  computed     0.700
+PASS  II d_coverage_consistency balanced acc.              printed     0.761  computed     0.761
+PASS  II e_full_with_conflict   tau                        printed     0.747  computed     0.747
+PASS  II e_full_with_conflict   UAR                        printed     0.178  computed     0.178
+PASS  II e_full_with_conflict   coverage                   printed     0.700  computed     0.700
+PASS  II e_full_with_conflict   balanced acc.              printed     0.761  computed     0.761
+PASS  II executed tau* frozen  tau                         printed     0.750  computed     0.750
+PASS  II executed tau* frozen  UAR                         printed     0.178  computed     0.178
+PASS  II executed tau* frozen  coverage                    printed     0.689  computed     0.689
+PASS  II executed tau* frozen  balanced acc.               printed     0.756  computed     0.756
+PASS  III a_relevance_only   @0.600 UAR                    printed     0.156  computed     0.156
+PASS  III header 0.600  achieved coverage for target 0.600: 0.6000
+PASS  III a_relevance_only   @0.650 UAR                    printed     0.167  computed     0.167
+PASS  III header 0.644  achieved coverage for target 0.650: 0.6444
+PASS  III a_relevance_only   @0.689 UAR                    printed     0.211  computed     0.211
+PASS  III header 0.689  achieved coverage for target 0.689: 0.6889
+PASS  III a_relevance_only   @0.700 UAR                    printed     0.222  computed     0.222
+PASS  III header 0.700  achieved coverage for target 0.700: 0.7000
+PASS  III a_relevance_only   @0.800 UAR                    printed     0.278  computed     0.278
+PASS  III header 0.800  achieved coverage for target 0.800: 0.8000
+PASS  III c_coverage_only    @0.600 UAR                    printed     0.122  computed     0.122
+PASS  III header 0.600  achieved coverage for target 0.600: 0.6000
+PASS  III c_coverage_only    @0.650 UAR                    printed     0.156  computed     0.156
+PASS  III header 0.644  achieved coverage for target 0.650: 0.6444
+PASS  III c_coverage_only    @0.689 UAR                    printed     0.189  computed     0.189
+PASS  III header 0.689  achieved coverage for target 0.689: 0.6889
+PASS  III c_coverage_only    @0.700 UAR                    printed     0.189  computed     0.189
+PASS  III header 0.700  achieved coverage for target 0.700: 0.7000
+PASS  III c_coverage_only    @0.800 UAR                    printed     0.278  computed     0.278
+PASS  III header 0.800  achieved coverage for target 0.800: 0.8000
+PASS  III d_coverage_consist @0.600 UAR                    printed     0.122  computed     0.122
+PASS  III header 0.600  achieved coverage for target 0.600: 0.6000
+PASS  III d_coverage_consist @0.650 UAR                    printed     0.144  computed     0.144
+PASS  III header 0.644  achieved coverage for target 0.650: 0.6444
+PASS  III d_coverage_consist @0.689 UAR                    printed     0.178  computed     0.178
+PASS  III header 0.689  achieved coverage for target 0.689: 0.6889
+PASS  III d_coverage_consist @0.700 UAR                    printed     0.178  computed     0.178
+PASS  III header 0.700  achieved coverage for target 0.700: 0.7000
+PASS  III d_coverage_consist @0.800 UAR                    printed     0.311  computed     0.311
+PASS  III header 0.800  achieved coverage for target 0.800: 0.8000
+PASS  cost A mean latency                                  printed     0.950  computed     0.951
+PASS  cost A mean latency sd                               printed     0.100  computed     0.097
+PASS  cost B mean latency                                  printed     0.910  computed     0.912
+PASS  cost B mean latency sd                               printed     0.020  computed     0.024
+PASS  cost C mean latency                                  printed     0.440  computed     0.439
+PASS  cost C mean latency sd                               printed     0.040  computed     0.041
+PASS  cost A VRAM above baseline                           printed  1477.000  computed  1477.333
+PASS  cost B VRAM above baseline                           printed  1317.000  computed  1317.333
+PASS  cost C gate replay s/180 q                           printed     0.002  computed     0.002
+PASS  cost table C historical VRAM is not measured; separate live row is scoped
+PASS  cost live C end-to-end latency (s/query)             printed     0.398  computed     0.398
+PASS  cost live C sampled system GPU delta (MiB)           printed  2076.000  computed  2076.000
+PASS  taxonomy baseline  retrieval_fa                      printed     3.000  computed     3.000
+PASS  taxonomy baseline  wrong_absten                      printed     0.000  computed     0.000
+PASS  taxonomy baseline  evidence_mis                      printed   210.000  computed   210.000
+PASS  taxonomy baseline  citation_err                      printed   213.000  computed   213.000
+PASS  taxonomy baseline  hallucinated                      printed    59.000  computed    59.000
+PASS  taxonomy baseline  faithfulness                      printed    15.000  computed    15.000
+PASS  taxonomy prompted  retrieval_fa                      printed     3.000  computed     3.000
+PASS  taxonomy prompted  wrong_absten                      printed    10.000  computed    10.000
+PASS  taxonomy prompted  evidence_mis                      printed   178.000  computed   178.000
+PASS  taxonomy prompted  citation_err                      printed   185.000  computed   185.000
+PASS  taxonomy prompted  hallucinated                      printed    64.000  computed    64.000
+PASS  taxonomy prompted  faithfulness                      printed    18.000  computed    18.000
+PASS  taxonomy evidence_ retrieval_fa                      printed     3.000  computed     3.000
+PASS  taxonomy evidence_ wrong_absten                      printed    81.000  computed    81.000
+PASS  taxonomy evidence_ evidence_mis                      printed    33.000  computed    33.000
+PASS  taxonomy evidence_ citation_err                      printed   159.000  computed   159.000
+PASS  taxonomy evidence_ hallucinated                      printed    15.000  computed    15.000
+PASS  taxonomy evidence_ faithfulness                      printed     6.000  computed     6.000
+PASS  IV baseline caption unflagged                        printed    40.000  computed    40.000
+PASS  IV baseline row + no_primary_error = 540; caption = 540
+PASS  IV prompted caption unflagged                        printed    82.000  computed    82.000
+PASS  IV prompted row + no_primary_error = 540; caption = 540
+PASS  IV evidence_aware caption unflagged                  printed   243.000  computed   243.000
+PASS  IV evidence_aware row + no_primary_error = 540; caption = 540
+
+127/127 table cells agree with the released results

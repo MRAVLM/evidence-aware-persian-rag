@@ -1,0 +1,254 @@
+Transparent Retrieval Thresholds for Abstention in Local Persian RAG:
+A Controlled Replay-Based Evaluation
+Amirali Marjani Independent researcher Email: Amiralimarjany@gmail.com
+
+Abstract—Small quantised generators often answer without suﬀicient retrieved evidence. We study transparent retrieval-score thresholds for Persian RAG, not a new multi-feature architecture. A baseline (A) and a prompted abstainer (B) share BGE-M3 retrieval over 304 Persian Wikipedia articles; a gate (C) filters A’s archived answers using replayed scores. On 180 test questions (90 answerable, 90 insuﬀicient-evidence), mean unsupported-answer rates (UAR) over three generator seeds are 0.996, 0.896 and 0.178, at answerable coverage 1.000, 0.959 and 0.689. These use the archived refusal detector; requiring a standalone refusal raises B’s UAR to 0.956. At the diagnostic point nearest B’s coverage (0.956), C’s UAR is 0.51. At diagnostic matched coverage 0.700, relevance alone reaches UAR 0.222 versus the gate’s 0.178, four questions of 90, without clear evidence of a multi-feature advantage. In a post-hoc construction check, C’s UAR is 14/52 on IE questions without an absent-term list and 2/38 with one; composition and lexical construction bias remain concerns. A separate single-run cross-backend test recomputed embeddings, retrieval and the gate, then generated live answers: 180/180 gate decisions matched the archive and mean end-to-end test latency was 0.398 s/query. Sampled GPU use rose 2076 MiB above its measured baseline; this is not a full process-memory profile or a byte-identical reproduction. Judge acceptance is exploratory, not human-validated accuracy. The defensible result is an inspectable abstention trade-off in this fixed-corpus setting, not a general deployment-eﬀiciency or domain-transfer claim.
+Index Terms—Retrieval-augmented generation, abstention, selective prediction, Persian NLP, evidence suﬀiciency, local language models
+I. INTRODUCTION
+Retrieval-augmented generation (RAG) grounds a language model in documents fetched at query time [1]. It suits Persian, where curated resources are scarce compared with English [2], [3], and organisations keeping documents and models on their own hardware [4], [5]. A local stack uses small models, which answer even when the retrieved text lacks the asked fact: the result is an unsupported answer, fluent and backed by no evidence [6], worse in a document assistant than an honest “I cannot answer from these documents”.
+Abstaining is the natural remedy: selective prediction trades coverage for reliability [7], [8]; open-domain QA answers unanswerable questions [9]; RAG receives insuﬀicient context and answers regardless [10]; and a model’s sense of what it does not know is unreliable [11]. Prompting leaves the decision inside the generator [12], whereas Self-RAG [13] needs training data and a critic. Persian RAG work targets
+
+retrieval and benchmarks [14], [15], [16]; our contribution is a controlled replay-based decision evaluation, not an end-toend deployment benchmark.
+We evaluate H1, frequent unsupported answers by the baseline; H2, a prompt’s reduction in such answers at the cost of wrong abstentions; and H3, a better abstention tradeoff from an explicit threshold. A separate local cross-backend run now partially tests planned H4 (deployment latency and memory); it is one hardware/model profile, not a general cost estimate or full process-memory audit. Contributions are (1) a controlled 300-question Persian set with fixed splits and archived construction labels; (2) development-calibrated retrieval thresholds, including a relevance-only baseline whose performance does not establish a need for the multi-feature form; (3) paired uncertainty and sampling analyses under shared retrieval, plus a construction-sensitive IE subset check; and (4) measurement audits exposing limitations of the refusal detector and automatic judge. No paid API is used.
+II. RELATED WORK
+Retrieval-augmented generation. Dense passage retrieval [17] replaced BM25 [18], and multilingual embeddings such as BGE-M3 [19] made dense retrieval usable for Persian [16]. A recent Persian RAG study develops Persian language models and benchmarks and studies RAG optimisation choices [14]. Hosseini et al. describe a complete Persian pipeline [15], again targeting answer quality.
+Unsupported answers and measurement. Attribution benchmarks such as TRUE [20] ask whether an output is supported by a source [6]. Our unsupported-answer rate is a coarser, label-driven counterpart that scores the decision without a judge: the dataset, not a model, says whether the corpus documents the answer.
+Evidence suﬀiciency benchmarks. Zhang and Wu define a five-level evidence hierarchy, from full support to conflicting evidence, and evaluate seven instruction-tuned LLMs; under conflicting evidence every model over-answers on 65–91 % of items [21]. They vary the evidence to measure calibration; we vary the question over a fixed corpus and measure a decision taken outside the model, excluding their conflicting level.
+Abstention and selective prediction. Feng et al. identify knowledge gaps by letting several LLMs examine each other’s answers [12]; Self-RAG [13] trains the generator to retrieve
+
+and critique itself. Our gate is model-free, depends only on the retrieved chunks and is fully inspectable; B is the promptonly alternative.
+Local deployment and judging. Four-bit quantisation fits a multi-billion-parameter model on one consumer GPU [5], and small models such as Qwen2.5 [4] are the usual offline choice. Automatic judging inherits verbosity and self-preference biases [22]; our judge-acceptance estimates remain exploratory despite a second-model comparison (Section IV-E).
+
+III. PROPOSED APPROACH
+All three systems share the retriever: the question is encoded with BGE-M3, the top-𝑘 chunks (𝑘 = 5) are selected by cosine similarity and numbered [1] … [𝑘].
+
+A. System A: Baseline RAG
+The generator receives the numbered chunks in the system message and, in the user message, four rules (answer only from the documents, at most two sentences, cite the supporting document after every claim, output only the answer), the question and “answer:”; A is instructed to answer without an explicit abstention policy.
+
+B. System B: Prompted RAG
+B uses the same documents and generator with an evidenceaware prompt: if the answer is in the documents, answer as in A and cite; only if it is in none of them, write exactly the fixed refusal sentence, “.‫‘) ”شواهد موجود برای پاسخ قطعی کافی نیست‬The available evidence is not suﬀicient for a definite answer.’), plus one sentence naming the missing information, so the abstention is produced by the generator and must be detected in its output.
+
+C. System C: Evidence-Aware Gate
+
+C scores the suﬀiciency of the retrieved evidence 𝐸 for the question 𝑞 before any generation:
+
+𝑆(𝑞, 𝐸) = 𝑤1 𝐶̂cov + 𝑤2 𝐶̂cons − 𝑤3 𝐶̂conf,
+
+(1)
+
+with 𝑤1 + 𝑤2 + 𝑤3 = 1, using only the question, chunk texts and embeddings the retriever already produced:
+• Coverage 𝐶cov = 𝛼 𝑟 + (1 − 𝛼) 𝑡, with 𝑟 the maximum question–chunk cosine similarity, 𝑡 the fraction of the question’s content tokens (stop words removed) present in the evidence, and 𝛼 = 0.5.
+• Consistency 𝐶cons: mean pairwise cosine similarity among chunk embeddings; low values indicate unrelated passages.
+• Conflict 𝐶conf: fraction of evidence sentences with an adversative cue (but, however, …).
+Each raw component is rescaled linearly to the unit interval by its development-split minimum and maximum, and the hats in (1) denote these values. If 𝑆(𝑞, 𝐸) ≥ 𝜏 the query goes to A’s generator with A’s prompt and seed, otherwise C emits the fixed refusal sentence without calling the generator. 𝑆 is a function of the question, chunk texts and embeddings alone, so a decision is a deterministic function of the frozen scores and reproduces wherever those scores are reproduced; this is not a
+
+claim of transfer to another corpus. Weights, 𝜏 and rescaling bounds are selected on development only, by a grid search over the weight simplex and 𝜏 ∈ {0.10, 0.15, … , 0.90} maximising balanced accuracy.
+D. Detecting Abstentions in Generated Text
+B’s archived detector uses canonical, fuzzy (similarity ≥ 0.75) and lenient refusal matches. Fuzzy/lenient matches are rejected with citations, contrast cues or more than 350 characters, but a canonical match anywhere counts even if an answer precedes it. We retain this flawed rule for historical comparability. Strict abstention is a textual rule: the refusal sentence must constitute the entire output, not human judgment. A template prefix, punctuation and bracket citations are ignored. This rule can reject even the missing-information explanation permitted by B’s prompt; it is sensitivity analysis, not semantic ground truth. The 34 review candidates have measured shapes refusal_only, refusal_then_content or answer_then_refusal, not semantic verdicts.
+IV. EXPERIMENTAL SETUP
+A. Corpus and Retrieval
+The corpus is 304 Persian Wikipedia articles (CC BYSA 4.0; 845,029 words) from education (89), information technology (117) and general/organisational topics (98), cut into 8,863 sentence-packed chunks aimed at 110 words (20word overlap, mean 95); 31 exceed that target, the longest 212. All systems use BGE-M3 dense retrieval; BM25 is a reference. On the 90 answerable test questions, dense retrieval reaches document Recall@5 1.00 (Recall@1 0.97, MRR 0.98) and chunk Recall@5 1.00 (Recall@1 0.96). That gold set is a lexical proxy: a chunk counts if it holds half the span’s tokens. If gold requires the whole normalised span, chunk Recall@5 is 0.99, Recall@1 0.77 and MRR@5 0.85 (the proxy gives MRR@5 0.97). BM25 reaches 1.00 and 1.00 (Recall@1 0.92 and 0.84). Lookup failure is rare under these definitions, but span matching is not semantic suﬀiciency; these data do not assess performance where retrieval commonly fails.
+B. Dataset
+The dataset has 300 questions: 150 answerable and 150 insuﬀicient-evidence (IE), 100 per domain, three IE subtypes—missing fact (59), partial coverage (45) and out of corpus (46)—and three diﬀiculty levels (131 easy, 121 medium, 48 hard). Of these, 180 form the test split (90/90), 90 development and 30 error analysis. Each answerable item stores a gold answer and a verbatim evidence span, checked at build time to lie inside one chunk; each IE item records its reason; an absent-term list is stored for 38 of the 90 test IE items and 20 of the 45 development ones, and for the rest the absence rests on the annotator’s search note rather than a machine-checked list. A label audit (absent-term plus retrieval-based) removed and replaced five items. Splits are balanced by domain and label rather than exactly stratified: each test domain holds 30 answerable and 28–31 IE items, development 15 and 14–17; a 39-question pilot precedes the main experiments.
+
+C. Models and Settings
+The generator is Qwen2.5-1.5B-Instruct [4], Q4_K_M (986 MB), served by Ollama 0.40.3 with context 4096, temperature 0.3, top-𝑝 0.9, top-𝑘 40, repeat penalty 1.1 and at most 130 new tokens. An eight-question probe selected 1.5B over 0.5B for better instruction following. Runs used an RTX 4060 (8188 MiB), six physical cores and 15.7 GB RAM. A/B latency combines measured generation, after warm-up, with archived retrieval time; C additionally reuses generation timings. These are not fresh, whole-stack measurements.
+D. Metrics
+For IE items, unsupported-answer rate (UAR) is the fraction answered and abstention recall its complement; for answerable items, answer coverage is the fraction answered. Judge acceptance (historically “answer accuracy”) is conditional on answering an answerable item, with different denominators by system; it is not human-validated accuracy. Citation precision is a span-match proxy: the fraction of bracket citations pointing to a chunk containing the gold span (Section IV-A), micro over all numeric brackets (one outside the top-𝑘 counts wrong) and macro over citing answers. It does not establish semantic support; the share of answers citing at all is reported separately, since a missing citation is invisible to it. Retrieval is Recall@𝑘 and MRR. Intervals are percentile bootstraps over questions (2000 resamples), differences a paired bootstrap (10,000 resamples), and ± denotes standard deviation across seeds, not a confidence interval.
+Two memory quantities are measured and never interchanged. Peak VRAM is the highest GPU memory nvidiasmi reports in a run minus the desktop baseline with the model unloaded: the footprint the generator adds. Clientprocess RSS is the peak resident set of the driving process; it is 234–248 MiB for all three systems because the weights live in the server, and says nothing about the model. Table I reports peak VRAM.
+E. Judge and its Validation
+The 1.5B judge shares the generator’s family: temperature 0, at most six tokens, given question, reference, evidence and answer. The legacy Claude comparison lacks a version, prompt and date; it is unverifiable, not used for any claim. An audit found one identical seed-1 A/C answer with opposite stored verdicts. New masked, deduplicated 50-answer queues for two coders are separate from a 50-question dataset-label audit; they do not establish accuracy or agreement.
+A new masked sensitivity check sampled 50 of 167 unique (question, answer) pairs from judged answerable seed1 outputs, without selecting by verdict. Local Qwen2.53B (Q4_K_M, Ollama 0.40.3; prompt, digest and requests archived) agreed with the original judge on 27/50 (𝜅 = 0.161); acceptance was 22/50 versus 45/50. This same-family model is not ground truth, and different answers to one question remain dependent. The discrepancy motivates human review, not replacing Table I with another model’s accuracy.
+
+F. Protocol and Sampling Variance
+Retrieval is computed once per split and shared. Calibration, weights and the Table I threshold are frozen after development tuning; the matched-coverage table and operating curve vary the threshold on TEST for diagnosis only. Seeds 1, 2 and 3 generated answers for all 180 test questions of A and B; answered answerable items received correctness verdicts. These are three generator samples on the same questions, not independent datasets.
+C is not a third independent generation experiment in Table I: its decisions coincide across seeds because scores are fixed, while all 234 accepted outputs are A’s byte for byte (generation_reused_from). This historical offline policy evaluation inherits A’s output variation. Its scores are marked replayed; the BGE-M3 checkpoint and embedding matrices were unavailable for reproducing that exact HuggingFace FP32 backend. Coverage re-derived from text and archived similarities agrees within 1.5 × 10−4, but consistency cannot be independently recomputed from those scalars. Replaying scores alone is not evidence of cross-runtime embedding stability.
+A separate local supplement made 78 fresh generation calls per seed after the same frozen retrieval and gate, plus one warm-up call per run; 74, 76 and 74 accepted outputs matched A exactly. A new single-run Ollama F16 cross-backend test recomputed retrieval and the gate: 176/180 top-five lists and 180/180 decisions matched the archive; mean end-to-end latency was 0.398 s/query and sampled system GPU use rose 2076 MiB. This is not an exact HuggingFace FP32 reproduction or process-attributed memory bound; Table I remains unchanged.
+V. RESULTS AND DISCUSSION
+A. Pilot
+The pilot ran on 39 development questions (20 answerable, 19 IE) with seed 1. A answered every question, fabricating fluently on IE items (UAR 1.00); the first evidence-aware prompt (suﬀiciency check first) over-corrected, with UAR 0.37 at coverage 0.60, eight wrong abstentions and 14 outputs that abstained and then answered. Revision 1 states the answering rule first; it gave UAR 0.63 with coverage 0.70 on the CPU configuration and became B. Two observations shaped the design: the prompt trades UAR against coverage rather than improving both (H2), and the gate at its pre-specified defaults (𝑤 = 0.5/0.3/0.2, 𝜏 = 0.5, no calibration) matched B’s UAR at coverage 0.95.
+B. Main Results
+Table I supports H1 under the dataset labels: A answers 269/270 IE instances (UAR 0.996±0.006) and refuses no answerable one. H2 is detector-sensitive: B reaches 0.896±0.006, a paired gain of +0.100 ([0.03, 0.17] in each seed), at coverage 0.959±0.042. Requiring a standalone refusal raises B’s UAR to 0.956 and coverage to 0.989; 19 test outputs contain the canonical refusal plus other text. The 24 changed decisions (16 IE, eight answerable) comprise those 19 outputs (13 IE,
+
+TABLE I MAIN RESULTS ON THE TEST SPLIT (180 QUESTIONS: 90/90), MEAN OVER THREE SEEDED RUNS; C FILTERS A’S ARCHIVED ANSWERS. RATES IN PERCENT; UAR, ABSTENTION RECALL AND COVERAGE OVER THE 90 ITEMS OF EACH CLASS; JUDGE ACCEPTANCE OVER ANSWERED ANSWERABLE ITEMS (𝑛), NOT HUMAN-VALIDATED ACCURACY; CITATION PRECISION MICRO OVER ALL BRACKETS. PEAK VRAM ABOVE DESKTOP BASELINE IS MEASURED FOR A/B ONLY; C’S LATENCY IS COMPOSITE
+(SECTION V-E), NOT AN END-TO-END RUN. ±: STANDARD DEVIATION ACROSS SEEDS.
+
+System
+
+UAR ↓ Absten. recall ↑ Coverage ↑ Judge accept. Citation prec. Latency (s) Peak VRAM
+
+A: Baseline RAG
+
+99.6±0.6
+
+B: Prompted RAG
+
+89.6±0.6
+
+C: Evidence-aware RAG 17.8
+
+0.4±0.6 10.4±0.6
+82.2
+
+100.0 94.4±4.0 (90) 95.9±4.2 93.0±0.3 (86)
+68.9 96.8±1.6 (62)
+
+65.7±1.7 60.3±3.3 60.3±9.7
+
+0.95±0.10 0.91±0.02 0.44±0.04
+
+1477±137
+1317±130 n/a†
+
+†C’s full-stack peak memory was not measured. Its 234 accepted answers and generation timings are copied from A, not live calls. A’s generator footprint excludes the retriever and vector storage and cannot establish C’s deployed memory. Client RSS (234–248 MiB) is not whole-stack memory.
+
+six answerable) plus five noncanonical matches (three IE, two answerable; four fuzzy, one lenient). H3 is supported as an offline decision comparison: C reaches 0.178 UAR at coverage 0.689; C’s UAR reduction relative to B is +0.711, +0.722, +0.722, with intervals [0.60, 0.81], [0.62, 0.82], [0.62, 0.82] (𝑛 = 90). B retains 0.22–0.30 more coverage. Under the strict text rule, C is unchanged and the reduction is +0.778 per seed at 0.28–0.31 less coverage. At the diagnostic operating point nearest B’s coverage, C’s UAR is 0.51; this comparison moves the test threshold and is not a separately validated deployment policy. C filters A’s outputs, not B’s; B and C’s equal printed citation precision (60.3 %) is a rounding coincidence of their per-seed micro means, not shared outputs.
+The same prompt on a different runtime. The archived CPU run uses the same 180 TEST questions (90 answerable, 90 IE), with Q4_0, llama.cpp, two CPU cores and seed 1: B answers 55/90 IE items (UAR 0.611) and 62/90 answerable items (coverage 0.689). Against a partial second seed, 72/176 common decisions change (41 %). The GPU Q4_K_M mean is UAR 0.896 at coverage 0.959, with 22, 25 and seven changed decisions of 180 for seed pairs 1–2, 1–3 and 2– 3. The shared TEST set and prompt-template hash permit a descriptive comparison, but not attribution of the 28.5percentage-point mean UAR difference: quantisation, runtime and seed aggregation are confounded. C’s archived UAR is also 0.178 because both environments replay the same frozen scores, not independently recomputed embeddings or features.
+The conflict feature does not work. The development grid search selected 𝑤 = (0.8, 0.2, 0.0): the adversative-cue feature received zero weight, and its ranking of answerable against IE items is at chance (AUC 0.55 on development, 0.53 on test). The AUC is computed with answerable as the positive class. A cue-based conflict measure is not a usable signal at this scale, and the conflict class was left out of the dataset.
+Which gate features matter. Table II separates the components. Relevance alone reaches UAR 0.267 at coverage 0.722; lexical coverage alone, 0.244 at 0.667; coverage plus consistency, 0.178 at 0.700. The archived executed threshold 𝜏∗ = 0.75 accepts one fewer answerable item (0.689). Conflict is not selected. At diagnostic coverage 0.700 (Table III), relevance reaches 0.222 against the gate’s 0.178, four IE questions of 90; at coverage 0.800 the ordering reverses (0.278 versus 0.311). A paired bootstrap stratified over 90
+
+TABLE II GATE FEATURE ABLATION; UAR AND COVERAGE ON THE 180 TEST ITEMS. LAST
+ROW: THE EXECUTED CONFIGURATION AT THE FROZEN 𝜏∗ = 0.75, ONE ANSWERABLE ITEM STRICTER THAN THE ROW ABOVE. VARIANTS SEARCH 𝜏 OVER
+ALL ACHIEVABLE OPERATING POINTS ON DEVELOPMENT; THE DEPLOYED GATE USES 𝜏 ON THE 0.05 GRID OF SECTION III-C.
+
+Score
+
+𝜏 UAR Coverage Bal. acc.
+
+relevance 𝑟 only term coverage 𝑡 only coverage (𝑟, 𝑡) coverage + consistency coverage + cons. + conflict
+
+0.600 0.878 0.814 0.747 0.747
+
+0.267 0.244 0.178 0.178 0.178
+
+0.722 0.667 0.667 0.700 0.700
+
+0.728 0.711 0.744 0.761 0.761
+
+executed, 𝜏∗ frozen
+
+0.750 0.178 0.689 0.756
+
+TABLE III MATCHED-COVERAGE COMPARISON ON THE 180 TEST ITEMS: THE THRESHOLD IS MOVED SO THAT THE SAME NUMBER OF ANSWERABLE QUESTIONS IS ACCEPTED; ACHIEVED COVERAGE IS PRINTED BECAUSE 90 ITEMS MOVE IN STEPS OF 1/90.
+DIAGNOSTIC ONLY.
+
+UAR at achieved coverage
+
+Score
+
+0.600 0.644 0.689 0.700 0.800
+
+relevance 𝑟 only 0.156 0.167 0.211 0.222 0.278
+
+coverage (𝑟, 𝑡)
+
+0.122 0.156 0.189 0.189 0.278
+
+full gate (frozen 𝑤) 0.122 0.144 0.178 0.178 0.311
+
+answerable and 90 IE questions gives [−0.078, +0.178] with thresholds re-derived in each resample and [−0.044, +0.133] at fixed thresholds (10,000 resamples). This establishes neither superiority nor equivalence. A relevance threshold carries much of the observed effect; the pre-specified extra features do not establish an architectural contribution.
+Construction sensitivity. Without re-tuning, C answers 14/52 IE questions with no absent-term list (UAR 0.269; Wilson 95 % interval [0.168, 0.403]), versus 2/38 with a list (0.053; [0.015, 0.173]). B’s mean UAR is 0.897 and 0.895 respectively under the archived rule; the DEV-frozen relevance threshold reaches 0.404 and 0.079 at answerable coverage 0.722 (C: 0.689 on the same 90 answerable items). The 52-item group contains 23 partial-coverage questions versus four in the 38-item group. This post-hoc split exposes construction/composition sensitivity, not independent unbiased validation. Per-seed, strict-rule and paired results accompany the review supplement.
+
+Fig. 1. UAR–coverage operating curve of C over 𝜏 (solid), with A and B as single points on the test split; the star is the frozen development threshold 𝜏∗ = 0.75.
+
+TABLE IV AUTOMATIC PRIMARY-ERROR PROXIES UNDER THE SPAN-GOLD RULE OF SECTION IV-A AND ARCHIVED REFUSAL DETECTOR, SUMMED OVER THREE SEEDS (540 ITEM-INSTANCES PER SYSTEM; ONE TYPE EACH). THE THREE “RETRIEVAL FAILURES” PER SYSTEM LACK AN EXACT SPAN, NOT NECESSARILY EQUIVALENT EVIDENCE; 40, 82 AND 243 INSTANCES HAVE NO FLAGGED PRIMARY ERROR.
+
+System
+
+Retrieval Wrong Off- Citation Halluci- Faithfulness
+
+failure abstention target error nation
+
+error
+
+A: baseline
+
+3
+
+0 210 213
+
+59
+
+15
+
+B: prompted
+
+3
+
+10 178 185
+
+64
+
+18
+
+C: gate
+
+3
+
+81 33 159
+
+15
+
+6
+
+C. UAR–Coverage Operating Curve
+Fig. 1 plots two class-conditional rates, not selective risk among accepted answers. C reaches UAR 0.511 at answerable coverage 0.956 (nearest B’s), 0.378 at 0.889, 0.178 at 0.689 (𝜏∗ = 0.75), 0.100 at 0.589 and 0.011 at 0.189. At 𝜏 = 0.10, the lowest threshold searched, it accepts 84, 85 and 85 of 90 IE items in seeds 1–3 (UAR 0.933, 0.944 and 0.944), with coverage 1.000 in every seed. The gate blocks five IE items per seed; seed 1 inherits one further refusal from A. The threeseed mean UAR is therefore 254/270 = 0.941, against B’s 0.896; no searched threshold accepts everything. The curve is descriptive of this test set. A deployment operating point needs independent calibration, not selection from this curve.
+D. Error Analysis
+Table IV assigns one primary flag per instance, not human semantic labels. On answered IE items, the hallucination proxy flags an unseen quantity or lexical grounding below 0.5; remaining answers are called off-target. Numbers are normalised on both sides and numeric citation brackets removed. A’s 269 answered IE instances split into 59 hallucination-proxy and 210 off-target flags; 15 answerable instances receive negative judge verdicts and 213 fail the citation criterion. Only 22 % of A’s answered answerable outputs cite, which citation precision (65.7 %) alone hides. B has 64 hallucination-proxy, 178 offtarget and 185 citation flags; 34 % cite. C has 15, 33 and 159 such flags, plus 81 wrong-abstention flags and three further refusals missing the exact span: 84 refused answerable
+
+instances, 28 per seed. This attribution does not establish three semantic retrieval failures. Mean 𝑆 is 0.676 for refused answerable items, 0.856 for passed ones and 0.555 for IE. C’s residual UAR by IE subtype is 0.111 (missing fact), 0.037 (out of corpus) and 0.407 (partial coverage). Under half-span lexical gold, citation-error counts become 200, 172 and 148. Both variants remain automatic proxies.
+E. Latency and Memory
+Table V is historical accounting: composite latencies are 0.44±0.04 s (C), 0.95±0.10 s (A) and 0.91±0.02 s (B). C’s 78 accepted queries per run inherit A’s timings (mean 0.91 s; seed range 0.85–1.02 s); 102 blocked queries inherit retrieval time, 0.083 s. Replay takes 0.001–0.002 s per 180 questions, not the cost of token overlap or vector products. A’s generator VRAM delta is 1337–1610 MiB across runs (seed-1 absolute peak 3128 MiB). The live run above partially tests H4 for one cross-backend configuration: system-wide GPU sampling is not a process-attributed peak or CPU-memory profile, and no repeated deployment runs were made. A parameter-free decision still needs retrieval and vectors; no zero-overhead or general eﬀiciency claim follows. The observed historical trade-off is coverage, with 28/90 answerable questions refused (31.1 %).
+F. Limitations
+Six limits qualify the results. (i) Construction validity: answer-term absence in IE design and question-term overlap in the gate are distinct but related lexical proxies. The 52item search-note subset does not eliminate this bias, and subtype composition differs. (ii) Scope: one 304-article corpus, near-saturated retrieval, no conflicting-evidence class and no external-domain test. (iii) Judging: a small same-family judge, unverifiable legacy validation, uncertain masking and no human accuracy or inter-annotator agreement; new review queues are not completed annotations. (iv) Configuration: B’s UAR of 0.896 here versus 0.611 in the archive confounds quantisation, runtime and seed aggregation on the same TEST set; a crossed design is still needed. (v) Execution: Table I remains an offline filter on A with replayed scores. The separate Ollama F16 run recomputes embeddings, retrieval and gate features and shows high decision agreement, but is not byte-identical to the archived HuggingFace FP32 backend. Its GPU memory is sampled system-wide and its RSS omits Ollama’s CPU
+
+TABLE V HISTORICAL COST ACCOUNTING, NOT FULL-STACK DEPLOYMENT MEASUREMENT. C’S LATENCY COMBINES ARCHIVED RETRIEVAL, COPIED A GENERATION TIMINGS AND SCORE REPLAY; ITS GATE ROW TIMES REPLAY ONLY. VRAM FOR A/B IS THE
+GENERATOR’S PEAK ABOVE DESKTOP BASELINE, NOT RETRIEVER-PLUS-GENERATOR MEMORY.
+
+A
+
+B
+
+C
+
+Mean latency (s) VRAM above baseline (MiB) Gate replay (s/180 q) What executes
+
+0.95±0.10 1477±137
+– generator
+
+0.91±0.02 1317±130
+– generator
+
+0.44±0.04 not measured
+0.002 filter on A
+
+processes; the single run cannot establish a general peakmemory or latency claim. (vi) Decisions: the archived detector can hide answers containing refusals, while the strict rule can count permitted missing-information explanations as answers. The 34 review candidates carry model-suggested labels only for the present claims; no verified human labels exist yet. Fifteen pre-existing DEV cells match those suggestions; their provenance is unverified and they are not used. Three seeds measure generator sampling, not independent datasets; out-ofcorpus means absent here, not false in the world.
+VI. CONCLUSION
+A transparent threshold substantially reduces answered IE queries in this controlled Persian corpus: the archived full gate reaches UAR 0.178 at answerable coverage 0.689, versus A’s 0.996 and B’s 0.896 under the original detector. At the diagnostic point nearest B’s coverage (0.956), C’s UAR is 0.51. Relevance alone at diagnostic coverage 0.700 is four IE questions behind, with no established multi-feature advantage; the conflict cue receives zero weight. The 52-item searchnote subset is harder (UAR 0.269), highlighting construction sensitivity. A separate cross-backend live run reproduced all 180 gate decisions and measured latency and sampled GPU use for one local configuration; it does not validate general deployment eﬀiciency, full process memory, semantic confidence or cross-domain transfer. The contribution is an inspectable abstention trade-off and an auditable account of what the evidence does and does not establish.
+Future work includes human adjudication, repeated end-to-end and process-level memory profiling, an exact HuggingFace-backend reproduction, a crossed quantisation/runtime design, conflicting evidence and external-domain transfer. Semantic suﬀiciency signals such as those studied by Zhang and Wu [21] need independent evaluation. The revised manuscript and supplements will be released at https://github. com/MRAVLM/evidence-aware-persian-rag upon acceptance.
+REFERENCES
+[1] P. Lewis, E. Perez, A. Piktus et al., “Retrieval-augmented generation for knowledge-intensive NLP tasks,” in Advances in Neural Information Processing Systems 33 (NeurIPS 2020), 2020, arXiv:2005.11401.
+[2] K. Darvishi, N. Shahbodagh, Z. Abbasiantaeb, and S. Momtazi, “PQuAD: A Persian question answering dataset,” Computer Speech & Language, vol. 80, p. 101486, 2023.
+[3] D. Khashabi, A. Cohan, S. Shakeri et al., “ParsiNLU: A suite of language understanding challenges for Persian,” Transactions of the Association for Computational Linguistics, vol. 9, pp. 1147–1162, 2021.
+[4] Qwen Team, A. Yang, B. Yang et al., “Qwen2.5 technical report,” arXiv preprint arXiv:2412.15115, 2024.
+[5] T. Dettmers, A. Pagnoni, A. Holtzman, and L. Zettlemoyer, “QLoRA: Eﬀicient finetuning of quantized LLMs,” in Advances in Neural Information Processing Systems 36 (NeurIPS 2023), 2023, arXiv:2305.14314.
+[6] Z. Ji, N. Lee, R. Frieske et al., “Survey of hallucination in natural language generation,” ACM Computing Surveys, vol. 55, no. 12, 2023.
+[7] R. El-Yaniv and Y. Wiener, “On the foundations of noise-free selective classification,” Journal of Machine Learning Research, vol. 11, no. 53, pp. 1605–1641, 2010.
+[8] A. Kamath, R. Jia, and P. Liang, “Selective question answering under domain shift,” in Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics (ACL 2020), 2020, pp. 5684– 5696.
+
+[9] P. Rajpurkar, R. Jia, and P. Liang, “Know what you don’t know: Unanswerable questions for SQuAD,” in Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (ACL 2018, Short Papers), 2018, pp. 784–789.
+[10] H. Joren, J. Zhang, C.-S. Ferng, D.-C. Juan, A. Taly, and C. Rashtchian, “Suﬀicient context: A new lens on retrieval augmented generation systems,” in The Thirteenth International Conference on Learning Representations (ICLR 2025), 2025, arXiv:2411.06037.
+[11] Z. Yin, Q. Sun, Q. Guo, J. Wu, X. Qiu, and X. Huang, “Do large language models know what they don’t know?” in Findings of the Association for Computational Linguistics: ACL 2023, 2023, pp. 8653– 8665.
+[12] S. Feng, W. Shi, Y. Wang, W. Ding, V. Balachandran, and Y. Tsvetkov, “Don’t hallucinate, abstain: Identifying LLM knowledge gaps via multiLLM collaboration,” in Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL 2024), 2024, pp. 14 664–14 690.
+[13] A. Asai, Z. Wu, Y. Wang, A. Sil, and H. Hajishirzi, “Self-RAG: Learning to retrieve, generate, and critique through self-reflection,” in The Twelfth International Conference on Learning Representations (ICLR 2024), 2024, arXiv:2310.11511.
+[14] S. B. Hosseinbeigi, M. H. Shalchian, S. Asghari, M. A. Seif Kashani, and M. A. Abbasi, “Advancing retrieval-augmented generation for Persian: Development of language models, comprehensive benchmarks, and best practices for optimization,” in Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026), 2026, pp. 7320– 7330.
+[15] H. Hosseini, M. S. Zare, A. H. Mohammadi, A. Kazemi, Z. Zojaji, and M. A. Nematbakhsh, “PersianRAG: A retrieval-augmented generation system for Persian language,” arXiv preprint arXiv:2411.02832, 2024.
+[16] E. Zinvandi, M. Alikhani, M. Sarmadi, Z. Pourbahman, S. Arvin, R. Kazemi, and A. Amini, “FaMTEB: Massive text embedding benchmark in Persian language,” Findings of the Association for Computational Linguistics: EMNLP 2025, pp. 11 441–11 468, 2025.
+[17] V. Karpukhin, B. Oguz, S. Min, P. Lewis, L. Wu, S. Edunov, D. Chen, and W.-t. Yih, “Dense passage retrieval for open-domain question answering,” in Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2020, pp. 6769–6781.
+[18] S. Robertson and H. Zaragoza, “The probabilistic relevance framework: BM25 and beyond,” Foundations and Trends in Information Retrieval, vol. 3, no. 4, 2009.
+[19] J. Chen, S. Xiao, P. Zhang, K. Luo, D. Lian, and Z. Liu, “M3Embedding: Multi-linguality, multi-functionality, multi-granularity text embeddings through self-knowledge distillation,” in Findings of the Association for Computational Linguistics: ACL 2024, 2024, pp. 2318– 2335.
+[20] O. Honovich, R. Aharoni, J. Herzig et al., “TRUE: Re-evaluating factual consistency evaluation,” in Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT), 2022, pp. 3905–3920.
+[21] H. Zhang and W. Wu, “Do LLMs know when evidence is insuﬀicient? an evidence suﬀiciency benchmark for answer-abstention calibration in retrieval-augmented generation,” Computers, Materials & Continua, vol. 89, no. 1, p. 69, 2026.
+[22] L. Zheng, W.-L. Chiang, Y. Sheng et al., “Judging LLM-as-a-judge with MT-Bench and Chatbot Arena,” in Advances in Neural Information Processing Systems 36 (NeurIPS 2023), Datasets and Benchmarks Track, 2023, arXiv:2306.05685.
+
+

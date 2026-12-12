@@ -1,0 +1,34 @@
+# Table I citation precision, span gold, micro over all numeric brackets
+system                 seed correct citations  micro
+A: Baseline RAG           1      14        21  0.667
+A: Baseline RAG           2      14        22  0.636
+A: Baseline RAG           3      12        18  0.667
+B: Prompted RAG           1      23        36  0.639
+B: Prompted RAG           2      19        32  0.594
+B: Prompted RAG           3      19        33  0.576
+C: Evidence-aware RAG     1      10        14  0.714
+C: Evidence-aware RAG     2       7        13  0.538
+C: Evidence-aware RAG     3       5         9  0.556
+
+system                   mean     sd citations/seed
+A: Baseline RAG          65.7    1.7             20
+B: Prompted RAG          60.3    3.3             34
+C: Evidence-aware RAG    60.3    9.7             12
+
+# Historical column (valid stored refs only), macro over citing answers; not printed
+A: Baseline RAG        pooled micro  96.7  pooled macro  96.6  pooled citations 60
+B: Prompted RAG        pooled micro  87.8  pooled macro  90.2  pooled citations 98
+C: Evidence-aware RAG  pooled micro  94.3  pooled macro  94.1  pooled citations 35
+
+# tex Table I cells vs the definition
+PASS  A: Baseline RAG        mean printed   65.7  computed   65.7
+PASS  A: Baseline RAG        sd   printed    1.7  computed    1.7
+PASS  B: Prompted RAG        mean printed   60.3  computed   60.3
+PASS  B: Prompted RAG        sd   printed    3.3  computed    3.3
+PASS  C: Evidence-aware RAG  mean printed   60.3  computed   60.3
+PASS  C: Evidence-aware RAG  sd   printed    9.7  computed    9.7
+PASS  caption names the micro denominator  (Table I caption)
+PASS  definition is micro over all numeric brackets  (Section IV-D)
+PASS  definition names the gold span  (Section IV-D)
+
+table and definition agree

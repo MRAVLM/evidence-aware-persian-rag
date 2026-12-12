@@ -1,0 +1,8 @@
+{
+  "Limitations_vi_from_pdf": "(vi) Decisions: the archived detector can hide answers containing refusals, while the strict rule can count permitted missing-information explanations as answers. The 34 review candidates await annotation; no human review labels or inter-annotator agreement are available. The strict/lenient sensitivity analysis reads no review label. ",
+  "GPU_baseline_from_pdf": "Its GPU baseline was 3379 MiB, about twice the historical seed-1 baseline (1791 MiB, from 3128 − 1337); its 2076 MiB delta is therefore not directly comparable with Table V’s historical VRAM column. ",
+  "conclusion_last_sentence_unchanged": true,
+  "current_conclusion_tex": "The revised manuscript and supplements will be released at \\url{https://github.com/MRAVLM/evidence-aware-persian-rag} upon acceptance.",
+  "prepared_alternative_tex": "The revised manuscript and supplements are released at \\url{https://github.com/MRAVLM/evidence-aware-persian-rag}.",
+  "pdf_source": "results/final_revision_2026-12-11/option_b_v1/final_pdf.txt"
+}

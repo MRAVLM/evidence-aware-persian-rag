@@ -1,0 +1,2 @@
+development rows: 15 in sheet; labelled by both coders: 0
+need at least two double-labelled rows to compute kappa; nothing to report yet

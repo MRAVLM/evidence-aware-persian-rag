@@ -1,0 +1,88 @@
+۱. PDF و منبع عددها
+R=<ROOT>، ریشهٔ revised؛ O=R/results/final_revision_2026-12-11/live_alignment_v2؛ L=R/results/live_e2e_2026-12-11_v1/summary.json.
+R/paper/paper_en_ieee.pdf: 170044 bytes؛ 6 صفحه؛ md5=fbff78b8aee597ac85a80be989a80fa9؛ text sha256=52c4ea849b83076c20784c92cb3a7d80673ad60a72d31c8a5118a649d1548f65 (pdftotext 4.06 -enc UTF-8).
+L: generation.per_query_total_s.mean=0.3983→0.398 s/query؛ memory.gpu_baseline_mb=3379.0؛ gpu_peak_mb=5455.0؛ gpu_delta_mb=2076.0؛ agreement_refit_vs_archived=180 و n_test=180. SHA256 فایل L=0ffc86ff1d14060cfb5db169e3765e297da3d6d588fae9525c01d056a96c4bc8؛ بدون تغییر.
+F16 مربوط به BGE-M3 embedding است؛ generator=Q4_K_M طبق R/results/live_e2e_2026-12-11_v1/protocol.json. 0.44±0.04 historical/composite از R/results/recomputed.json است و با live جایگزین نشده.
+پشتیبان پیش از ویرایش: شناسهٔ خارجی persian_rag_live_alignment_20261211T182803، 392 فایل؛ ZIP SHA256=137eee4da3ac134d6b7b2da9b5e9e104d352023ef4ebe0b9e85b192a34758043؛ O/untouched_inputs.json.
+۲. هماهنگی متن و چک‌ها
+Introduction H4/Contributions، IV-C/F، V-E، Table I caption/footnote، Table V و Conclusion اکنون live single-run=0.398 را از historical composite=0.44 جدا می‌کنند؛ H4 به‌صورت partially tested است، نه untested. memory صرفاً sampled system-wide GPU است؛ RSS، فرایندهای CPU مربوط به Ollama را شامل نمی‌شود؛ process-attributed full-stack peak memory همچنان اندازه‌گیری نشد.
+Abstract: 186 کلمه با split بر فاصله، هم در .tex و هم در pdftotext؛ مقادیر اصلی UAR/coverage، 0.51 نزدیک پوشش B، 0.222 در برابر 0.178 و نتیجهٔ live حفظ شده‌اند. rounding coincidence از V-B حذف و فقط یک بار در پانویس Table I آمده است.
+ساخت اول: 7 صفحه، 1 overfull؛ فشرده‌سازی تکرارها در Introduction، IV-F، پانویس I، caption V، V-E و Conclusion و کوتاه‌شدن عنوان ردیف‌ها. ساخت نهایی: 6 صفحه، 0 overfull، 0 missing character، 0 undefined reference؛ preamble فونت/حاشیه/leading بدون تغییر. 9 underfull hbox و 1 underfull vbox و هشدار Fontconfig باقی‌اند؛ O/build_final.stderr.txt و R/paper/paper_en_ieee.log.
+verify_numbers=97/97؛ check_tables=127/127؛ check_table1=9/9؛ check_live_alignment=30/30؛ unit tests=41/42 pass، 1 skipped برای HUMAN_DEV_LABELS؛ همه exit=0. فونت‌ها=7/7 embedded؛ O/checks_final.json و O/fonts.stdout.txt.
+review supplement=28/29، exit=1؛ فقط hash assertion تاریخی برای article_revision_log.md و stage_status.csv که بنا به درخواست به‌روز شده‌اند FAIL است؛ 189/191 ورودی تاریخی یکسان. manifest و کد چک تغییر نکردند؛ O/review_supplement.stdout.txt.
+دستور: python -m src.check_live_alignment --pdf-text results/final_revision_2026-12-11/live_alignment_v2/final_pdf.txt؛ متن خام قبل/بعد بخش‌ها: O/requested_pdf_excerpts.json؛ فایل زیر گزیده‌های بعد را عیناً نقل می‌کند.
+۳. عین متن PDF
+Abstract:
+Abstract—We evaluate transparent retrieval thresholds for local Persian RAG in a controlled replay-based study. Baseline A and prompted abstainer B share BGE-M3 retrieval over 304 Persian Wikipedia articles; gate C filters A’s archived answers. On 180 test questions (90 answerable, 90 insuﬀicientevidence), three-seed mean unsupported-answer rates (UAR) are 0.996, 0.896 and 0.178, with answerable coverage 1.000, 0.959 and 0.689. Requiring a standalone refusal raises B’s UAR to 0.956. At the diagnostic point nearest B’s coverage (0.956), C’s UAR is 0.51. At matched coverage 0.700, relevance alone reaches UAR 0.222 versus C’s 0.178, without establishing a multifeature advantage. A separate single-run Ollama test with F16 BGE-M3 embeddings recomputed retrieval and gate features, then generated live answers: 180/180 gate decisions matched the archive. Mean end-to-end test latency was 0.398 s/query, separate from C’s historical 0.44 s composite estimate. Sampled system GPU use rose 2076 MiB above baseline; this is not process-attributed full-stack peak memory, and client RSS omits Ollama’s CPU processes. This cross-backend run is not a byteidentical HuggingFace FP32 reproduction or evidence of general deployment eﬀiciency. Dataset construction bias remains; judge acceptance is exploratory, not human-validated accuracy.
+Introduction H4 and Contributions:
+We evaluate H1, frequent unsupported answers by the baseline; H2, a prompt’s reduction in such answers at the cost of wrong abstentions; and H3, a better abstention trade-off from an explicit threshold. Planned H4 (deployment latency and memory) is partially tested: a single-run Ollama F16 crossbackend experiment measures 0.398 s/query, distinct from C’s historical 0.44 s composite. Its +2076 MiB sampled system GPU delta is not process-attributed full-stack peak memory (Section V-F). Contributions are (1) a controlled 300-question Persian set with fixed splits and archived construction labels; (2) development-calibrated thresholds, including a relevanceonly baseline; no multi-feature advantage is established; (3) paired uncertainty, sampling and IE construction-sensitivity analyses; and (4) detector/judge audits and a separate live cross-backend measurement with limited memory scope. No paid API is used.
+IV-C:
+C. Models and Settings
+The generator is Qwen2.5-1.5B-Instruct [4], Q4_K_M (986 MB), served by Ollama 0.40.3 with context 4096, temperature 0.3, top-𝑝 0.9, top-𝑘 40, repeat penalty 1.1 and at most 130 new tokens. An eight-question probe selected 1.5B over 0.5B for better instruction following. Runs used an RTX 4060 (8188 MiB), six physical cores and 15.7 GB RAM. Historical A/B latency combines measured generation, after warm-up, with archived retrieval time; C additionally reuses generation timings. These Table I timings are not fresh whole-stack measurements. The separate single-run Ollama F16 test measures C at 0.398 s/query, not the 0.44 s historical composite (Section V-E).
+IV-F:
+F. Protocol and Sampling Variance
+For Table I, retrieval is computed once per split and shared. Calibration, weights and its threshold are frozen after development tuning; the matched-coverage table and operating curve vary the threshold on TEST for diagnosis only. Seeds 1, 2 and 3 generated answers for all 180 test questions of A and B; answered answerable items received correctness verdicts. These are three generator samples on the same questions, not independent datasets.
+C’s Table I decisions coincide across seeds because scores are fixed; all 234 accepted outputs are A’s byte for byte (generation_reused_from), inheriting its sampling variation. Scores are marked replayed; the original HuggingFace FP32 checkpoint and matrices were unavailable. Coverage re-derived from text and archived similarities agrees within 1.5 × 10−4; consistency cannot be recomputed from those scalars. The separate live test uses new embeddings, not those archived scalars; replay alone cannot establish crossruntime stability.
+A frozen-retrieval supplement made 78 fresh generation calls per seed plus one warm-up; 74, 76 and 74 outputs matched A. Separately, the single-run Ollama F16 test recomputed retrieval and gate features, then generated live answers: 176/180 top-five lists and 180/180 decisions matched the archive. Mean end-to-end latency was 0.398 s/query, not Table I’s 0.44 s composite. The +2076 MiB GPU delta is sampled system-wide, not process-attributed full-stack peak memory; client RSS omits Ollama’s CPU processes. This is not byte-identical HuggingFace FP32 reproduction.
+V-E:
+E. Latency and Memory
+Table V separates historical accounting from the live run. Historical latencies are 0.44±0.04 s (C, composite), 0.95±0.10 s (A) and 0.91±0.02 s (B). C copies A’s timings for 78 accepted queries (mean 0.91 s, seed range 0.85–1.02 s); 102 blocked queries inherit 0.083 s retrieval time. Gate replay takes 0.001–0.002 s per 180 questions, not feature computation. A’s generator VRAM delta is 1337–1610 MiB (seed-1 absolute peak 3128 MiB). The separate single-run Ollama F16 test measures 0.398 s/query end-to-end and +2076 MiB sampled system GPU use, partially testing H4 but not showing improvement over the 0.44 s composite. GPU sampling is systemwide; client RSS omits Ollama’s CPU processes, so processattributed full-stack peak memory remains unmeasured (Section V-F). No repeated deployment comparison was made. The historical coverage cost is 28/90 refused answerable questions (31.1 %).
+Table I caption:
+TABLE I MAIN RESULTS ON THE TEST SPLIT (180 QUESTIONS: 90/90), MEAN OVER THREE SEEDED RUNS; C FILTERS A’S ARCHIVED ANSWERS. RATES IN PERCENT; UAR, ABSTENTION RECALL AND COVERAGE OVER THE 90 ITEMS OF EACH CLASS; JUDGE ACCEPTANCE OVER ANSWERED ANSWERABLE ITEMS (𝑛), NOT HUMAN-VALIDATED ACCURACY; CITATION PRECISION MICRO OVER ALL BRACKETS. HISTORICAL PEAK VRAM ABOVE DESKTOP BASELINE IS MEASURED FOR A/B ONLY; C’S 0.44 S IS
+COMPOSITE, NOT THE SEPARATE 0.398 S LIVE SINGLE-RUN RESULT (SECTION V-E). ±: STANDARD DEVIATION ACROSS SEEDS.
+Table I footnote:
+†Historical C copies 234 answers and timings from A; these runs did not measure C’s full-stack peak memory. Historical client RSS (234–248 MiB) excludes server weights. The separate live run’s sampled system GPU delta is not process-attributed full-stack peak memory; its RSS omits Ollama CPU processes (Section V-F). C filters A, not B; B and C’s equal printed citation precision (60.3 %) is a rounding coincidence of per-seed micro means, not shared outputs.
+Table V caption and rows (unreflowed extractor order):
+[فقط line breakهای جدول به فاصله تبدیل شده؛ ترتیب extractor بدون تغییر] TABLE V HISTORICAL COSTS: ARCHIVED RETRIEVAL, GENERATION AND GATE REPLAY; A/B VRAM IS GENERATOR-ONLY. LIVE ROWS: SEPARATE SINGLE-RUN OLLAMA F16 CROSS-BACKEND TEST. GPU DELTA IS SAMPLED SYSTEM-WIDE; CLIENT RSS OMITS OLLAMA CPU PROCESSES. NEITHER ESTABLISHES PROCESS-ATTRIBUTED FULL-STACK PEAK MEMORY. A B C Mean latency, hist. (s) VRAM above, hist. (MiB) Gate replay (s/180 q) What executes (hist.) 0.95±0.10 1477±137 – generator 0.91±0.02 1317±130 – generator 0.44±0.04 not measured 0.002 filter on A Live C latency (s/query) – Live system GPU delta (MiB) – – 0.398 – 2076
+Conclusion:
+VI. CONCLUSION
+The archived full gate reaches UAR 0.178 at coverage 0.689, versus A’s 0.996 and B’s 0.896. At the diagnostic point nearest B’s coverage (0.956), C’s UAR is 0.51. Relevance alone at coverage 0.700 is four IE questions behind, without an established multi-feature advantage; conflict receives zero weight. The harder search-note subset (UAR 0.269) exposes construction sensitivity. Separately, a single-run Ollama F16 cross-backend test reproduces 180/180 gate decisions and measures 0.398 s/query end-to-end, distinct from the historical 0.44 s composite, plus 2076 MiB sampled system GPU use. This is not process-attributed full-stack peak memory; client RSS omits Ollama’s CPU processes. The result is an inspectable tradeoff, not general deployment eﬀiciency, semantic confidence or domain transfer.
+Future work includes human adjudication, repeated end-to-end and process-level memory profiling, an exact HuggingFace-backend reproduction, a crossed quantisation/runtime design, conflicting evidence and external-domain transfer. Semantic suﬀiciency signals such as those studied by Zhang and Wu [21] need independent evaluation. The revised manuscript and supplements will be released at https://github. com/MRAVLM/evidence-aware-persian-rag upon acceptance.
+Table V در .tex (برای رفع ابهام ترتیب ستون‌های استخراج): ردیف historical latency: A=0.95±0.10، B=0.91±0.02، C=0.44±0.04؛ historical VRAM: A=1477±137، B=1317±130، C=not measured؛ gate replay C=0.002؛ historical execution A/B=generator، C=filter on A؛ live latency C=0.398؛ live sampled system GPU delta C=2076. منبع R/paper/paper_en_ieee.tex و O/tableV_layout_rows.txt.
+۴. پاک‌سازی مسیرها
+قبل از redaction: 105 رخداد مسیر در 16 فایل final_revision، شامل logهای جدید؛ live و review=0. پس از جایگزینی با <ROOT>، هر سه پوشه صفر تطبیق دارند؛ O/path_scan_final.json. تمام فایل‌ها، از جمله PDF/NPY، به‌صورت byte-scan بررسی شدند؛ هیچ فایل باینری نیاز به تغییر نداشت.
+O/path_redaction_log.json پیش از نوشتن فایل‌ها، مسیر/هش قدیم/هش جدید و ارجاع hash recordها را ثبت کرد؛ O/redaction_integrity.json: logged_changes=16، after_hash_failures=[]، summary_sha256_unchanged=true. manifestهای قدیمی بازنویسی نشدند؛ logهای تغییرکرده redacted copy هستند؛ نسخهٔ اصلی در پشتیبان خارجی است.
+۶۲/۶۲ فایل محافظت‌شدهٔ annotation/live/review بدون تغییر؛ کل پاراگراف Limitations بدون تغییر؛ O/untouched_inputs.json. اسکن و چک: python -m src.redact_artifact_paths؛ حالت پیش‌فرض dry-run است.
+۵. تصمیم ۱۵ برچسب DEV ـ منتظر کاربر
+هیچ human_label پر یا خالی نشد؛ هیچ‌یک از دو گزینه اعمال نشده؛ R/reports/dev_label_options_pending.md.
+گزینهٔ الف، فقط پس از تأیید نویسنده: The 15 DEV review candidates were labelled by the author; the 19 TEST candidates and all second-coder sheets remain unlabelled. The strict/lenient sensitivity analysis reads no review label. No inter-annotator agreement is claimed.
+گزینهٔ ب، فقط پس از اجازهٔ خالی‌کردن سلول‌ها: The 34 review candidates await annotation; no human review labels or inter-annotator agreement are available. The strict/lenient sensitivity analysis reads no review label.
+۶. مخزن و انتشار پیشنهادی؛ commit/push اجرا نشده
+git status --short --branch:
+## main...origin/main [ahead 4]
+ M CITATION.cff
+ M README.md
+ M SUBMISSION_CHECKLIST.md
+ M paper/paper_en_ieee.pdf
+ M paper/paper_en_ieee.tex
+ M reports/review_response_2026-12-10_fa.md
+ M results/measurement_revision_v1/article_revision_log.md
+ M results/measurement_revision_v1/stage_status.csv
+ M src/audit_pdf_fonts.py
+ M src/check_tables.py
+ M src/verify_numbers.py
+?? reports/dev_label_options_pending.md
+?? reports/live_e2e_2026-12-11.md
+?? results/final_revision_2026-12-11/
+?? results/live_e2e_2026-12-11_v1/
+?? results/live_e2e_smoke_v1/
+?? src/check_live_alignment.py
+?? src/final_revision_audit.py
+?? src/live_end_to_end.py
+?? src/redact_artifact_paths.py
+?? tests/test_final_revision_audit.py
+?? tests/test_live_alignment.py
+?? tests/test_live_end_to_end.py
+git log --oneline -5:
+5686868 Record the review response and the submission state that follows from it
+4ee0f56 Answer the review in the paper and rebuild the PDF from cached TeX
+377e707 Mark the legacy derivations and align two checks with the repaired wording
+6634861 Add the no-download review analyses, masked queues and their audit
+ca3a7b6 Label the fifteen development rows and keep the paper honest about it
+clone تازهٔ کامل: git clone https://github.com/MRAVLM/evidence-aware-persian-rag.git <ROOT>/fresh_public_clone_complete؛ exit=0، status=## main...origin/main، HEAD=ca3a7b6ced0aae68726d44a7ef00fb698d17cfe6؛ فقط origin/main؛ O/clone_history_summary.json.
+git log --all --format='%H %s' --name-status -- find_problems.py research_info_form.md ':(glob)**/find_problems.py' ':(glob)**/research_info_form.md' → خروجی خالی؛ git ls-tree -r --name-only برای هر 18 commit نیز صفر فایل با این دو نام داد؛ O/clone_path_history.txt و O/clone_history_summary.json.
+grep تاریخچه: برای هر commit در git rev-list --all، دستور git grep -n -I -E 'find_problems[.]py|research_info_form[.]md' <commit> -- اجرا شد؛ 16 خط اشارهٔ متنی، نه فایل حذف‌شده. 15 خط در SUBMISSION_CHECKLIST.md و 1 خط در REPOSITORY_INTEGRITY_AUDIT_FINAL.md؛ O/clone_history_grep.txt. refs حذف‌شده/اعلان‌نشده و کپی‌های دیگر اندازه‌گیری نشد.
+commit پیشنهادی پس از بررسی staging: git commit -m "Align live measurement scope, shorten abstract, and redact release paths" ؛ اجرا نشد؛ git add نیز اجرا نشد.
+پوشه‌های لازم در انتشار بعدی: paper/؛ src/؛ tests/؛ reports/؛ results/measurement_revision_v1/؛ results/final_revision_2026-12-11/؛ results/live_e2e_2026-12-11_v1/؛ results/review_revision_2026-12-10_v3/. تغییرات فایل‌های ریشه README.md، CITATION.cff و SUBMISSION_CHECKLIST.md نیز باید همراه باشند؛ tracked commitهای محلی شامل review supplement قبلی هستند.
+results/live_e2e_smoke_v1/ برای ادعای مقاله لازم نیست؛ .tmpbuild/، .archive_local/، LAST PROJECT EDIT/، پشتیبان خارجی و cloneهای ممیزی نباید اضافه شوند. annotation/ تا تصمیم کاربر بدون تغییر است. کل مخزن با git add . پیشنهاد نمی‌شود؛ پوشهٔ private_do_not_share_with_coders کلید ممیزی است و نباید به کدگذاران داده شود.
+پیشنهاد push فقط پس از تصمیم DEV و بررسی staging؛ هیچ push، force-push، تغییر remote یا بازنویسی تاریخچه اجرا نشد. clone فقط خواندنی بود؛ working repository fetch نشد. مدل اجرا یا دانلود نشد.

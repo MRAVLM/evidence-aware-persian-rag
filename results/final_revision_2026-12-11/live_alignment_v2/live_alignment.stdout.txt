@@ -1,0 +1,34 @@
+Abstract source whitespace words: 186
+PASS  Abstract <= 240 words
+PASS  Abstract retains 0.996, 0.896 and 0.178
+PASS  Abstract retains 1.000, 0.959 and 0.689
+PASS  Abstract retains 0.51
+PASS  Abstract retains 0.956
+PASS  Abstract retains 0.222
+PASS  Abstract retains 0.178
+PASS  Abstract retains 0.398
+PASS  Abstract retains 0.44
+PASS  Abstract retains 2076
+PASS  live latency 0.398 rounds summary mean
+PASS  live sampled GPU delta 2076 agrees with summary
+PASS  live GPU delta equals sampled peak minus baseline
+PASS  gate agreement and TEST size agree with summary
+PASS  F16 qualifier is the embedding, generator stays Q4_K_M
+PASS  Introduction H4/Contributions distinguishes live 0.398 from historical 0.44
+PASS  IV-C distinguishes live 0.398 from historical 0.44
+PASS  IV-F distinguishes live 0.398 from historical 0.44
+PASS  V-E distinguishes live 0.398 from historical 0.44
+PASS  Table I distinguishes live 0.398 from historical 0.44
+PASS  Conclusion distinguishes live 0.398 from historical 0.44
+PASS  no blanket H4 untested claim
+PASS  memory caveat includes Ollama CPU processes
+PASS  rounding coincidence is only in Table I footnote
+PASS  Table V labels historical VRAM separately
+PASS  Table V has separate measured live rows
+Abstract pdftotext whitespace words: 186
+PASS  PDF Abstract <= 240 words
+PASS  PDF includes distinct live/historical latencies
+PASS  PDF has exactly one rounding-coincidence sentence
+PASS  PDF forbidden draft strings absent
+
+30/30 live-alignment checks pass

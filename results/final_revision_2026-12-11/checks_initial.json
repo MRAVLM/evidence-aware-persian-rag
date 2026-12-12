@@ -1,0 +1,59 @@
+[
+  {
+    "name": "verify_numbers",
+    "command": [
+      "python",
+      "src/verify_numbers.py"
+    ],
+    "rc": 0,
+    "stdout": "verify_numbers.stdout.txt",
+    "stderr": "verify_numbers.stderr.txt"
+  },
+  {
+    "name": "check_tables",
+    "command": [
+      "python",
+      "src/check_tables.py"
+    ],
+    "rc": 0,
+    "stdout": "check_tables.stdout.txt",
+    "stderr": "check_tables.stderr.txt"
+  },
+  {
+    "name": "check_table1",
+    "command": [
+      "python",
+      "src/check_table1.py"
+    ],
+    "rc": 0,
+    "stdout": "check_table1.stdout.txt",
+    "stderr": "check_table1.stderr.txt"
+  },
+  {
+    "name": "unit_tests",
+    "command": [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "rc": 0,
+    "stdout": "unit_tests.stdout.txt",
+    "stderr": "unit_tests.stderr.txt"
+  },
+  {
+    "name": "arithmetic_audit",
+    "command": [
+      "python",
+      "-m",
+      "src.final_revision_audit",
+      "all"
+    ],
+    "rc": 0,
+    "stdout": "arithmetic_audit.stdout.txt",
+    "stderr": "arithmetic_audit.stderr.txt"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "method": "Exact changed/untracked allowlist from read-only git status, filtered to author scope; existing tracked unchanged files separately enumerated. Six ledger/manifest files are predeclared and created before completion.",
+  "files_to_stage": 210,
+  "existing_tracked_unchanged_in_scope": 117,
+  "groups": {
+    "paper/": 2,
+    "src/": 8,
+    "tests/": 4,
+    "reports/": 4,
+    "results/measurement_revision_v1/": 4,
+    "results/final_revision_2026-12-11/": 168,
+    "results/live_e2e_2026-12-11_v1/": 15,
+    "results/review_revision_2026-12-10_v3/": 0,
+    "explicit_root_files_and_two_coder_csvs": 5
+  },
+  "pathspec_file": "staging_files.txt",
+  "pathspec_sha256": "ffc032b50e2c35ffacc17899747256205ddf46fd3252e0fcd48176b7a5480649",
+  "backup_clone_private_exclusions": "staging_exclusions.json",
+  "commands_not_executed": [
+    "git --literal-pathspecs add --pathspec-from-file=results/final_revision_2026-12-11/option_b_v1/staging_files.txt",
+    "git commit -m \"Clear unverified DEV review labels and finalize option B audit\""
+  ],
+  "publication_blocked": "private blocker record is local only and excluded from release index"
+}

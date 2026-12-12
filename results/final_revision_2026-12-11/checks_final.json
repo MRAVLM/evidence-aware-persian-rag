@@ -1,0 +1,113 @@
+[
+  {
+    "name": "arithmetic_audit",
+    "command": [
+      "python",
+      "-m",
+      "src.final_revision_audit",
+      "all"
+    ],
+    "rc": 0,
+    "stdout": "arithmetic_audit.stdout.txt",
+    "stderr": "arithmetic_audit.stderr.txt",
+    "PASS_lines": 0,
+    "FAIL_lines": 0
+  },
+  {
+    "name": "grep",
+    "command": [
+      "C:\\Program Files\\Git\\usr\\bin\\grep.exe",
+      "-nE",
+      "Fig. 2|Fig. 3|old draft|settles it|misjudgment|is not supported",
+      "results/final_revision_2026-12-11/final_pdftotext_utf8.txt"
+    ],
+    "rc": 1,
+    "stdout": "grep.stdout.txt",
+    "stderr": "grep.stderr.txt",
+    "PASS_lines": 0,
+    "FAIL_lines": 0,
+    "stdout_bytes": 0,
+    "stderr_bytes": 0
+  },
+  {
+    "name": "verify_numbers",
+    "command": [
+      "python",
+      "src/verify_numbers.py"
+    ],
+    "rc": 0,
+    "stdout": "verify_numbers.stdout.txt",
+    "stderr": "verify_numbers.stderr.txt",
+    "PASS_lines": 97,
+    "FAIL_lines": 0
+  },
+  {
+    "name": "check_tables",
+    "command": [
+      "python",
+      "src/check_tables.py"
+    ],
+    "rc": 0,
+    "stdout": "check_tables.stdout.txt",
+    "stderr": "check_tables.stderr.txt",
+    "PASS_lines": 125,
+    "FAIL_lines": 0
+  },
+  {
+    "name": "check_table1",
+    "command": [
+      "python",
+      "src/check_table1.py"
+    ],
+    "rc": 0,
+    "stdout": "check_table1.stdout.txt",
+    "stderr": "check_table1.stderr.txt",
+    "PASS_lines": 9,
+    "FAIL_lines": 0
+  },
+  {
+    "name": "unit_tests",
+    "command": [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "rc": 0,
+    "stdout": "unit_tests.stdout.txt",
+    "stderr": "unit_tests.stderr.txt",
+    "PASS_lines": 0,
+    "FAIL_lines": 0,
+    "tests_run": 38,
+    "skipped": 1
+  },
+  {
+    "name": "review_supplement",
+    "command": [
+      "python",
+      "-m",
+      "src.check_review_supplement"
+    ],
+    "rc": 1,
+    "stdout": "review_supplement.stdout.txt",
+    "stderr": "review_supplement.stderr.txt",
+    "PASS_lines": 28,
+    "FAIL_lines": 1
+  },
+  {
+    "name": "fonts",
+    "command": [
+      "python",
+      "src/audit_pdf_fonts.py",
+      "paper/paper_en_ieee.pdf"
+    ],
+    "rc": 0,
+    "stdout": "fonts.stdout.txt",
+    "stderr": "fonts.stderr.txt",
+    "PASS_lines": 7,
+    "FAIL_lines": 0
+  }
+]

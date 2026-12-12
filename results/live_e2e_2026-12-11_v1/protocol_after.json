@@ -1,0 +1,12 @@
+{
+  "source_sha256_after_run": {
+    "src/live_end_to_end.py": "05f7551222266d49a52c71e7ecab30b906b290eedd61518189edba7e3dc33370",
+    "configs/config.yaml": "a4d0f614c8f102534ce8469244ffbdfb095c37eadc20277858a6852a14df2248",
+    "data/processed/corpus.jsonl": "9bab2b7a9ce8779ddb0869f9045bf05d09beda5d5e51f26fbd42260a11461f30",
+    "data/splits/dev.jsonl": "31c9f44881336e60ea4d38cee8029ac2b489e6134051dcf59ca1537d5a23619c",
+    "data/splits/test.jsonl": "6c72f43fbe92b426231ca605f289214115242ea5b9cedb90cf5ff8634e67b942",
+    "results/predictions/evidence_aware_test_seed1.jsonl": "6536a2a7fe0ec4452d8e64c411811146a8e7d960635443bfad9d65020dadb351",
+    "results/metrics/gate_calibration.json": "06cdef699e51bf8a8bcc75a0c41a93261132cd2fb947b07f127e8697f8e56c63"
+  },
+  "historical_inputs_unchanged": true
+}

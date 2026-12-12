@@ -1,0 +1,22 @@
+{
+  "n": 180,
+  "actual_generation_calls": 78,
+  "exact_match_archived_A": 74,
+  "by_label": {
+    "answerable": {
+      "n": 90,
+      "gate_accepted": 62,
+      "strict_text_answered": 62
+    },
+    "insufficient_evidence": {
+      "n": 90,
+      "gate_accepted": 16,
+      "strict_text_answered": 16
+    }
+  },
+  "end_to_end_C": false,
+  "gate_features_recomputed": false,
+  "post_retrieval_mean_seconds": 0.400305472777811,
+  "passed_mean_seconds": 0.9237466525641699,
+  "not_evidence_for_H4": "no live retrieval/embedding, feature computation or total-stack memory measurement"
+}

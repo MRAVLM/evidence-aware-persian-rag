@@ -1,0 +1,7 @@
+{
+  "pdf_md5_matches": true,
+  "tex_sha256_matches_build": true,
+  "text_sha256_matches": true,
+  "git_status_matches_snapshot": true,
+  "report_at_most_150_lines": true
+}

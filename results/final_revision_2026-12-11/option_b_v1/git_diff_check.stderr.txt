@@ -1,0 +1,14 @@
+warning: in the working copy of 'CITATION.cff', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'SUBMISSION_CHECKLIST.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'annotation/labeling_sheet_coder1.csv', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'annotation/labeling_sheet_dev_coder1.csv', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'paper/paper_en_ieee.tex', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'reports/review_response_2026-12-10_fa.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'results/measurement_revision_v1/annotation/dev_B_canonical_plus_extra.csv', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'results/measurement_revision_v1/annotation/dev_all_systems_review.csv', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'results/measurement_revision_v1/article_revision_log.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'results/measurement_revision_v1/stage_status.csv', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/audit_pdf_fonts.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/check_tables.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/verify_numbers.py', LF will be replaced by CRLF the next time Git touches it

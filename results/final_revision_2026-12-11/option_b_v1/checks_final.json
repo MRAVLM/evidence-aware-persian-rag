@@ -1,0 +1,91 @@
+[
+  {
+    "name": "verify_numbers",
+    "rc": 0,
+    "stdout": "verify_numbers.stdout.txt",
+    "stderr": "verify_numbers.stderr.txt",
+    "pass_lines": 97,
+    "fail_lines": 0
+  },
+  {
+    "name": "check_tables",
+    "rc": 0,
+    "stdout": "check_tables.stdout.txt",
+    "stderr": "check_tables.stderr.txt",
+    "pass_lines": 127,
+    "fail_lines": 0
+  },
+  {
+    "name": "check_table1",
+    "rc": 0,
+    "stdout": "check_table1.stdout.txt",
+    "stderr": "check_table1.stderr.txt",
+    "pass_lines": 9,
+    "fail_lines": 0
+  },
+  {
+    "name": "unit_tests",
+    "rc": 0,
+    "stdout": "unit_tests.stdout.txt",
+    "stderr": "unit_tests.stderr.txt",
+    "pass_lines": 0,
+    "fail_lines": 0,
+    "discovered": 50,
+    "passed": 49,
+    "skipped": 1
+  },
+  {
+    "name": "review_supplement",
+    "rc": 1,
+    "stdout": "review_supplement.stdout.txt",
+    "stderr": "review_supplement.stderr.txt",
+    "pass_lines": 28,
+    "fail_lines": 1
+  },
+  {
+    "name": "annotation_validate",
+    "rc": 0,
+    "stdout": "annotation_validate.stdout.txt",
+    "stderr": "annotation_validate.stderr.txt",
+    "pass_lines": 1,
+    "fail_lines": 0
+  },
+  {
+    "name": "annotation_dev_validate",
+    "rc": 0,
+    "stdout": "annotation_dev_validate.stdout.txt",
+    "stderr": "annotation_dev_validate.stderr.txt",
+    "pass_lines": 1,
+    "fail_lines": 0
+  },
+  {
+    "name": "annotation_kappa",
+    "rc": 1,
+    "stdout": "annotation_kappa.stdout.txt",
+    "stderr": "annotation_kappa.stderr.txt",
+    "pass_lines": 0,
+    "fail_lines": 0
+  },
+  {
+    "name": "live_alignment",
+    "rc": 0,
+    "stdout": "live_alignment.stdout.txt",
+    "stderr": "live_alignment.stderr.txt",
+    "pass_lines": 30,
+    "fail_lines": 0
+  },
+  {
+    "name": "fonts",
+    "rc": 0,
+    "stdout": "fonts.stdout.txt",
+    "stderr": "fonts.stderr.txt",
+    "pass_lines": 7,
+    "fail_lines": 0
+  },
+  {
+    "name": "git_diff_check",
+    "rc": 0,
+    "stdout": "git_diff_check.stdout.txt",
+    "stderr": "git_diff_check.stderr.txt"
+  }
+]

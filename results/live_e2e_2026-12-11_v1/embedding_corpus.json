@@ -1,0 +1,12 @@
+{
+  "model": "bge-m3:latest",
+  "n": 8863,
+  "dim": 1024,
+  "wall_seconds": 167.287,
+  "request_seconds_total": 167.04,
+  "load_duration_seconds_total": 8.559,
+  "prompt_eval_tokens": 1254647,
+  "batch": 64,
+  "l2_normalised": true,
+  "index_build_seconds": 167.39
+}

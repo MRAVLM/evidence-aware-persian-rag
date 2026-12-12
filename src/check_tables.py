@@ -130,7 +130,7 @@ for letter, system in SYS.items():
             import statistics
             chk(f"I {letter} peak VRAM sd", vram_sd, statistics.stdev(rec["vram_per_seed"][system]), 1.0)
     else:
-        results.append(("n/a" in r[7], "I C peak VRAM printed as n/a (gate loads no model)"))
+        results.append(("n/a" in r[7], "I C peak VRAM printed as n/a (full stack not measured)"))
 
 # Table I footnote: 234 accepted answers, RSS 234--248 MiB
 accepted = rec["counts"]["evidence_aware"]["answered_total"]
@@ -207,7 +207,15 @@ for i, system in enumerate(["baseline", "prompted"], start=1):
 with (REV / "gate_timing_before_after.csv").open(encoding="utf-8-sig") as fh:
     replays = [float(r["before_replay_total_s"]) for r in csv.DictReader(fh)]
 chk("cost C gate replay s/180 q", num(replay_row[3]), max(replays), 0.0006)
-results.append(("reuses A" in vram_row[3], "cost table C VRAM cell says it reuses A and adds 0"))
+results.append((vram_row[3] == "not measured" and "hist." in vram_row[0],
+                "cost table C historical VRAM is not measured; separate live row is scoped"))
+live = json.loads((RES / "live_e2e_2026-12-11_v1" / "summary.json").read_text(encoding="utf-8"))
+live_lat = t4.get("Live C latency (s/query)")
+live_gpu = t4.get("Live system GPU delta (MiB)")
+chk("cost live C end-to-end latency (s/query)", num(live_lat[3]) if live_lat else None,
+    live["generation"]["per_query_total_s"]["mean"], 0.0005)
+chk("cost live C sampled system GPU delta (MiB)", num(live_gpu[3]) if live_gpu else None,
+    live["memory"]["gpu_delta_mb"], 0)
 
 # ------------------------------------------------- Table IV: error taxonomy ----
 ERR_ORDER = ["retrieval_failure", "wrong_abstention", "evidence_misjudgment",
@@ -218,6 +226,18 @@ for row, system in zip(t_err, SYS.values()):
     for cell, etype in zip(row[1:], ERR_ORDER):
         chk(f"taxonomy {system[:9]:9s} {etype[:12]:12s}", num(cell),
             float(TAX[(system, etype)]), 0.5)
+
+caption_errors = re.search(r"\\caption\{(Automatic primary-error proxies.*?)\}\s*\\label\{tab:errors\}", tex, re.S)
+caption_total = re.search(r"(\d+) item-instances per system", caption_errors.group(1))
+caption_remaining = re.search(r"(\d+), (\d+) and (\d+) instances have no flagged primary error", caption_errors.group(1))
+with (REV / "taxonomy_per_item.csv").open(encoding="utf-8-sig", newline="") as fh:
+    per_item = list(csv.DictReader(fh))
+for row, system, remaining in zip(t_err, SYS.values(), caption_remaining.groups()):
+    no_flag = float(TAX[(system, "no_primary_error")])
+    chk(f"IV {system} caption unflagged", float(remaining), no_flag, 0)
+    total = sum(r["system"] == system for r in per_item)
+    results.append((sum(float(cell) for cell in row[1:]) + no_flag == total == int(caption_total.group(1)),
+                    f"IV {system} row + no_primary_error = {total}; caption = {caption_total.group(1)}"))
 
 # ----------------------------------------------------------------- print ----
 bad = 0

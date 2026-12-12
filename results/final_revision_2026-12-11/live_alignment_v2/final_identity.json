@@ -1,0 +1,33 @@
+{
+  "pdf": "paper/paper_en_ieee.pdf",
+  "bytes": 170044,
+  "md5": "fbff78b8aee597ac85a80be989a80fa9",
+  "file_sha256": "7e40bf0020216392d34cf39022b5daae19339ffe0240ee0c1f7e57fcd95ef32c",
+  "text_sha256": "52c4ea849b83076c20784c92cb3a7d80673ad60a72d31c8a5118a649d1548f65",
+  "tex_sha256": "d8ec8fcfaa9a08cf0cec95a4f18f19b92eed79980e78d9386e026092354c5399",
+  "pages": 6,
+  "build_rc": 0,
+  "build_command": [
+    "<ROOT>\\.tmpbuild\\msvc\\tectonic.exe",
+    "--only-cached",
+    "--keep-logs",
+    "--outdir",
+    "<ROOT>\\.tmpbuild\\live_alignment_v2_build4",
+    "paper_en_ieee.tex"
+  ],
+  "pdftotext_version": "4.06",
+  "pdftotext_rc": 0,
+  "pdftotext_command": [
+    "<ROOT>\\AppData\\Local\\Programs\\@codebufffreebuff-desktop\\resources\\git\\ucrt64\\bin\\pdftotext.exe",
+    "-enc",
+    "UTF-8",
+    "paper/paper_en_ieee.pdf",
+    "results/final_revision_2026-12-11/live_alignment_v2/final_pdf.txt"
+  ],
+  "overfull": 0,
+  "missing_character": 0,
+  "undefined_references": 0,
+  "underfull_hbox": 9,
+  "underfull_vbox": 1,
+  "abstract_pdftotext_whitespace_words": 186
+}

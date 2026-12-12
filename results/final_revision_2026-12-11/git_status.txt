@@ -1,0 +1,20 @@
+## main...origin/main [ahead 4]
+ M CITATION.cff
+ M README.md
+ M SUBMISSION_CHECKLIST.md
+ M paper/paper_en_ieee.pdf
+ M paper/paper_en_ieee.tex
+ M reports/review_response_2026-12-10_fa.md
+ M results/measurement_revision_v1/article_revision_log.md
+ M results/measurement_revision_v1/stage_status.csv
+ M src/audit_pdf_fonts.py
+ M src/check_tables.py
+ M src/verify_numbers.py
+?? reports/live_e2e_2026-12-11.md
+?? results/final_revision_2026-12-11/
+?? results/live_e2e_2026-12-11_v1/
+?? results/live_e2e_smoke_v1/
+?? src/final_revision_audit.py
+?? src/live_end_to_end.py
+?? tests/test_final_revision_audit.py
+?? tests/test_live_end_to_end.py

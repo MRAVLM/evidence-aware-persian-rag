@@ -1,0 +1,12 @@
+{
+  "live_source": "results/live_e2e_2026-12-11_v1/summary.json:memory",
+  "historical_source": "results/recomputed.json:memory.baseline",
+  "live_gpu_baseline_mib": 3379.0,
+  "live_gpu_peak_mib": 5455.0,
+  "live_gpu_delta_mib": 2076.0,
+  "historical_seed1_peak_mib": 3128.0,
+  "historical_seed1_delta_mib": 1337.0,
+  "historical_seed1_baseline_mib": 1791.0,
+  "live_to_historical_seed1_baseline_ratio": 1.8866554997208262,
+  "approx_1650_not_used": "3128 minus the three-seed mean delta mixes estimands; use the paired seed-1 delta 1337 instead."
+}

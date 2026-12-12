@@ -1,5 +1,10 @@
 # Revision Report (verified against the built PDFs)
 
+> **HISTORICAL REPORT (5 December 2026).** Describes the build state of that date
+> only; paths and file layout have changed since (the paper now lives at
+> `paper/paper_en_ieee.tex`). Current status: `README.md` and
+> `SUBMISSION_CHECKLIST.md`.
+
 **Status: the earlier version of this file was wrong.** It reported edits and a compilation that had not happened. This version records only what is on disk now, and every claim below is tied to a command whose output is reproduced in `BUILD_EVIDENCE.txt`.
 
 Date of this build: 2026-12-05.

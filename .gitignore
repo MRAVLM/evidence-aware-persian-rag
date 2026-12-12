@@ -55,3 +55,9 @@ review_2026-12-08/
 # working copy of the pre-revision project the author dropped in for reference;
 # it duplicates data/ and results/ and carries older drafts
 LAST PROJECT EDIT/
+
+# Sealed local annotation keys must never enter a public release.
+private_do_not_share_with_coders/
+
+# Historical blocker note is retained on disk only, never part of the release tree.
+/results/final_revision_2026-12-11/option_b_v1/private_history_blocker.json

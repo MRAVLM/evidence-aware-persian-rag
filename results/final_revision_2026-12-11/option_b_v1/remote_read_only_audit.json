@@ -1,0 +1,43 @@
+{
+  "private_paths": {
+    "exit": 0,
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "history_path_matches": {
+    "exit": 0,
+    "lines": 130,
+    "bytes": 23254,
+    "sha256": "dcb5d5af52c583b35af68dc2c334646b149148b267b3c888a87ee92899901905"
+  },
+  "remote_main": "ca3a7b6ced0aae68726d44a7ef00fb698d17cfe6",
+  "reachable_commits": 18,
+  "commands": [
+    "git clone https://github.com/MRAVLM/evidence-aware-persian-rag.git <EXTERNAL_AUDIT>/clone",
+    "git ls-tree -r origin/main --name-only | grep -i private",
+    "git grep -n -I -E \"C:[\\\\/]+Users[\\\\/]+amir|H:[\\\\/]+code\" $(git rev-list --all)"
+  ],
+  "private_filter_exit": 1,
+  "raw_outputs_external_id": "option_b_public_audit_20261211_v1",
+  "raw_outputs": [
+    "private_paths.raw.txt",
+    "history_path_matches.raw.txt"
+  ],
+  "matching_files_and_lines": {
+    "input_audit.md": 4,
+    "results/measurement_revision_v1/raw/delivery.command.json": 14,
+    "results/measurement_revision_v1/raw/lenient_tests.command.json": 14,
+    "results/measurement_revision_v1/raw/preservation_final.command.json": 14,
+    "results/measurement_revision_v1/raw/recompute.command.json": 14,
+    "results/measurement_revision_v1/raw/tables.command.json": 14,
+    "results/measurement_revision_v1/raw/unit_tests.command.json": 14,
+    "results/measurement_revision_v1/raw/variant_supplement.command.json": 14,
+    "results/measurement_revision_v1/vector_inventory.json": 14,
+    "results/measurement_revision_v2_rerun/vector_inventory.json": 14
+  },
+  "scope": "fresh full clone; all 18 reachable commits; no working-repository fetch or remote mutation; unadvertised/deleted refs and third-party copies not measured",
+  "warning": "Full raw matches contain already-public personal paths; kept outside the release/staging tree to avoid republishing them.",
+  "private_filter_executed": "GNU grep -i private, with raw git ls-tree stdout piped as input",
+  "private_folder_paths_in_reachable_history": 0
+}

@@ -1,0 +1,39 @@
+{
+  "request": {
+    "model": "qwen2.5:1.5b-instruct",
+    "messages": [
+      {
+        "role": "user",
+        "content": "سلام"
+      }
+    ],
+    "options": {
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "top_k": 40,
+      "repeat_penalty": 1.1,
+      "num_predict": 1,
+      "num_ctx": 4096,
+      "seed": 2
+    },
+    "stream": false
+  },
+  "response": {
+    "model": "qwen2.5:1.5b-instruct",
+    "created_at": "2026-12-10T10:08:25.7160019Z",
+    "message": {
+      "role": "assistant",
+      "content": "مر"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 3185833100,
+    "load_duration": 3040671700,
+    "prompt_eval_count": 30,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 140563000,
+    "eval_count": 1,
+    "eval_duration": 1000
+  },
+  "http_wall_seconds": 3.187949799999842
+}

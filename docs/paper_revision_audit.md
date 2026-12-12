@@ -1,6 +1,12 @@
 # Final audit and repair — Evidence-Aware Abstention in Local Persian RAG
 
-Deliverable: `final_revision/paper_en_ieee.pdf` — 6 pages, IEEE conference, body font Times (TeX Gyre Termes).
+> **HISTORICAL REPORT (5 December 2026) — not a description of the current tree.**
+> Its paths (`final_revision/`) no longer exist, `revised/` is now a Git repository,
+> and the paper has since been retitled *Transparent Retrieval Thresholds for
+> Abstention in Local Persian RAG*. For the current state use `README.md`,
+> `SUBMISSION_CHECKLIST.md` and `reports/review_response_2026-12-10_fa.md`.
+
+Deliverable at the time: `final_revision/paper_en_ieee.pdf` — 6 pages, IEEE conference, body font Times (TeX Gyre Termes).
 Date of audit: 5 December 2026. Engine: Tectonic 0.17.0 (XeTeX).
 
 ---

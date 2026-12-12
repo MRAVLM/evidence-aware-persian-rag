@@ -1,0 +1,31 @@
+{
+  "pdf": "paper/paper_en_ieee.pdf",
+  "bytes": 170150,
+  "md5": "327ea5d29dbae3c23e3079b1234c3d22",
+  "file_sha256": "39a808b57444ed4e43abdd70204349213c48c899a7c6fedbe07695539605af91",
+  "text_sha256": "cc30b30ec3cfd7d5f06dcdd26d796f32ee993c9bc8402e57d8fa857e74a729fb",
+  "tex_sha256": "76c8671d8af299fb2ec02a1d764fedcec75e2c343b55d1b858c08e581286949e",
+  "pages": 6,
+  "overfull": 0,
+  "missing_character": 0,
+  "undefined_reference": 0,
+  "underfull_hbox": 9,
+  "underfull_vbox": 1,
+  "tectonic_version": "0.17.0",
+  "build_exit": 0,
+  "build_command": [
+    ".tmpbuild/msvc/tectonic.exe",
+    "--only-cached",
+    "--keep-logs",
+    "--outdir",
+    ".tmpbuild/release_ff_20261211_v1",
+    "paper_en_ieee.tex"
+  ],
+  "pdftotext_version": "4.06",
+  "extraction_args": [
+    "-enc",
+    "UTF-8"
+  ],
+  "conclusion_from_pdf_raw_whitespace_reflow": "The revised manuscript and supplements are released at https: //github.com/MRAVLM/evidence-aware-persian-rag.",
+  "public_release_not_yet_performed": true
+}

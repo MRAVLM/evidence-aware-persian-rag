@@ -1,0 +1,27 @@
+{
+  "scope": "fresh generation after frozen retrieval and REPLAYED full-gate scores",
+  "end_to_end_C": false,
+  "retrieval_recomputed": false,
+  "gate_features_recomputed": false,
+  "generation_reused": false,
+  "latency_scope": "gate lookup, prompt assembly, local HTTP generation and text rule; excludes retrieval/encoding and file loading",
+  "memory_measured": false,
+  "options": {
+    "temperature": 0.3,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1.1,
+    "num_predict": 130,
+    "num_ctx": 4096,
+    "seed": 3
+  },
+  "stop_sequences": "not sent, matching historical Ollama branch",
+  "source_sha256": {
+    "configs/config.yaml": "a4d0f614c8f102534ce8469244ffbdfb095c37eadc20277858a6852a14df2248",
+    "data/splits/test.jsonl": "6c72f43fbe92b426231ca605f289214115242ea5b9cedb90cf5ff8634e67b942",
+    "results/predictions/evidence_aware_test_seed1.jsonl": "6536a2a7fe0ec4452d8e64c411811146a8e7d960635443bfad9d65020dadb351",
+    "results/predictions/baseline_test_seed3.jsonl": "987c9c8a54e58964cd887422aa55839b9baede75e233551b68edf1f388c8057d",
+    "data/processed/corpus.jsonl": "9bab2b7a9ce8779ddb0869f9045bf05d09beda5d5e51f26fbd42260a11461f30"
+  },
+  "warmup": "one generated token before measurement; load excluded"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "path": "SUBMISSION_CHECKLIST.md",
+    "md5_present": true,
+    "text_sha256_present": true,
+    "sha256": "0a96cfce9c84522cbcdc6c2a0246963800db39707347dd658d9695c865a51e15"
+  },
+  {
+    "path": "results/measurement_revision_v1/stage_status.csv",
+    "md5_present": true,
+    "text_sha256_present": true,
+    "sha256": "ba563c47def10b3268beb68f47ae7f2bd9675e8e42950c21276b4d7c48156ac0"
+  },
+  {
+    "path": "results/measurement_revision_v1/article_revision_log.md",
+    "md5_present": true,
+    "text_sha256_present": true,
+    "sha256": "a7c07173043de947da2a0f5b56a2f07c7440aafbbf947c6f7fc53f8d33a3394b"
+  }
+]

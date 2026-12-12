@@ -1,0 +1,11 @@
+[
+  "SUBMISSION_CHECKLIST.md",
+  "paper/paper_en_ieee.log",
+  "paper/paper_en_ieee.pdf",
+  "paper/paper_en_ieee.tex",
+  "results/measurement_revision_v1/article_revision_log.md",
+  "results/measurement_revision_v1/stage_status.csv",
+  "src/audit_pdf_fonts.py",
+  "src/check_tables.py",
+  "src/verify_numbers.py"
+]

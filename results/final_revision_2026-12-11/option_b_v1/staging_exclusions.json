@@ -1,0 +1,161 @@
+{
+  "excluded_status_candidates_and_tracked_private": [
+    {
+      "path": "results/final_revision_2026-12-11/before_identity.json",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_paper_en_ieee.pdf",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_paper_en_ieee.tex",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_pdftotext.txt",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_pdftotext_stderr.txt",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_pdftotext_utf8.txt",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_rebuild_stderr.txt",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_rebuild_stdout.txt",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_rebuilt_pdftotext.txt",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_rebuilt_pdftotext_utf8.txt",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_source_pdf_match.json",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/live_alignment_v2/before_paper_en_ieee.pdf",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/live_alignment_v2/before_paper_en_ieee.tex",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/live_alignment_v2/before_pdf.txt",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/final_revision_2026-12-11/live_alignment_v2/before_pdftotext.stderr.txt",
+      "git_status": "??",
+      "reason": "pre-edit backup/snapshot; retained locally, excluded"
+    },
+    {
+      "path": "results/live_e2e_smoke_v1/chunk_embeddings.npy",
+      "git_status": "??",
+      "reason": "excluded temporary/archive/smoke tree"
+    },
+    {
+      "path": "results/live_e2e_smoke_v1/dev_fit.json",
+      "git_status": "??",
+      "reason": "excluded temporary/archive/smoke tree"
+    },
+    {
+      "path": "results/live_e2e_smoke_v1/dev_gate_features.jsonl",
+      "git_status": "??",
+      "reason": "excluded temporary/archive/smoke tree"
+    },
+    {
+      "path": "results/live_e2e_smoke_v1/dev_question_embeddings.npy",
+      "git_status": "??",
+      "reason": "excluded temporary/archive/smoke tree"
+    },
+    {
+      "path": "results/live_e2e_smoke_v1/embedding_corpus.json",
+      "git_status": "??",
+      "reason": "excluded temporary/archive/smoke tree"
+    },
+    {
+      "path": "results/live_e2e_smoke_v1/embedding_queries.json",
+      "git_status": "??",
+      "reason": "excluded temporary/archive/smoke tree"
+    },
+    {
+      "path": "results/live_e2e_smoke_v1/model_residency_end.json",
+      "git_status": "??",
+      "reason": "excluded temporary/archive/smoke tree"
+    },
+    {
+      "path": "results/live_e2e_smoke_v1/protocol.json",
+      "git_status": "??",
+      "reason": "excluded temporary/archive/smoke tree"
+    },
+    {
+      "path": "results/live_e2e_smoke_v1/protocol_after.json",
+      "git_status": "??",
+      "reason": "excluded temporary/archive/smoke tree"
+    },
+    {
+      "path": "results/live_e2e_smoke_v1/retrieval_metrics.json",
+      "git_status": "??",
+      "reason": "excluded temporary/archive/smoke tree"
+    },
+    {
+      "path": "results/live_e2e_smoke_v1/summary.json",
+      "git_status": "??",
+      "reason": "excluded temporary/archive/smoke tree"
+    },
+    {
+      "path": "results/review_revision_2026-12-10_v2/private_do_not_share_with_coders/judge_key.json",
+      "git_status": "already tracked, unchanged",
+      "reason": "private keys already in unpublished local history; staging exclusion does not erase ancestors"
+    },
+    {
+      "path": "results/review_revision_2026-12-10_v3/private_do_not_share_with_coders/dataset_key.json",
+      "git_status": "already tracked, unchanged",
+      "reason": "private keys already in unpublished local history; staging exclusion does not erase ancestors"
+    },
+    {
+      "path": "results/review_revision_2026-12-10_v3/private_do_not_share_with_coders/judge_key.json",
+      "git_status": "already tracked, unchanged",
+      "reason": "private keys already in unpublished local history; staging exclusion does not erase ancestors"
+    }
+  ],
+  "excluded_roots": [
+    ".tmpbuild/",
+    ".archive_local/",
+    "LAST PROJECT EDIT/",
+    "results/live_e2e_smoke_v1/"
+  ],
+  "external_not_in_scope": [
+    "registered backup ZIP",
+    "option_b_before.zip",
+    "fresh audit clone and raw personal-path outputs"
+  ],
+  "no_files_deleted_or_untracked": true
+}

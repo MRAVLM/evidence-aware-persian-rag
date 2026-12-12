@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 1,
+    "n_rows": 180,
+    "replayed_scores": 180,
+    "gate_accepted": 78,
+    "accepted_output_identical_to_A": 78,
+    "generation_reused_flag": 78,
+    "new_C_generations_in_archive": 0,
+    "end_to_end_C_measured": false
+  },
+  {
+    "seed": 2,
+    "n_rows": 180,
+    "replayed_scores": 180,
+    "gate_accepted": 78,
+    "accepted_output_identical_to_A": 78,
+    "generation_reused_flag": 78,
+    "new_C_generations_in_archive": 0,
+    "end_to_end_C_measured": false
+  },
+  {
+    "seed": 3,
+    "n_rows": 180,
+    "replayed_scores": 180,
+    "gate_accepted": 78,
+    "accepted_output_identical_to_A": 78,
+    "generation_reused_flag": 78,
+    "new_C_generations_in_archive": 0,
+    "end_to_end_C_measured": false
+  }
+]

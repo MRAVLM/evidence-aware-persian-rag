@@ -1,0 +1,17 @@
+{
+  "head": "ca3a7b6ced0aae68726d44a7ef00fb698d17cfe6\n",
+  "status": "## main...origin/main\n",
+  "branches": "  origin/HEAD -> origin/main\n  origin/main\n",
+  "path_history": "",
+  "clone_command_redacted": [
+    "git",
+    "clone",
+    "https://github.com/MRAVLM/evidence-aware-persian-rag.git",
+    "<ROOT>/fresh_public_clone_complete"
+  ],
+  "clone_rc": 0,
+  "revisions": 18,
+  "content_grep_lines": 16,
+  "historical_file_paths": [],
+  "scope": "all branch/tag commits reachable in this fresh clone; not unadvertised/deleted refs"
+}

@@ -1,0 +1,408 @@
+{
+  "B1": {
+    "source": "results\\measurement_revision_v1\\uar_coverage_operating_curve.csv",
+    "tau": 0.1,
+    "per_seed": [
+      {
+        "seed": 1,
+        "answered_ie": 84,
+        "n_ie": 90,
+        "refused_ie": 6,
+        "answered_answerable": 90,
+        "n_answerable": 90,
+        "coverage": 1.0,
+        "uar": 0.9333333333333333,
+        "gate_blocked_ie": 5,
+        "inherited_A_refusals_above_threshold": [
+          "it2_028"
+        ]
+      },
+      {
+        "seed": 2,
+        "answered_ie": 85,
+        "n_ie": 90,
+        "refused_ie": 5,
+        "answered_answerable": 90,
+        "n_answerable": 90,
+        "coverage": 1.0,
+        "uar": 0.9444444444444444,
+        "gate_blocked_ie": 5,
+        "inherited_A_refusals_above_threshold": []
+      },
+      {
+        "seed": 3,
+        "answered_ie": 85,
+        "n_ie": 90,
+        "refused_ie": 5,
+        "answered_answerable": 90,
+        "n_answerable": 90,
+        "coverage": 1.0,
+        "uar": 0.9444444444444444,
+        "gate_blocked_ie": 5,
+        "inherited_A_refusals_above_threshold": []
+      }
+    ],
+    "answered_ie_pooled": 254,
+    "n_ie_pooled": 270,
+    "mean_uar": 0.9407407407407408,
+    "mean_coverage": 1.0
+  },
+  "B2": {
+    "source": "results\\measurement_revision_v1\\strict_lenient_estimates.csv",
+    "prediction_sources": "results/predictions/prompted_test_seed{1,2,3}.jsonl",
+    "count_rule": "normalized canonical substring present AND NOT bare_refusal(output)",
+    "canonical_plus_content": 19,
+    "deltas": {
+      "uar": {
+        "lenient": 0.8962962962962963,
+        "strict": 0.9555555555555556,
+        "denominator": 270,
+        "changed_instances": 16
+      },
+      "coverage": {
+        "lenient": 0.9592592592592593,
+        "strict": 0.9888888888888889,
+        "denominator": 270,
+        "changed_instances": 8
+      }
+    },
+    "canonical_changes_ie": 13,
+    "canonical_changes_answerable": 6,
+    "noncanonical_changes_ie": 3,
+    "noncanonical_changes_answerable": 2,
+    "changed_instances": 24,
+    "changed_detector_counts": {
+      "canonical": 19,
+      "fuzzy": 4,
+      "lenient": 1
+    },
+    "changes": [
+      {
+        "seed": 1,
+        "id": "org1_025",
+        "label": "answerable",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 1,
+        "id": "org1_017",
+        "label": "answerable",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 1,
+        "id": "it2_033",
+        "label": "insufficient_evidence",
+        "canonical": false,
+        "detector": "fuzzy"
+      },
+      {
+        "seed": 1,
+        "id": "it1_030",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 1,
+        "id": "org1_011",
+        "label": "answerable",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 1,
+        "id": "org2_026",
+        "label": "answerable",
+        "canonical": false,
+        "detector": "fuzzy"
+      },
+      {
+        "seed": 1,
+        "id": "edu2_033",
+        "label": "insufficient_evidence",
+        "canonical": false,
+        "detector": "lenient"
+      },
+      {
+        "seed": 1,
+        "id": "org2_044",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 1,
+        "id": "edu1_045",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 1,
+        "id": "edu2_013",
+        "label": "answerable",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 1,
+        "id": "org2_033",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 2,
+        "id": "it2_047",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 2,
+        "id": "it1_030",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 2,
+        "id": "org1_011",
+        "label": "answerable",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 2,
+        "id": "it2_041",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 2,
+        "id": "org2_044",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 2,
+        "id": "org1_046",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 3,
+        "id": "it2_047",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 3,
+        "id": "it2_008",
+        "label": "answerable",
+        "canonical": false,
+        "detector": "fuzzy"
+      },
+      {
+        "seed": 3,
+        "id": "it2_041",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 3,
+        "id": "it2_048",
+        "label": "insufficient_evidence",
+        "canonical": false,
+        "detector": "fuzzy"
+      },
+      {
+        "seed": 3,
+        "id": "org2_044",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 3,
+        "id": "edu1_045",
+        "label": "insufficient_evidence",
+        "canonical": true,
+        "detector": "canonical"
+      },
+      {
+        "seed": 3,
+        "id": "it1_002",
+        "label": "answerable",
+        "canonical": true,
+        "detector": "canonical"
+      }
+    ]
+  },
+  "B3": {
+    "source": "results\\measurement_revision_v1\\citations_micro_macro.csv",
+    "raw_citation_counts_agree": true,
+    "systems": {
+      "prompted": {
+        "per_seed": [
+          {
+            "seed": 1,
+            "n_cited_answers": 30,
+            "correct_citations": 23,
+            "total_citations": 36,
+            "micro": 0.6388888888888888,
+            "macro": 0.675
+          },
+          {
+            "seed": 2,
+            "n_cited_answers": 28,
+            "correct_citations": 19,
+            "total_citations": 32,
+            "micro": 0.59375,
+            "macro": 0.65
+          },
+          {
+            "seed": 3,
+            "n_cited_answers": 30,
+            "correct_citations": 19,
+            "total_citations": 33,
+            "micro": 0.5757575757575758,
+            "macro": 0.6
+          }
+        ],
+        "mean_micro": 0.6027988215488216,
+        "sd_micro": 0.032523861286566015,
+        "pooled_micro": 0.6039603960396039
+      },
+      "evidence_aware": {
+        "per_seed": [
+          {
+            "seed": 1,
+            "n_cited_answers": 13,
+            "correct_citations": 10,
+            "total_citations": 14,
+            "micro": 0.7142857142857143,
+            "macro": 0.6923076923076923
+          },
+          {
+            "seed": 2,
+            "n_cited_answers": 13,
+            "correct_citations": 7,
+            "total_citations": 13,
+            "micro": 0.5384615384615384,
+            "macro": 0.5384615384615384
+          },
+          {
+            "seed": 3,
+            "n_cited_answers": 9,
+            "correct_citations": 5,
+            "total_citations": 9,
+            "micro": 0.5555555555555556,
+            "macro": 0.5555555555555556
+          }
+        ],
+        "mean_micro": 0.6027676027676028,
+        "sd_micro": 0.09695498054523607,
+        "pooled_micro": 0.6111111111111112
+      }
+    },
+    "accepted_C_outputs": 234,
+    "C_equal_A_bytes": 234
+  },
+  "context": {
+    "cpu_source": "<ROOT>/..\\results\\_archive_cpu_llamacpp\\predictions\\prompted_test_seed1.jsonl",
+    "split": "test",
+    "seed": 1,
+    "n": 180,
+    "metrics": {
+      "n_answerable": 90,
+      "n_ie": 90,
+      "answered_answerable": 62,
+      "answered_ie": 55,
+      "uar": 0.6111111111111112,
+      "abstention_recall": 0.38888888888888884,
+      "coverage": 0.6888888888888889,
+      "wrong_abstention": 28,
+      "ie_share_among_answers": 0.4700854700854701
+    },
+    "ordered_ids_equal_GPU_test": true,
+    "questions_labels_equal_GPU_test": true,
+    "cpu_template_hash": "0b36f2cf27d1f546",
+    "gpu_template_hash": "0b36f2cf27d1f546",
+    "cpu_second_seed_n": 176,
+    "cpu_seed_pair_common": 176,
+    "cpu_seed_pair_changed": 72,
+    "cpu_seed_pair_changed_fraction": 0.4090909090909091,
+    "GPU_mean_minus_CPU_seed1_UAR_percentage_points": 28.51851851851851,
+    "annotation_cells_not_modified_or_authenticated": [
+      {
+        "source": "results\\measurement_revision_v1\\annotation\\dev_B_canonical_plus_extra.csv",
+        "rows": 15,
+        "model_suggested_label_nonempty": 15,
+        "preexisting_human_label_nonempty": 15,
+        "filled_values_equal_suggestions": 15
+      },
+      {
+        "source": "results\\measurement_revision_v1\\annotation\\test_B_canonical_plus_extra.csv",
+        "rows": 19,
+        "model_suggested_label_nonempty": 19,
+        "preexisting_human_label_nonempty": 0,
+        "filled_values_equal_suggestions": 0
+      }
+    ]
+  },
+  "taxonomy": {
+    "source": "results\\measurement_revision_v1\\taxonomy_per_item.csv",
+    "systems": {
+      "baseline": {
+        "counts": {
+          "no_primary_error": 40,
+          "hallucinated_answer": 59,
+          "evidence_misjudgment": 210,
+          "faithfulness_error": 15,
+          "citation_error": 213,
+          "retrieval_failure": 3
+        },
+        "flagged": 500,
+        "no_primary_error": 40,
+        "total": 540
+      },
+      "prompted": {
+        "counts": {
+          "faithfulness_error": 18,
+          "no_primary_error": 82,
+          "hallucinated_answer": 64,
+          "evidence_misjudgment": 178,
+          "citation_error": 185,
+          "wrong_abstention": 10,
+          "retrieval_failure": 3
+        },
+        "flagged": 458,
+        "no_primary_error": 82,
+        "total": 540
+      },
+      "evidence_aware": {
+        "counts": {
+          "wrong_abstention": 81,
+          "hallucinated_answer": 15,
+          "no_primary_error": 243,
+          "citation_error": 159,
+          "evidence_misjudgment": 33,
+          "faithfulness_error": 6,
+          "retrieval_failure": 3
+        },
+        "flagged": 297,
+        "no_primary_error": 243,
+        "total": 540
+      }
+    }
+  }
+}

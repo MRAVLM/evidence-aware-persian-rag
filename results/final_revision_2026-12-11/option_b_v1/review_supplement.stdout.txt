@@ -1,0 +1,31 @@
+FAIL  historical input hashes: 191 files; changed=['results/measurement_revision_v1/annotation/dev_all_systems_review.csv', 'results/measurement_revision_v1/annotation/dev_B_canonical_plus_extra.csv', 'results/measurement_revision_v1/article_revision_log.md', 'results/measurement_revision_v1/stage_status.csv']
+PASS  subgroup IDs match dataset metadata (52/38), no score-based selection
+PASS  DEV-only relevance policy reproduces
+PASS  all 72 subgroup metric rows present once
+PASS  subgroup UAR/coverage recomputed from archived outputs, all seeds and both rules
+PASS  fresh C seed 1: 180 unique dataset IDs
+PASS  fresh C seed 1: 78 completed generation records, excluding warm-up
+PASS  fresh C seed 1: 74/78 exact archived-A matches
+PASS  fresh C seed 1: frozen gate, 62/90 answerable and 16/90 IE answered
+PASS  fresh C seed 1: every saved prompt matches source question and retrieved chunks
+PASS  fresh C seed 1: declared scope and unchanged source hashes
+PASS  fresh C seed 2: 180 unique dataset IDs
+PASS  fresh C seed 2: 78 completed generation records, excluding warm-up
+PASS  fresh C seed 2: 76/78 exact archived-A matches
+PASS  fresh C seed 2: frozen gate, 62/90 answerable and 16/90 IE answered
+PASS  fresh C seed 2: every saved prompt matches source question and retrieved chunks
+PASS  fresh C seed 2: declared scope and unchanged source hashes
+PASS  fresh C seed 3: 180 unique dataset IDs
+PASS  fresh C seed 3: 78 completed generation records, excluding warm-up
+PASS  fresh C seed 3: 74/78 exact archived-A matches
+PASS  fresh C seed 3: frozen gate, 62/90 answerable and 16/90 IE answered
+PASS  fresh C seed 3: every saved prompt matches source question and retrieved chunks
+PASS  fresh C seed 3: declared scope and unchanged source hashes
+PASS  judge sample contains 50 unique question/answer pairs, frame size 167
+PASS  judge sheets: two masked 50-row queues, human labels still empty
+PASS  dataset sheets: two masked 50-row queues, human labels still empty
+PASS  second-model run: 50 unique, valid verdicts reproduced from raw text
+PASS  judge comparison recomputed: 27/50 agreement; kappa=0.160584; accepts 45/50 vs 22/50
+PASS  judge prompts contain only masked question, reference, evidence and answer
+
+28/29 review-supplement checks pass

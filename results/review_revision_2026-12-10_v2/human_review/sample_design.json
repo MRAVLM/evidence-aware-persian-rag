@@ -1,0 +1,13 @@
+{
+  "n": 50,
+  "population_unique_answers": 167,
+  "seed": 20261210,
+  "sampling": "simple random without replacement over unique (question ID, exact output), TEST seed 1",
+  "selection_uses_judge_verdict": false,
+  "human_labels_filled": 0,
+  "scope": "conditional judged answerable outputs under the archived lenient rule; not all queries or IE labels",
+  "archived_reference_selection": "fixed source order A, B, C for identical question/output; never majority voting",
+  "duplicate_answers_with_conflicting_archived_verdicts": 1,
+  "dependence": "different answers to the same question may be sampled; cluster uncertainty by question",
+  "not_a_guarantee": "50 labels do not guarantee precise or stable kappa"
+}

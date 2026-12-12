@@ -1,0 +1,38 @@
+{
+  "csv_comparison": "all 60 changed human_label cells only; all remaining bytes identical to recorded backup",
+  "filled_counts_after": {
+    "annotation/labeling_sheet_coder1.csv": 0,
+    "annotation/labeling_sheet_dev_coder1.csv": 0,
+    "results/measurement_revision_v1/annotation/dev_all_systems_review.csv": 0,
+    "results/measurement_revision_v1/annotation/dev_B_canonical_plus_extra.csv": 0
+  },
+  "model_suggested_label_and_other_columns_identical": true,
+  "protected_changes": [
+    "results/measurement_revision_v1/article_revision_log.md",
+    "results/measurement_revision_v1/annotation/dev_all_systems_review.csv",
+    "results/measurement_revision_v1/annotation/dev_B_canonical_plus_extra.csv",
+    "annotation/labeling_sheet_coder1.csv",
+    "annotation/labeling_sheet_dev_coder1.csv"
+  ],
+  "git_index_head_config_unchanged": true,
+  "historical_reference_hashes_unchanged": true,
+  "pdf_md5": "ae6a766423852cdeaa20881e90f67be2",
+  "pdf_bytes": 170166,
+  "pdf_text_sha256": "e44d9e36c2108b290dabda8f8fba662488e1915c5989da1223f9f8256406cee0",
+  "stage_allowlist_files": 210,
+  "stage_allowlist_sha256": "ffc032b50e2c35ffacc17899747256205ddf46fd3252e0fcd48176b7a5480649",
+  "new_evidence_private_path_hits": [],
+  "read_only_check_expected_failure": "review_supplement 28/29 exit 1; original inventory flags four explicitly disclosed files",
+  "raw_remote_history_output_sha256": "dcb5d5af52c583b35af68dc2c334646b149148b267b3c888a87ee92899901905",
+  "publication_blocked": true,
+  "never_executed": [
+    "git add",
+    "git commit",
+    "git push",
+    "git force-push",
+    "working-repository fetch",
+    "remote mutation",
+    "model execution",
+    "model download"
+  ]
+}

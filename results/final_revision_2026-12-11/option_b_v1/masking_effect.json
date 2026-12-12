@@ -1,0 +1,8 @@
+{
+  "masked_sheet": "../results/acquired/labeling_dev/dev_blind.csv",
+  "mapping_source": "../results/acquired/private/key.csv (not for coders; no mapping copied)",
+  "masked_rows": 15,
+  "overlap_with_cleared_dev_keys": 15,
+  "masked_sheet_sha256": "124f8631b3f40350b6cf832f77786766d5e43706edcfdafec73d6b3ed31c754a",
+  "note": "Clearing removes the prefilled-label leak in overlapping coder-1 rows; stable IDs/text and unchanged attribution notes can still enable linkage, so blinding is not established."
+}

@@ -1,0 +1,33 @@
+{
+  "pdf": "paper/paper_en_ieee.pdf",
+  "bytes": 170166,
+  "md5": "ae6a766423852cdeaa20881e90f67be2",
+  "file_sha256": "e475d192ed974e71c2b79313217a29ee1b71381783494f1f797d260cf0d3ef48",
+  "text_sha256": "e44d9e36c2108b290dabda8f8fba662488e1915c5989da1223f9f8256406cee0",
+  "tex_sha256": "cf91e29c22d4fb2aec82cdc7600b5b7869bb79eeb1bf1ab5846f5dd62faa8e94",
+  "pages": 6,
+  "build_rc": 0,
+  "build_command": [
+    ".tmpbuild/msvc/tectonic.exe",
+    "--only-cached",
+    "--keep-logs",
+    "--outdir",
+    ".tmpbuild/option_b_v1_build1",
+    "paper_en_ieee.tex"
+  ],
+  "pdftotext_version": "4.06",
+  "pdftotext_rc": 0,
+  "pdftotext_command": [
+    "pdftotext (Xpdf 4.06)",
+    "-enc",
+    "UTF-8",
+    "paper/paper_en_ieee.pdf",
+    "results/final_revision_2026-12-11/option_b_v1/final_pdf.txt"
+  ],
+  "overfull": 0,
+  "missing_character": 0,
+  "undefined_references": 0,
+  "underfull_hbox": 9,
+  "underfull_vbox": 1,
+  "conclusion_current_wording": true
+}

@@ -1,0 +1,31 @@
+Fontconfig error: Cannot load default config file: No such file: (null)
+warning: paper_en_ieee.tex:65: Underfull \hbox (badness 1472) in paragraph at lines 64--65
+warning: paper_en_ieee.tex:104: Underfull \hbox (badness 2671) in paragraph at lines 103--104
+warning: paper_en_ieee.tex:107: Underfull \hbox (badness 1824) in paragraph at lines 106--107
+warning: paper_en_ieee.tex:117: Underfull \hbox (badness 1454) in paragraph at lines 116--117
+warning: paper_en_ieee.tex:122: Underfull \hbox (badness 2173) in paragraph at lines 121--122
+warning: paper_en_ieee.tex:157: Underfull \vbox (badness 5288) has occurred while \output is active
+warning: paper_en_ieee.tex:255: Underfull \hbox (badness 1394) in paragraph at lines 254--255
+warning: paper_en_ieee.tex:263: Underfull \hbox (badness 7704) in paragraph at lines 262--263
+warning: paper_en_ieee.tex:263: Underfull \hbox (badness 3250) in paragraph at lines 262--263
+warning: paper_en_ieee.tex:65: Underfull \hbox (badness 1472) in paragraph at lines 64--65
+warning: paper_en_ieee.tex:104: Underfull \hbox (badness 2671) in paragraph at lines 103--104
+warning: paper_en_ieee.tex:107: Underfull \hbox (badness 1824) in paragraph at lines 106--107
+warning: paper_en_ieee.tex:117: Underfull \hbox (badness 1454) in paragraph at lines 116--117
+warning: paper_en_ieee.tex:122: Underfull \hbox (badness 2173) in paragraph at lines 121--122
+warning: paper_en_ieee.tex:157: Underfull \vbox (badness 5288) has occurred while \output is active
+warning: paper_en_ieee.tex:255: Underfull \hbox (badness 1394) in paragraph at lines 254--255
+warning: paper_en_ieee.tex:263: Underfull \hbox (badness 7704) in paragraph at lines 262--263
+warning: paper_en_ieee.tex:263: Underfull \hbox (badness 3250) in paragraph at lines 262--263
+warning: paper_en_ieee.bbl:33: Underfull \hbox (badness 1454) in paragraph at lines 30--33
+warning: paper_en_ieee.tex:65: Underfull \hbox (badness 1472) in paragraph at lines 64--65
+warning: paper_en_ieee.tex:104: Underfull \hbox (badness 2671) in paragraph at lines 103--104
+warning: paper_en_ieee.tex:107: Underfull \hbox (badness 1824) in paragraph at lines 106--107
+warning: paper_en_ieee.tex:117: Underfull \hbox (badness 1454) in paragraph at lines 116--117
+warning: paper_en_ieee.tex:122: Underfull \hbox (badness 2173) in paragraph at lines 121--122
+warning: paper_en_ieee.tex:157: Underfull \vbox (badness 5288) has occurred while \output is active
+warning: paper_en_ieee.tex:255: Underfull \hbox (badness 1394) in paragraph at lines 254--255
+warning: paper_en_ieee.tex:263: Underfull \hbox (badness 7704) in paragraph at lines 262--263
+warning: paper_en_ieee.tex:263: Underfull \hbox (badness 3250) in paragraph at lines 262--263
+warning: paper_en_ieee.bbl:33: Underfull \hbox (badness 1454) in paragraph at lines 30--33
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.

@@ -1,4 +1,10 @@
-"""Independent recomputation of the paper's numbers from the raw prediction files,
+"""LEGACY derivation, retained for provenance; not the repaired measurement entry point.
+
+Use ``python -m src.reproduce_measurements`` and ``src.measurement_supplements``
+with a new output path for the current definitions and separated ablation spaces.
+This older script writes historical paths and must not be run as a review check.
+
+Independent recomputation of the earlier paper's numbers from the raw prediction files,
 plus a gate-feature ablation computed from the frozen (replayed) scores.
 
 Nothing here generates text and nothing here tunes anything on the test split:

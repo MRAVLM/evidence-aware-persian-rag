@@ -1,4 +1,9 @@
-"""Paired bootstrap for the matched-coverage comparison of the unsupported-answer rate.
+"""LEGACY conditional bootstrap, retained for provenance, not current paper intervals.
+
+Use ``python -m src.reproduce_measurements`` with a new output path for the
+stratified, rethresholded analysis. This script writes historical result paths.
+
+Paired bootstrap for the earlier matched-coverage comparison of unsupported-answer rate.
 
 Both scores are evaluated on the same 180 test items.  The operating point of each
 score is the threshold that accepts exactly k answerable items (k = 62 or 63 of 90,

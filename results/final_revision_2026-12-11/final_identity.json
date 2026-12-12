@@ -1,0 +1,36 @@
+{
+  "pdf": "paper/paper_en_ieee.pdf",
+  "bytes": 169996,
+  "md5": "9d210366d0de2b7adbdb8c7d2cee843f",
+  "sha256": "ee86fe5437a076ba52d98ff6d1092270e96feee62b56772218a7b777956d468d",
+  "text_sha256": "258be9b73100588112869a5102427a1d42624149a11ab6f3706f74a6511ba871",
+  "pages": 6,
+  "pdftotext_executable": "<ROOT>\\AppData\\Local\\Programs\\@codebufffreebuff-desktop\\resources\\git\\ucrt64\\bin\\pdftotext.exe",
+  "pdftotext_version": "4.06",
+  "pdftotext_command": [
+    "<ROOT>\\AppData\\Local\\Programs\\@codebufffreebuff-desktop\\resources\\git\\ucrt64\\bin\\pdftotext.exe",
+    "-enc",
+    "UTF-8",
+    "paper/paper_en_ieee.pdf",
+    "results/final_revision_2026-12-11/final_pdftotext_utf8.txt"
+  ],
+  "pdftotext_rc": 0,
+  "build_command": [
+    "<ROOT>\\.tmpbuild\\msvc\\tectonic.exe",
+    "--only-cached",
+    "--keep-logs",
+    "--outdir",
+    "<ROOT>\\.tmpbuild\\final_revision_2026-12-11_v3",
+    "paper_en_ieee.tex"
+  ],
+  "build_rc": 0,
+  "build_dir": ".tmpbuild\\final_revision_2026-12-11_v3",
+  "tex_sha256": "7ac802d2bf24e868b98f79d3c7770115335a639832423480a9faad073fa1e3c3",
+  "overfull": 0,
+  "missing_character": 0,
+  "undefined_references": 0,
+  "underfull_hbox": 7,
+  "underfull_vbox": 1,
+  "forbidden_pattern": "Fig\\. 2|Fig\\. 3|old draft|settles it|misjudgment|is not supported",
+  "forbidden_hits": []
+}

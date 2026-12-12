@@ -1,0 +1,291 @@
+{
+  "operation": "path-only redaction; measurement and annotation values unchanged",
+  "token": "<ROOT>",
+  "token_scope": "repository and private user-home prefixes; not a runnable tool path",
+  "originals": "external pre-edit backup, identifier persian_rag_live_alignment_20261211T182803",
+  "hash_records": "old reference manifests are retained; this log records changed artifact bytes",
+  "applied": true,
+  "before": {
+    "scopes": {
+      "results/final_revision_2026-12-11": 110,
+      "results/live_e2e_2026-12-11_v1": 15,
+      "results/review_revision_2026-12-10_v3": 37
+    },
+    "files_with_hits": [
+      {
+        "path": "results/final_revision_2026-12-11/arithmetic_audit.stdout.txt",
+        "hits": 1,
+        "bytes": 11118,
+        "sha256": "3063db60cb4f0c582630f729712b959839de35d1b7b09f801417f5a6fae1d4ed"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/before_identity.json",
+        "hits": 1,
+        "bytes": 708,
+        "sha256": "0267738f4db9ddb77d9078b8d73d7171363d8d568fd7d44ee34e9ab37595e341"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/before_rebuild_stdout.txt",
+        "hits": 3,
+        "bytes": 772,
+        "sha256": "370a587f4e7577c2cb56c8f1ee80092b320ee2ae6970ffea066db2f4b1d257fc"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/before_source_pdf_match.json",
+        "hits": 2,
+        "bytes": 698,
+        "sha256": "89bfaf43f806b573535efd16199f31d632a5aef851a90fdd36d13efec539bb3e"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/build_final.stdout.txt",
+        "hits": 3,
+        "bytes": 759,
+        "sha256": "b8f14b071b7fe3e735e7c8452ceddb784d561ff764435e887b4e6e8f0fd6da6c"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/build_v1.stdout.txt",
+        "hits": 3,
+        "bytes": 760,
+        "sha256": "3624476984a4c210ebf9249d47d11571049df9ab5a668f4f0e04d976215f42ee"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/build_v2.stdout.txt",
+        "hits": 3,
+        "bytes": 759,
+        "sha256": "e46470357fb61f7a9dfd7ee85a4b1e3fc3ae1e2e6633f95f7f820ee76441ee0b"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/disk_inventory_before.json",
+        "hits": 54,
+        "bytes": 33987,
+        "sha256": "c26bf11e7913314e9ebc87e6b9537d7eaca0f72f86f0c2d3a7c7ad99deda98cb"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/final_identity.json",
+        "hits": 4,
+        "bytes": 1488,
+        "sha256": "d461522e20b841eeba0910d9aa3238e954d608b451f48d8fb115ee92bf848d56"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/live_alignment_v2/build1.stdout.txt",
+        "hits": 3,
+        "bytes": 747,
+        "sha256": "222b09baae7a8c27d92abe70eb87edd6e33241ebffc1b416a657fd1859bd044a"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/live_alignment_v2/build2.stdout.txt",
+        "hits": 3,
+        "bytes": 747,
+        "sha256": "73c48a8115f9dcaf791da3de144b063ba7f14081113e8f2badbf34eb7e5503d0"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/live_alignment_v2/build_final.stdout.txt",
+        "hits": 3,
+        "bytes": 746,
+        "sha256": "4885d4d9a9c9aea7686a3b0ca5a46fe1cc0baa3c1fee7f3a331b317fedd3480f"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/live_alignment_v2/clone_complete.stderr.txt",
+        "hits": 1,
+        "bytes": 131,
+        "sha256": "c7d4811e9216061eb3aa55bc3c1f406c041c8d0a76f3a087fb3ada627f7015a3"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/live_alignment_v2/final_identity.json",
+        "hits": 3,
+        "bytes": 1221,
+        "sha256": "5c708aa6a15fca97917b09aa27c0c1e9028799754c407357d8f91ed9b4be6a11"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/pdf_inventory_final.csv",
+        "hits": 15,
+        "bytes": 2474,
+        "sha256": "02abcfd5c14512a4e370a9685673473930ff6d3e598492609dba5b60a793475e"
+      },
+      {
+        "path": "results/final_revision_2026-12-11/reviewer_report_fa.txt",
+        "hits": 3,
+        "bytes": 24037,
+        "sha256": "e1b241c52c4ffea3fbb1e40b372c46e44ede6f588e65053ddb522625da82ca8c"
+      }
+    ],
+    "total_hits": 105
+  },
+  "changes": [
+    {
+      "path": "results/final_revision_2026-12-11/arithmetic_audit.stdout.txt",
+      "hits_removed": 1,
+      "bytes_before": 11118,
+      "bytes_after": 11077,
+      "sha256_before": "3063db60cb4f0c582630f729712b959839de35d1b7b09f801417f5a6fae1d4ed",
+      "sha256_after": "eb65f83b4268c405729647b0aa76378b00fb1e9a70714c17fae748aeb36dd956",
+      "referenced_by_existing_json_hash_records": [
+        "results/final_revision_2026-12-11/live_alignment_v2/path_scan_before.json"
+      ]
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_identity.json",
+      "hits_removed": 1,
+      "bytes_before": 708,
+      "bytes_after": 655,
+      "sha256_before": "0267738f4db9ddb77d9078b8d73d7171363d8d568fd7d44ee34e9ab37595e341",
+      "sha256_after": "2e64ca1bb21a31cc02772d0f213db08b69c972a7bfc20b3b86c3f58f280afc81",
+      "referenced_by_existing_json_hash_records": [
+        "results/final_revision_2026-12-11/live_alignment_v2/path_scan_before.json"
+      ]
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_rebuild_stdout.txt",
+      "hits_removed": 3,
+      "bytes_before": 772,
+      "bytes_after": 625,
+      "sha256_before": "370a587f4e7577c2cb56c8f1ee80092b320ee2ae6970ffea066db2f4b1d257fc",
+      "sha256_after": "2e8ea791682678f01df76d8eec413d2c8c087ea9ae0546abbe2a8011ec5b3e6c",
+      "referenced_by_existing_json_hash_records": [
+        "results/final_revision_2026-12-11/live_alignment_v2/path_scan_before.json"
+      ]
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_source_pdf_match.json",
+      "hits_removed": 2,
+      "bytes_before": 698,
+      "bytes_after": 592,
+      "sha256_before": "89bfaf43f806b573535efd16199f31d632a5aef851a90fdd36d13efec539bb3e",
+      "sha256_after": "fc5b5af7b6956e60694d62ab1a545800cbe6a90ac7c00df8d00dd816bb3e7897",
+      "referenced_by_existing_json_hash_records": [
+        "results/final_revision_2026-12-11/live_alignment_v2/path_scan_before.json"
+      ]
+    },
+    {
+      "path": "results/final_revision_2026-12-11/build_final.stdout.txt",
+      "hits_removed": 3,
+      "bytes_before": 759,
+      "bytes_after": 612,
+      "sha256_before": "b8f14b071b7fe3e735e7c8452ceddb784d561ff764435e887b4e6e8f0fd6da6c",
+      "sha256_after": "a193140074123053e68ee09d446ae6c751c5377180bb2dfbb4f0f2626ee5a39e",
+      "referenced_by_existing_json_hash_records": [
+        "results/final_revision_2026-12-11/live_alignment_v2/path_scan_before.json"
+      ]
+    },
+    {
+      "path": "results/final_revision_2026-12-11/build_v1.stdout.txt",
+      "hits_removed": 3,
+      "bytes_before": 760,
+      "bytes_after": 613,
+      "sha256_before": "3624476984a4c210ebf9249d47d11571049df9ab5a668f4f0e04d976215f42ee",
+      "sha256_after": "740d641994578a1fe4da8e869f0fd1702597ed075b0ab509f049dc0b04f392e6",
+      "referenced_by_existing_json_hash_records": [
+        "results/final_revision_2026-12-11/live_alignment_v2/path_scan_before.json"
+      ]
+    },
+    {
+      "path": "results/final_revision_2026-12-11/build_v2.stdout.txt",
+      "hits_removed": 3,
+      "bytes_before": 759,
+      "bytes_after": 612,
+      "sha256_before": "e46470357fb61f7a9dfd7ee85a4b1e3fc3ae1e2e6633f95f7f820ee76441ee0b",
+      "sha256_after": "6c8f9cc05b7ac7f04a4a443ba96f7b61e055772088f7acf9a5a63f5087e35ff7",
+      "referenced_by_existing_json_hash_records": [
+        "results/final_revision_2026-12-11/live_alignment_v2/path_scan_before.json"
+      ]
+    },
+    {
+      "path": "results/final_revision_2026-12-11/disk_inventory_before.json",
+      "hits_removed": 54,
+      "bytes_before": 33987,
+      "bytes_after": 32885,
+      "sha256_before": "c26bf11e7913314e9ebc87e6b9537d7eaca0f72f86f0c2d3a7c7ad99deda98cb",
+      "sha256_after": "843c4e420750ed638360d443f3671d79940b14361b120931bf662760377569f3",
+      "referenced_by_existing_json_hash_records": [
+        "results/final_revision_2026-12-11/live_alignment_v2/path_scan_before.json"
+      ]
+    },
+    {
+      "path": "results/final_revision_2026-12-11/final_identity.json",
+      "hits_removed": 4,
+      "bytes_before": 1488,
+      "bytes_after": 1364,
+      "sha256_before": "d461522e20b841eeba0910d9aa3238e954d608b451f48d8fb115ee92bf848d56",
+      "sha256_after": "91dcc970055b959cb09505b66e197da51ba17625ee86ebdcbf5ed92bce716a32",
+      "referenced_by_existing_json_hash_records": [
+        "results/final_revision_2026-12-11/live_alignment_v2/path_scan_before.json"
+      ]
+    },
+    {
+      "path": "results/final_revision_2026-12-11/live_alignment_v2/build1.stdout.txt",
+      "hits_removed": 3,
+      "bytes_before": 747,
+      "bytes_after": 600,
+      "sha256_before": "222b09baae7a8c27d92abe70eb87edd6e33241ebffc1b416a657fd1859bd044a",
+      "sha256_after": "867607d3f2f97364c2ab306821618d96243ed15534b63911297711b18bad808b",
+      "referenced_by_existing_json_hash_records": []
+    },
+    {
+      "path": "results/final_revision_2026-12-11/live_alignment_v2/build2.stdout.txt",
+      "hits_removed": 3,
+      "bytes_before": 747,
+      "bytes_after": 600,
+      "sha256_before": "73c48a8115f9dcaf791da3de144b063ba7f14081113e8f2badbf34eb7e5503d0",
+      "sha256_after": "58655775b66913841ef6ae92234828586053c63f31932386824099c25c3e692b",
+      "referenced_by_existing_json_hash_records": []
+    },
+    {
+      "path": "results/final_revision_2026-12-11/live_alignment_v2/build_final.stdout.txt",
+      "hits_removed": 3,
+      "bytes_before": 746,
+      "bytes_after": 599,
+      "sha256_before": "4885d4d9a9c9aea7686a3b0ca5a46fe1cc0baa3c1fee7f3a331b317fedd3480f",
+      "sha256_after": "ddff849afb7082942a5702ea3f3df2a660eb2cc1ef8d127d1de85ed9b9acb737",
+      "referenced_by_existing_json_hash_records": []
+    },
+    {
+      "path": "results/final_revision_2026-12-11/live_alignment_v2/clone_complete.stderr.txt",
+      "hits_removed": 1,
+      "bytes_before": 131,
+      "bytes_after": 124,
+      "sha256_before": "c7d4811e9216061eb3aa55bc3c1f406c041c8d0a76f3a087fb3ada627f7015a3",
+      "sha256_after": "5e901385dc51607f71a9e458ddbad5969b63f38231680015bf873ec3e100e7c1",
+      "referenced_by_existing_json_hash_records": []
+    },
+    {
+      "path": "results/final_revision_2026-12-11/live_alignment_v2/final_identity.json",
+      "hits_removed": 3,
+      "bytes_before": 1221,
+      "bytes_after": 1106,
+      "sha256_before": "5c708aa6a15fca97917b09aa27c0c1e9028799754c407357d8f91ed9b4be6a11",
+      "sha256_after": "00711d5fee2626124cc6a1deb816088e75a7d67411a80f044ea39fe67988978b",
+      "referenced_by_existing_json_hash_records": []
+    },
+    {
+      "path": "results/final_revision_2026-12-11/pdf_inventory_final.csv",
+      "hits_removed": 15,
+      "bytes_before": 2474,
+      "bytes_after": 1739,
+      "sha256_before": "02abcfd5c14512a4e370a9685673473930ff6d3e598492609dba5b60a793475e",
+      "sha256_after": "a4b5bc8f36b4e3bceb62a333413b52d1a016d1d2e4ad857060b84b1a1a63749d",
+      "referenced_by_existing_json_hash_records": [
+        "results/final_revision_2026-12-11/live_alignment_v2/path_scan_before.json"
+      ]
+    },
+    {
+      "path": "results/final_revision_2026-12-11/reviewer_report_fa.txt",
+      "hits_removed": 3,
+      "bytes_before": 24037,
+      "bytes_after": 23974,
+      "sha256_before": "e1b241c52c4ffea3fbb1e40b372c46e44ede6f588e65053ddb522625da82ca8c",
+      "sha256_after": "e0c3299882e9acd1d5da724c49c7fa233d49dbe4bf4f0458fb7624423eba2049",
+      "referenced_by_existing_json_hash_records": [
+        "results/final_revision_2026-12-11/live_alignment_v2/path_scan_before.json"
+      ]
+    }
+  ],
+  "after": {
+    "scopes": {
+      "results/final_revision_2026-12-11": 111,
+      "results/live_e2e_2026-12-11_v1": 15,
+      "results/review_revision_2026-12-10_v3": 37
+    },
+    "files_with_hits": [],
+    "total_hits": 0
+  }
+}

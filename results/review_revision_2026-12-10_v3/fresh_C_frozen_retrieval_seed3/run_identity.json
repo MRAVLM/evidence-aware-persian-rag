@@ -1,0 +1,33 @@
+{
+  "started_utc": "2026-12-10T10:15:29.268064+00:00",
+  "model": {
+    "name": "qwen2.5:1.5b-instruct",
+    "model": "qwen2.5:1.5b-instruct",
+    "modified_at": "2026-12-03T15:59:01.1443459+03:30",
+    "size": 986061892,
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "1.5B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 1536,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools"
+    ]
+  },
+  "ollama_version": {
+    "version": "0.40.3"
+  },
+  "host": "http://127.0.0.1:11434",
+  "source_sha256": "4968e98b02e546f938d8bce5d1b2e580d98c3c394fbea1f92fc770a69cefc8ce",
+  "command": "generate"
+}

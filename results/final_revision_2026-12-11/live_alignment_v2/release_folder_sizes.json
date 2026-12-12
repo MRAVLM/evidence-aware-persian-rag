@@ -1,0 +1,59 @@
+[
+  {
+    "folder": "results/final_revision_2026-12-11",
+    "files": 89,
+    "bytes": 1173025,
+    "largest": [
+      {
+        "path": "results/final_revision_2026-12-11/live_alignment_v2/before_paper_en_ieee.pdf",
+        "bytes": 169996
+      },
+      {
+        "path": "results/final_revision_2026-12-11/before_paper_en_ieee.pdf",
+        "bytes": 169676
+      },
+      {
+        "path": "results/final_revision_2026-12-11/pre_edit_manifest.json",
+        "bytes": 73585
+      }
+    ]
+  },
+  {
+    "folder": "results/live_e2e_2026-12-11_v1",
+    "files": 15,
+    "bytes": 38143045,
+    "largest": [
+      {
+        "path": "results/live_e2e_2026-12-11_v1/chunk_embeddings.npy",
+        "bytes": 36302976
+      },
+      {
+        "path": "results/live_e2e_2026-12-11_v1/predictions.jsonl",
+        "bytes": 1034824
+      },
+      {
+        "path": "results/live_e2e_2026-12-11_v1/judge_verdicts.jsonl",
+        "bytes": 377525
+      }
+    ]
+  },
+  {
+    "folder": "results/review_revision_2026-12-10_v3",
+    "files": 37,
+    "bytes": 2558580,
+    "largest": [
+      {
+        "path": "results/review_revision_2026-12-10_v3/fresh_C_frozen_retrieval_seed1/predictions.jsonl",
+        "bytes": 603094
+      },
+      {
+        "path": "results/review_revision_2026-12-10_v3/fresh_C_frozen_retrieval_seed3/predictions.jsonl",
+        "bytes": 597630
+      },
+      {
+        "path": "results/review_revision_2026-12-10_v3/fresh_C_frozen_retrieval_seed2/predictions.jsonl",
+        "bytes": 597547
+      }
+    ]
+  }
+]

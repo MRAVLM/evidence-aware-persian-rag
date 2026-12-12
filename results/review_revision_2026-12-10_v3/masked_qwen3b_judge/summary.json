@@ -1,0 +1,134 @@
+{
+  "n_sampled": 50,
+  "n_valid": 50,
+  "invalid": 0,
+  "agreement": 0.54,
+  "cohen_kappa": 0.16058394160583944,
+  "archived_accept_rate": 0.9,
+  "second_model_accept_rate": 0.44,
+  "confusion": {
+    "00": 5,
+    "01": 0,
+    "10": 23,
+    "11": 22
+  },
+  "disagreements": [
+    {
+      "sample_id": "J001",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J005",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J006",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J008",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J009",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J015",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J016",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J017",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J018",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J022",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J024",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J029",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J030",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J032",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J037",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J038",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J039",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J040",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J041",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J044",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J045",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J047",
+      "archived": 1,
+      "second_model": 0
+    },
+    {
+      "sample_id": "J050",
+      "archived": 1,
+      "second_model": 0
+    }
+  ],
+  "human_validation": false,
+  "warning": "Neither model is ground truth; same-family agreement does not validate accuracy or replace human annotations."
+}

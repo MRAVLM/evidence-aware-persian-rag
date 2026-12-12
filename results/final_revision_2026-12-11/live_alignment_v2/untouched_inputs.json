@@ -1,0 +1,10 @@
+{
+  "backup_identifier": "persian_rag_live_alignment_20261211T182803",
+  "backup_sha256": "137eee4da3ac134d6b7b2da9b5e9e104d352023ef4ebe0b9e85b192a34758043",
+  "backup_files": 392,
+  "protected_files_checked": 62,
+  "protected_files_changed": [],
+  "Limitations_paragraph_byte_equivalent": true,
+  "preamble_unchanged": true,
+  "summary_sha256": "0ffc86ff1d14060cfb5db169e3765e297da3d6d588fae9525c01d056a96c4bc8"
+}

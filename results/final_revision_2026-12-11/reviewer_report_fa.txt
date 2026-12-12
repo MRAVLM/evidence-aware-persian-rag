@@ -1,0 +1,120 @@
+۱. نسخهٔ نهایی
+R = <ROOT> ؛ M = R/results/measurement_revision_v1 ؛ O = R/results/final_revision_2026-12-11. دستورهای Python و Git از R اجرا شده‌اند.
+مسیر: R/paper/paper_en_ieee.pdf | bytes=169996 | md5=9d210366d0de2b7adbdb8c7d2cee843f | pages=6.
+text sha256=258be9b73100588112869a5102427a1d42624149a11ab6f3706f74a6511ba871 ؛ file sha256=ee86fe5437a076ba52d98ff6d1092270e96feee62b56772218a7b777956d468d ؛ منبع: O/final_identity.json و O/pdfinfo.stdout.txt.
+استخراج: "<ROOT>\AppData\Local\Programs\@codebufffreebuff-desktop\resources\git\ucrt64\bin\pdftotext.exe" -enc UTF-8 paper/paper_en_ieee.pdf results/final_revision_2026-12-11/final_pdftotext_utf8.txt ؛ نسخهٔ ابزار: Xpdf 4.06.
+پیش از ویرایش: bytes=169676 ؛ md5=53999c49553f7031708bce0688fc5f1b ؛ text sha256=a49ab26cfac111d2e1111b5ed1e0f3d5184d272ddac10cc19e3d1c5d64b938fc ؛ منبع: O/before_identity.json و O/before_pdftotext_utf8.txt.
+پشتیبان پیش از ویرایش: <ROOT>\AppData\Local\Temp\opencode\persian_rag_final_audit_20261211T160543\pre_edit_backup.zip ؛ SHA256=cd522dcbfa8feb83dba5b384356bc55984cda0051dfe90b6b72c1897e18c043e ؛ فهرست 321 فایل: O/pre_edit_manifest.json.
+PDF بازبین: R/.tmpbuild/review_build_2026-12-10_v1/paper_en_ieee.pdf ؛ 168533 bytes ؛ md5=8434ec90f7598eca5b3b18948f8df4b2. چهار نشانهٔ اعلام‌شده در این فایل وجود دارند؛ متن: O/extractor_1_reviewer.txt.
+چهار مورد در .tex پیش از این ویرایش: Conclusion: «The base archive is available at ... publication of this revision pending.»؛ III-D: «report a label-free strict rule: the canonical refusal alone» و فاقد جملهٔ «textual rule ... not human judgment».
+Limitations (vi) پیش از ویرایش: «Only 15 DEV candidates have one author's labels; TEST and second-coder labels are missing.»؛ caption IV: «Automatic primary-error proxies ... 40, 82 and 243 instances have no flagged primary error.»؛ منبع: O/before_paper_en_ieee.tex و O/source_versions.json.
+بازسازی .tex دست‌نخورده، متن استخراجی یکسان تولید کرد: xpdf_4_06_text_byte_identical=true؛ SHA256 متن=a49ab26cfac111d2e1111b5ed1e0f3d5184d272ddac10cc19e3d1c5d64b938fc؛ O/before_source_pdf_match.json. این تطابق محتواست، نه اثبات مستقل تاریخچهٔ ساخت اولیه.
+فهرست پایانی paper_en_ieee.pdfهای یافت‌شده؛ هر مسیر نسبت به R است. ستون‌ها: path | bytes | md5 | mtime محلی؛ منبع: O/pdf_inventory_final.csv.
+R/.archive_local/outdated_paper_versions/paper_en_ieee.pdf | 248668 | c6ac8b48ed44cefaae9a6aaabd64bd82 | 2026-12-05T11:31:31
+R/.tmpbuild/buildcheck2/paper_en_ieee.pdf | 254191 | ca2442239546a5f370a57fadce34e023 | 2026-12-07T14:51:23
+R/.tmpbuild/buildcheck3/paper_en_ieee.pdf | 253650 | 9c887568cba6e677c15925c4bfcb8460 | 2026-12-07T14:54:10
+R/.tmpbuild/buildcheck4/paper_en_ieee.pdf | 252940 | 9c452b936772502a9a87dc6d98f9b5ef | 2026-12-07T14:55:02
+R/.tmpbuild/buildcheck5/paper_en_ieee.pdf | 239745 | 2f0d6574496ebcf3a31b434e828e6377 | 2026-12-07T15:01:31
+R/.tmpbuild/buildcheck/paper_en_ieee.pdf | 248668 | 1eaa55f6129bd99e699cf2fa9690c69f | 2026-12-05T12:39:54
+R/.tmpbuild/buildcheck_c7/paper_en_ieee.pdf | 239636 | 13b80f21d45d0103797f801cf415be4f | 2026-12-07T16:03:16
+R/.tmpbuild/final_check/paper_en_ieee.pdf | 239636 | f5151fd524ed61903e272dade88dd6cf | 2026-12-08T15:17:36
+R/.tmpbuild/final_revision_2026-12-11_before/paper_en_ieee.pdf | 169678 | a60e0df3f216e8e0f0fbb18246c5c549 | 2026-12-11T16:07:53
+R/.tmpbuild/final_revision_2026-12-11_v1/paper_en_ieee.pdf | 170062 | bc48b7a9d2016518a1265cdedf2697c3 | 2026-12-11T16:47:46
+R/.tmpbuild/final_revision_2026-12-11_v2/paper_en_ieee.pdf | 169996 | 8cb6023149a3097764d6d4f8e9f1b314 | 2026-12-11T16:49:20
+R/.tmpbuild/final_revision_2026-12-11_v3/paper_en_ieee.pdf | 169996 | 9d210366d0de2b7adbdb8c7d2cee843f | 2026-12-11T17:14:23
+R/.tmpbuild/live_run_2026-12-11/paper_en_ieee.pdf | 169676 | 53999c49553f7031708bce0688fc5f1b | 2026-12-11T15:52:20
+R/.tmpbuild/review_build_2026-12-10_v1/paper_en_ieee.pdf | 168533 | 8434ec90f7598eca5b3b18948f8df4b2 | 2026-12-10T14:40:48
+R/paper/paper_en_ieee.pdf | 169996 | 9d210366d0de2b7adbdb8c7d2cee843f | 2026-12-11T17:14:23
+۲. سه بررسی عددی
+B1 ـ «پنج امتناع، UAR=0.941» → میانگین 0.941 تأیید؛ شمارش به تفکیک seed اصلاح شد: IE answered=84/90,85/90,85/90؛ refusals=6,5,5؛ UAR=0.9333333333333333,0.9444444444444444,0.9444444444444444؛ coverage=1,1,1؛ mean=254/270=0.9407407407407408.
+B1 ـ پنج IE زیر آستانه‌اند؛ در seed 1 امتناع A برای it2_028 نیز حفظ می‌شود. CSV: M/uar_coverage_operating_curve.csv؛ خام: R/results/predictions/{baseline,evidence_aware}_test_seed{1,2,3}.jsonl؛ دستور: python -m src.final_revision_audit B1 ؛ خروجی: O/arithmetic_audit.stdout.txt، کلید B1.
+B2 ـ 19 → تأیید؛ UAR 0.8962962962962963→0.9555555555555556، delta×270=16؛ coverage 0.9592592592592593→0.9888888888888889، delta×270=8؛ جمع تغییرات=24=19 canonical+4 fuzzy+1 lenient.
+B2 ـ تعریف 19 در src/verify_numbers.py: normalize(CANONICAL) in normalize(output) AND NOT _bare_refusal(output)؛ 13 IE+6 answerable. پنج تغییر دیگر: 3 IE+2 answerable. CSV: M/strict_lenient_estimates.csv؛ خام: R/results/predictions/prompted_test_seed{1,2,3}.jsonl؛ دستور: python -m src.final_revision_audit B2 ؛ خروجی: O/arithmetic_audit.stdout.txt، کلید B2.
+B3 ـ citation precision B/C: 60.3/60.3 → تأییدِ برابری گرد‌شده، نه برابری دقیق؛ B=(23/36+19/32+19/33)/3=0.6027988215488216؛ C=(10/14+7/13+5/9)/3=0.6027676027676028؛ هر دو در چهار رقم اعشار 0.6028. pooled micro: B=61/101=0.6039603960396039؛ C=22/36=0.6111111111111112.
+B3 ـ CSV: M/citations_micro_macro.csv؛ شمارش‌ها از output/hits و R/data/processed/corpus.jsonl و R/data/splits/test.jsonl بازحساب شدند؛ 234/234 خروجی پذیرفته‌شدهٔ C بایت‌به‌بایت برابر A است. دستور: python -m src.final_revision_audit B3 ؛ خروجی: O/arithmetic_audit.stdout.txt، کلید B3. باگ عددی مشاهده نشد؛ ستون جدول تغییر نکرد.
+۳. ویرایش‌های paper/paper_en_ieee.tex؛ قبل → بعد
+Abstract و Conclusion: بدون مقایسهٔ پوشش نزدیک B → «At the diagnostic point nearest B's coverage (0.956), C's UAR is 0.51.»؛ CSV منحنی در τ=0.55: 86/90 coverage=0.9555555555555556، 46/90 UAR=0.5111111111111111. پوشش میانگین B برابر 0.9592592592592593 است؛ این برابری دقیق پوشش نیست.
+Introduction: «auditable, single-annotator labels» → «archived construction labels»؛ ادعای هویت برچسب‌گذار حذف شد.
+III-D: «report a label-free strict rule: the canonical refusal alone» → «Strict abstention is a textual rule: the refusal sentence must constitute the entire output, not human judgment.»؛ استثناهای prefix/punctuation/bracket citations باقی‌اند؛ «not automatically assigned human labels» → «not semantic verdicts».
+IV-E: Claude، «26/30 (87%; κ=0.73)» و نمونهٔ «70%; κ=0.13» → «The legacy Claude comparison lacks a version, prompt and date; it is unverifiable, not used for any claim.»؛ منبع رکورد قبلی: R/reports/test_judge_validation_sample.json و O/before_paper_en_ieee.tex.
+V-B: جملهٔ 19 بدون تطبیق با تغییر نرخ‌ها → جملهٔ تطبیق 24=19+5 با تفکیک IE/answerable و fuzzy/lenient، مطابق B2.
+V-B: «B-minus-C IE gains» → «C's UAR reduction relative to B»؛ اعداد و فاصله‌ها ثابت‌اند.
+V-B: بدون توضیح citation tie → «C filters A's outputs, not B's; B and C's equal printed citation precision (60.3%) is a rounding coincidence of their per-seed micro means, not shared outputs.»
+CPU: split/n نامشخص و «differs by 28 points» → TEST، seed 1، n=180 (90/90)، 55/90 IE و 62/90 answerable؛ اختلاف GPU-mean با CPU-seed-1 برابر 28.51851851851851 واحد درصد، در متن 28.5؛ بدون انتساب علّی به runtime. seed 2 ناقص: 72/176 تصمیم مشترک تغییر کرده‌اند.
+CPU منبع: R/../results/_archive_cpu_llamacpp/predictions/prompted_test_seed{1,2}.jsonl و seed1.meta.json؛ دستور: python -m src.final_revision_audit context. سؤال‌ها/برچسب‌های ساخت/ترتیب با GPU TEST یکسان و template_hash هر دو 0b36f2cf27d1f546 است؛ شرط جایگزینی با «not directly comparable» برقرار نبود؛ quantisation/runtime/seed aggregation همچنان مخدوش‌کننده‌اند.
+V-C: «still refuses five IE items ... giving 0.941» → IE answers=84,85,85؛ امتناع اضافهٔ A در seed 1؛ mean=254/270=0.941؛ مطابق B1.
+Limitations (iii)/(iv): «unrepresentative legacy validation» → «unverifiable legacy validation»؛ «runtime and seed» → «runtime and seed aggregation on the same TEST set».
+Limitations (vi): «Only 15 DEV candidates have one author's labels» → «The 34 review candidates carry model-suggested labels only for the present claims; no verified human labels exist yet. Fifteen pre-existing DEV cells match those suggestions; their provenance is unverified and they are not used.»
+Conclusion آخر: «The base archive is available ... publication of this revision pending» → «The revised manuscript and supplements will be released at https://github.com/MRAVLM/evidence-aware-persian-rag upon acceptance.»
+Table I caption: «Section V-F» → «Section V-E» برای Latency and Memory. Table IV/caption تغییر عددی ندارد: A=500+40=540؛ B=458+82=540؛ C=297+243=540؛ منبع M/taxonomy_per_item.csv؛ دستور python -m src.final_revision_audit taxonomy.
+۴. خروجی چک‌ها
+python src/verify_numbers.py → 97/97، exit=0؛ O/verify_numbers.stdout.txt. کنترل‌های τ=0.10، پوشش نزدیک B و شمارش 24 تغییر اضافه شدند؛ خطا اکنون exit غیرصفر می‌دهد.
+python src/check_tables.py → 125/125، exit=0؛ O/check_tables.stdout.txt. python src/check_table1.py → 9/9 PASS، exit=0؛ O/check_table1.stdout.txt.
+python -m unittest discover -s tests -v → Ran 38 tests; OK (skipped=1)؛ 37/38 پاس، 1 skipped به علت نبود HUMAN_DEV_LABELS؛ exit=0؛ O/unit_tests.stderr.txt.
+python -m src.check_review_supplement → 28/29، exit=1؛ O/review_supplement.stdout.txt: «FAIL historical input hashes: 191 files; changed=['results/measurement_revision_v1/article_revision_log.md', 'results/measurement_revision_v1/stage_status.csv']». manifest تاریخی دست‌نخورده است.
+Tectonic: ../.tmpbuild/msvc/tectonic.exe --only-cached --keep-logs --outdir ../.tmpbuild/final_revision_2026-12-11_v3 paper_en_ieee.tex، cwd=R/paper، exit=0؛ O/build_final.stdout.txt و O/build_final.stderr.txt؛ 6 صفحه؛ overfull=0، missing character=0، undefined reference=0؛ منبع R/paper/paper_en_ieee.log.
+python src/audit_pdf_fonts.py paper/paper_en_ieee.pdf → Embedded fonts: 7/7; pages: 6؛ Termes=29120/29191 chars (99.8%)؛ O/fonts.stdout.txt. پیش‌درآمد تنظیم فونت/حاشیه/فاصلهٔ خط تغییر نکرد: O/source_versions.json، layout_preamble_unchanged=true. هیچ ساخت 7صفحه‌ای یا فشرده‌سازی برای صفحه‌بندی رخ نداد.
+grep -nE 'Fig. 2|Fig. 3|old draft|settles it|misjudgment|is not supported' O/final_pdftotext_utf8.txt → stdout=0 bytes، stderr=0 bytes، exit=1؛ 6/6 الگو غایب؛ O/grep.stdout.txt و O/checks_final.json.
+SUBMISSION_CHECKLIST.md، M/stage_status.csv، M/article_revision_log.md: هش md5 و text sha256 نهایی در 3/3 فایل وجود دارند؛ O/required_document_hash_checks.json. داده‌ها/پیش‌بینی‌ها/صفحات annotation محافظت‌شده: 118/118 بدون تغییر؛ O/protected_inputs_audit.json.
+۵. عین متن PDF؛ منبع O/final_pdftotext_utf8.txt و O/pdf_excerpts.json؛ لیگاتورها و فاصله‌ها اصلاح نشده‌اند. پاراگراف‌های شکسته با float به دو قطعه نقل می‌شوند؛ متن جدولِ میان آن‌ها جزو پاراگراف نیست.
+Abstract:
+Abstract—Small quantised generators often answer without suﬀicient retrieved evidence. We study transparent retrieval-score thresholds for Persian RAG, not a new multi-feature architecture. A baseline (A) and a prompted abstainer (B) share BGE-M3 retrieval over 304 Persian Wikipedia articles; a gate (C) filters A’s archived answers using replayed scores. On 180 test questions (90 answerable, 90 insuﬀicient-evidence), mean unsupported-answer rates (UAR) over three generator seeds are 0.996, 0.896 and 0.178, at answerable coverage 1.000, 0.959 and 0.689. These use the archived refusal detector; requiring a standalone refusal raises B’s UAR to 0.956. At the diagnostic point nearest B’s coverage (0.956), C’s UAR is 0.51. At diagnostic matched coverage 0.700, relevance alone reaches UAR 0.222 versus the gate’s 0.178, four questions of 90, without clear evidence of a multi-feature advantage. In a post-hoc construction check, C’s UAR is 14/52 on IE questions without an absent-term list and 2/38 with one; composition and lexical construction bias remain concerns. A separate single-run cross-backend test recomputed embeddings, retrieval and the gate, then generated live answers: 180/180 gate decisions matched the archive and mean end-to-end test latency was 0.398 s/query. Sampled GPU use rose 2076 MiB above its measured baseline; this is not a full process-memory profile or a byte-identical reproduction. Judge acceptance is exploratory, not human-validated accuracy. The defensible result is an inspectable abstention trade-off in this fixed-corpus setting, not a general deployment-eﬀiciency or domain-transfer claim.
+III-D:
+D. Detecting Abstentions in Generated Text
+B’s archived detector uses canonical, fuzzy (similarity ≥ 0.75) and lenient refusal matches. Fuzzy/lenient matches are rejected with citations, contrast cues or more than 350 characters, but a canonical match anywhere counts even if an answer precedes it. We retain this flawed rule for historical comparability. Strict abstention is a textual rule: the refusal sentence must constitute the entire output, not human judgment. A template prefix, punctuation and bracket citations are ignored. This rule can reject even the missing-information explanation permitted by B’s prompt; it is sensitivity analysis, not semantic ground truth. The 34 review candidates have measured shapes refusal_only, refusal_then_content or answer_then_refusal, not semantic verdicts.
+V-B first paragraph part 1 (before Table I float):
+Table I supports H1 under the dataset labels: A answers 269/270 IE instances (UAR 0.996±0.006) and refuses no answerable one. H2 is detector-sensitive: B reaches 0.896±0.006, a paired gain of +0.100 ([0.03, 0.17] in each seed), at coverage 0.959±0.042. Requiring a standalone refusal raises B’s UAR to 0.956 and coverage to 0.989; 19 test outputs contain the canonical refusal plus other text. The 24 changed decisions (16 IE, eight answerable) comprise those 19 outputs (13 IE,
+V-B first paragraph part 2 (after Table I float):
+six answerable) plus five noncanonical matches (three IE, two answerable; four fuzzy, one lenient). H3 is supported as an offline decision comparison: C reaches 0.178 UAR at coverage 0.689; C’s UAR reduction relative to B is +0.711, +0.722, +0.722, with intervals [0.60, 0.81], [0.62, 0.82], [0.62, 0.82] (𝑛 = 90). B retains 0.22–0.30 more coverage. Under the strict text rule, C is unchanged and the reduction is +0.778 per seed at 0.28–0.31 less coverage. At the diagnostic operating point nearest B’s coverage, C’s UAR is 0.51; this comparison moves the test threshold and is not a separately validated deployment policy. C filters A’s outputs, not B’s; B and C’s equal printed citation precision (60.3 %) is a rounding coincidence of their per-seed micro means, not shared outputs.
+V-C first paragraph:
+C. UAR–Coverage Operating Curve
+Fig. 1 plots two class-conditional rates, not selective risk among accepted answers. C reaches UAR 0.511 at answerable coverage 0.956 (nearest B’s), 0.378 at 0.889, 0.178 at 0.689 (𝜏∗ = 0.75), 0.100 at 0.589 and 0.011 at 0.189. At 𝜏 = 0.10, the lowest threshold searched, it accepts 84, 85 and 85 of 90 IE items in seeds 1–3 (UAR 0.933, 0.944 and 0.944), with coverage 1.000 in every seed. The gate blocks five IE items per seed; seed 1 inherits one further refusal from A. The threeseed mean UAR is therefore 254/270 = 0.941, against B’s 0.896; no searched threshold accepts everything. The curve is descriptive of this test set. A deployment operating point needs independent calibration, not selection from this curve.
+Limitations part 1 (before Table V float):
+F. Limitations
+Six limits qualify the results. (i) Construction validity: answer-term absence in IE design and question-term overlap in the gate are distinct but related lexical proxies. The 52item search-note subset does not eliminate this bias, and subtype composition differs. (ii) Scope: one 304-article corpus, near-saturated retrieval, no conflicting-evidence class and no external-domain test. (iii) Judging: a small same-family judge, unverifiable legacy validation, uncertain masking and no human accuracy or inter-annotator agreement; new review queues are not completed annotations. (iv) Configuration: B’s UAR of 0.896 here versus 0.611 in the archive confounds quantisation, runtime and seed aggregation on the same TEST set; a crossed design is still needed. (v) Execution: Table I remains an offline filter on A with replayed scores. The separate Ollama F16 run recomputes embeddings, retrieval and gate features and shows high decision agreement, but is not byte-identical to the archived HuggingFace FP32 backend. Its GPU memory is sampled system-wide and its RSS omits Ollama’s CPU
+Limitations part 2 (after Table V float):
+processes; the single run cannot establish a general peakmemory or latency claim. (vi) Decisions: the archived detector can hide answers containing refusals, while the strict rule can count permitted missing-information explanations as answers. The 34 review candidates carry model-suggested labels only for the present claims; no verified human labels exist yet. Fifteen pre-existing DEV cells match those suggestions; their provenance is unverified and they are not used. Three seeds measure generator sampling, not independent datasets; out-ofcorpus means absent here, not false in the world.
+Conclusion last sentence:
+The revised manuscript and supplements will be released at https://github. com/MRAVLM/evidence-aware-persian-rag upon acceptance.
+Table IV caption:
+TABLE IV AUTOMATIC PRIMARY-ERROR PROXIES UNDER THE SPAN-GOLD RULE OF SECTION IV-A AND ARCHIVED REFUSAL DETECTOR, SUMMED OVER THREE SEEDS (540 ITEM-INSTANCES PER SYSTEM; ONE TYPE EACH). THE THREE “RETRIEVAL FAILURES” PER SYSTEM LACK AN EXACT SPAN, NOT NECESSARILY EQUIVALENT EVIDENCE; 40, 82 AND 243 INSTANCES HAVE NO FLAGGED PRIMARY ERROR.
+۶. وضعیت مخزن
+git status --short --branch:
+## main...origin/main [ahead 4]
+ M CITATION.cff
+ M README.md
+ M SUBMISSION_CHECKLIST.md
+ M paper/paper_en_ieee.pdf
+ M paper/paper_en_ieee.tex
+ M reports/review_response_2026-12-10_fa.md
+ M results/measurement_revision_v1/article_revision_log.md
+ M results/measurement_revision_v1/stage_status.csv
+ M src/audit_pdf_fonts.py
+ M src/check_tables.py
+ M src/verify_numbers.py
+?? reports/live_e2e_2026-12-11.md
+?? results/final_revision_2026-12-11/
+?? results/live_e2e_2026-12-11_v1/
+?? results/live_e2e_smoke_v1/
+?? src/final_revision_audit.py
+?? src/live_end_to_end.py
+?? tests/test_final_revision_audit.py
+?? tests/test_live_end_to_end.py
+git log --oneline -5:
+5686868 Record the review response and the submission state that follows from it
+4ee0f56 Answer the review in the paper and rebuild the PDF from cached TeX
+377e707 Mark the legacy derivations and align two checks with the repaired wording
+6634861 Add the no-download review analyses, masked queues and their audit
+ca3a7b6 Label the fifteen development rows and keep the paper honest about it
+git ls-remote --symref origin HEAD refs/heads/main:
+ref: refs/heads/main	HEAD
+ca3a7b6ced0aae68726d44a7ef00fb698d17cfe6	HEAD
+ca3a7b6ced0aae68726d44a7ef00fb698d17cfe6	refs/heads/main
+منبع خروجی‌ها: O/git_status.txt، O/git_log.txt، O/git_ls_remote.txt. commit عمومیِ خوانده‌شده در شیء محلی فاقد results/review_revision_2026-12-10_v3 و results/live_e2e_2026-12-11_v1 است؛ دستور محلی git ls-tree -r --name-only ca3a7b6ced0aae68726d44a7ef00fb698d17cfe6 -- <path> برای هر دو خروجی خالی داشت؛ O/remote_content_proof.json.
+push اجرا نشد؛ دستور صرفاً ثبت‌شده: git push origin main . fetch، force-push یا تغییر remote اجرا نشد؛ اصلاحات این نوبت commit نشده‌اند؛ پیش‌نیاز پشتیبان محلی در بخش ۱ ثبت است.
+۷. اندازه‌گیری‌نشده‌ها و موارد باز
+جملهٔ مطلق درخواستی «no human labels exist yet» عیناً درج نشد: 15 سلول DEV از قبل در human_label پر بودند و با پیشنهادها یکسان‌اند؛ 0/19 سلول TEST پر است. هویت/تأیید مستقل منشأ آن 15 مقدار: اندازه‌گیری نشد. هیچ سلول annotation پر، خالی یا بازنویسی نشد؛ ادعای برچسب انسانی معتبر مبنا قرار نگرفت.
+دقت معنایی انسانی، توافق برچسب‌گذاران، نسخه/پرامپت/تاریخ Claude، آزمایش تازهٔ مدل، تکرار اندازه‌گیری deployment و حافظهٔ process-attributed کل پشته: اندازه‌گیری نشد. اعداد live قبلی از R/results/live_e2e_2026-12-11_v1/summary.json حفظ شده‌اند؛ زیرگروه‌ها از R/results/review_revision_2026-12-10_v3/ie_subset_metrics.csv؛ سایر نرخ‌های تاریخی از R/results/recomputed.json. این نوبت مدل اجرا یا بارگیری نشد.
+پیمایش C:/D:/H:/M: شامل 476395 پوشه؛ 140 خطای دسترسی و 78 پوشهٔ reparse ردشده؛ محتوای این مسیرها اندازه‌گیری نشد. O/disk_inventory_before.json فهرست خطاها/مسیرها را دارد؛ جامعیت برای قسمت‌های غیرقابل‌دسترسی ادعا نمی‌شود.
+هش متنی به ابزار وابسته است: Git/Xpdf 4.00 با -enc UTF-8 خروجی UTF-8 نامعتبر برای نویسه‌های ریاضی تولید می‌کند؛ هش اولیهٔ آن ابزار 08424c13799c30a943d90775439eb3ebfbef4bc4d2dd79c3bb2bc598ddd926ff بود. هویت‌های اصلی گزارش با 4.06 و UTF-8 معتبرند؛ فایل‌های extractor_0_* و extractor_1_* در O محفوظ‌اند.
+هش‌چک تاریخی supplement به علت دو سند به‌روزشده همچنان FAIL است؛ 189/191 ورودی تاریخی یکسان‌اند. هش مرجع عوض یا چک تضعیف نشد. لاگ ساخت 7 underfull hbox و 1 underfull vbox و stderr هشدار «Fontconfig error: Cannot load default config file» دارد؛ این‌ها صفر گزارش نشده‌اند.

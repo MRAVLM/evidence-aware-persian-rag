@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "token": "<ROOT>",
+  "operation": "Byte-only replacement of the two authorised machine prefixes; separators may be backslash or forward slash; no suffix/content/newline rewriting",
+  "originals_backup_id": "redaction_release_20261212_v1/originals (external, private, never stage)",
+  "historical_reference_manifest": "results/review_revision_2026-12-10_v3/historical_inputs_sha256.json",
+  "historical_reference_manifest_sha256": "60eb47f71fdf288f3225489af37c598ac594c3c7b48bb32d3210e87fb56fafb4",
+  "files": [
+    {
+      "path": "SUBMISSION_CHECKLIST.md",
+      "sha256_before": "03dd70f93fa3615d909eb8c548f7320597c8531ba6fbbdbf9afe00ab03e89b7b",
+      "sha256_after": "9cb099163f66d99378dd8c0a522a11ed3effb1cfb065c952c4526516d80fc08f",
+      "replacements": 1,
+      "bytes_before": 13509,
+      "bytes_after": 13502,
+      "structure_before_and_after": {
+        "format": "text"
+      }
+    },
+    {
+      "path": "results/measurement_revision_v1/article_revision_log.md",
+      "sha256_before": "adfa7659a612ad4453e185f34ad2a79c6279bbafbb471e0445ad48f321bb2ea2",
+      "sha256_after": "f7ba16219589a4ad94cf76e41c7ab044537e042003a5d088b6b8ee970748ce22",
+      "replacements": 1,
+      "bytes_before": 27353,
+      "bytes_after": 27346,
+      "structure_before_and_after": {
+        "format": "text"
+      }
+    },
+    {
+      "path": "results/measurement_revision_v1/raw/delivery.command.json",
+      "sha256_before": "78dd27d43a0b6a7f887ca2ddb49aa8649e5617c2d5d273cdb6d82ad9a1e3bd8c",
+      "sha256_after": "f2b5b192a5e2e6ff3475f547892460ebfc38532f7be6077e1460bf7c3196091f",
+      "replacements": 1,
+      "bytes_before": 179,
+      "bytes_after": 170,
+      "structure_before_and_after": {
+        "format": "json",
+        "parsed": true
+      }
+    },
+    {
+      "path": "results/measurement_revision_v1/raw/lenient_tests.command.json",
+      "sha256_before": "dd68263de34c3a6b7b66300e313f09a687102ba050b08510b952c7165047daa9",
+      "sha256_after": "2d1ab2638c22b51a244d8ea80cb377acd21da9042ecb34ccff7dc3091076bc73",
+      "replacements": 1,
+      "bytes_before": 171,
+      "bytes_after": 162,
+      "structure_before_and_after": {
+        "format": "json",
+        "parsed": true
+      }
+    },
+    {
+      "path": "results/measurement_revision_v1/raw/preservation_final.command.json",
+      "sha256_before": "903dc68e2b1c21774c256a8ba746de67ce1b78fc27f01fb071a48c05fc0d55bc",
+      "sha256_after": "00b5abb1180643cf29540cd86b16293ac9b788c4e84aecf0e27a3f8b05723b66",
+      "replacements": 1,
+      "bytes_before": 202,
+      "bytes_after": 193,
+      "structure_before_and_after": {
+        "format": "json",
+        "parsed": true
+      }
+    },
+    {
+      "path": "results/measurement_revision_v1/raw/recompute.command.json",
+      "sha256_before": "b87cb858d655a25e90d33a3dc834e4adca7527e0b5787c69beda7abb44a33bd2",
+      "sha256_after": "f069f5f77b3d8133aefb7d19b6224f6397d5f4b2fd4038be62be81db132412ac",
+      "replacements": 1,
+      "bytes_before": 193,
+      "bytes_after": 184,
+      "structure_before_and_after": {
+        "format": "json",
+        "parsed": true
+      }
+    },
+    {
+      "path": "results/measurement_revision_v1/raw/tables.command.json",
+      "sha256_before": "3a63cf1d30c06606174b4725e35216bbaa2e1f505697bf768ffef5230faa36b0",
+      "sha256_after": "1b1bb9ca548d8ba61cfa9e87fe9c82eb0a91386e7f9c5498a5904e1aacaa1565",
+      "replacements": 1,
+      "bytes_before": 194,
+      "bytes_after": 185,
+      "structure_before_and_after": {
+        "format": "json",
+        "parsed": true
+      }
+    },
+    {
+      "path": "results/measurement_revision_v1/raw/unit_tests.command.json",
+      "sha256_before": "89ab061dcc7b7656ea1e7ae7ddec1977ad748bef3e8c53606a8aece2fa6a7cac",
+      "sha256_after": "304401a0ef22902714c5b2257aea71bad7d49786927ce22e49747e7bdfbdefa7",
+      "replacements": 1,
+      "bytes_before": 216,
+      "bytes_after": 207,
+      "structure_before_and_after": {
+        "format": "json",
+        "parsed": true
+      }
+    },
+    {
+      "path": "results/measurement_revision_v1/raw/variant_supplement.command.json",
+      "sha256_before": "80625136b42ba5880e6d19b7ee69f91fdf02396b6df957ea6e4c1c099015982e",
+      "sha256_after": "2cc1b85cf56e99a6d7a68cc885ba2578dcde6719d5c46cbed94e4085c7952b54",
+      "replacements": 1,
+      "bytes_before": 182,
+      "bytes_after": 173,
+      "structure_before_and_after": {
+        "format": "json",
+        "parsed": true
+      }
+    },
+    {
+      "path": "results/measurement_revision_v1/vector_inventory.json",
+      "sha256_before": "fa9cfe4b8f1a115a7e49946e4713bae2e2e28fa3837606a0411738432453594b",
+      "sha256_after": "3c66b66d7398283fa2e102d9b73eea3d5386e53a984089f6fb0e0973a8eca495",
+      "replacements": 1,
+      "bytes_before": 318,
+      "bytes_after": 309,
+      "structure_before_and_after": {
+        "format": "json",
+        "parsed": true
+      }
+    },
+    {
+      "path": "results/measurement_revision_v2_rerun/vector_inventory.json",
+      "sha256_before": "fa9cfe4b8f1a115a7e49946e4713bae2e2e28fa3837606a0411738432453594b",
+      "sha256_after": "3c66b66d7398283fa2e102d9b73eea3d5386e53a984089f6fb0e0973a8eca495",
+      "replacements": 1,
+      "bytes_before": 318,
+      "bytes_after": 309,
+      "structure_before_and_after": {
+        "format": "json",
+        "parsed": true
+      }
+    }
+  ],
+  "binary_files_excluded_from_staging": []
+}

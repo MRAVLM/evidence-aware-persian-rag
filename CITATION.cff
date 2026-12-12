@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this paper, its questions or its measurement code, please cite it as below."
-title: "Evidence-Aware Abstention in Local Persian Retrieval-Augmented Generation"
+title: "Transparent Retrieval Thresholds for Abstention in Local Persian RAG: A Controlled Replay-Based Evaluation"
 type: software
 authors:
   - family-names: Marjani
@@ -19,10 +19,11 @@ keywords:
   - Persian NLP
 abstract: >-
   Paper, question set, prompts, configurations, raw predictions and the scripts behind every
-  table and figure of a controlled evaluation of evidence-aware abstention in local Persian
-  retrieval-augmented generation. Three systems share one BGE-M3 retriever over 304 Persian
+  table and figure of a controlled replay-based evaluation of abstention in local Persian
+  retrieval-augmented generation. Three systems share archived BGE-M3 retrieval over 304 Persian
   Wikipedia articles: a baseline that always answers, a prompt-only abstainer, and a
-  model-free gate that abstains below a development-tuned threshold. Code is released under
+  parameter-free gate that filters the baseline outputs below a development-tuned threshold.
+  General full-stack deployment cost and human-validated accuracy remain unmeasured. Code is released under
   MIT; the data, including the questions and the retrieved evidence, under CC BY-SA 4.0
   (see DATA_LICENSE). The 73 headline numbers and the 119 printed table cells are re-derived
   from the archived results on every push by .github/workflows/checks.yml.

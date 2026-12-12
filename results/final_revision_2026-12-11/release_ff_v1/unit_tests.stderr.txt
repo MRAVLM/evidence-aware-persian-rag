@@ -1,0 +1,55 @@
+test_bom_and_mixed_embedded_newlines_are_preserved (test_dev_label_audit.DevLabelByteTests.test_bom_and_mixed_embedded_newlines_are_preserved) ... ok
+test_empty_final_field_without_final_newline (test_dev_label_audit.DevLabelByteTests.test_empty_final_field_without_final_newline) ... ok
+test_missing_or_duplicate_key_is_rejected (test_dev_label_audit.DevLabelByteTests.test_missing_or_duplicate_key_is_rejected) ... ok
+test_newline_mutation_is_rejected (test_dev_label_audit.DevLabelByteTests.test_newline_mutation_is_rejected) ... ok
+test_only_authorised_cell_is_cleared (test_dev_label_audit.DevLabelByteTests.test_only_authorised_cell_is_cleared) ... ok
+test_other_column_mutation_is_rejected (test_dev_label_audit.DevLabelByteTests.test_other_column_mutation_is_rejected) ... ok
+test_quoted_label_keeps_empty_quotes (test_dev_label_audit.DevLabelByteTests.test_quoted_label_keeps_empty_quotes) ... ok
+test_test_key_cannot_be_cleared (test_dev_label_audit.DevLabelByteTests.test_test_key_cannot_be_cleared) ... ok
+test_canonical_count_excludes_five_other_changes (test_final_revision_audit.FinalRevisionTests.test_canonical_count_excludes_five_other_changes) ... ok
+test_citation_tie_is_rounded_not_exact (test_final_revision_audit.FinalRevisionTests.test_citation_tie_is_rounded_not_exact) ... ok
+test_cpu_archive_uses_same_test_questions (test_final_revision_audit.FinalRevisionTests.test_cpu_archive_uses_same_test_questions) ... ok
+test_lowest_threshold_counts_are_per_seed (test_final_revision_audit.FinalRevisionTests.test_lowest_threshold_counts_are_per_seed) ... ok
+test_lowest_threshold_mean_is_not_five_over_ninety (test_final_revision_audit.FinalRevisionTests.test_lowest_threshold_mean_is_not_five_over_ninety) ... ok
+test_taxonomy_totals_include_unflagged (test_final_revision_audit.FinalRevisionTests.test_taxonomy_totals_include_unflagged) ... ok
+test_abstract_limit_and_retained_rates (test_live_alignment.LiveAlignmentTests.test_abstract_limit_and_retained_rates) ... ok
+test_forward_slash_path_redaction (test_live_alignment.LiveAlignmentTests.test_forward_slash_path_redaction) ... ok
+test_json_path_redaction_preserves_measurement_values (test_live_alignment.LiveAlignmentTests.test_json_path_redaction_preserves_measurement_values) ... ok
+test_rounding_sentence_moved_without_duplication (test_live_alignment.LiveAlignmentTests.test_rounding_sentence_moved_without_duplication) ... ok
+test_dev_fit_is_explicit_and_test_independent (test_live_end_to_end.LiveGateTests.test_dev_fit_is_explicit_and_test_independent) ... ok
+test_raw_features_use_live_vectors_and_cue_sentences (test_live_end_to_end.LiveGateTests.test_raw_features_use_live_vectors_and_cue_sentences) ... ok
+test_topk_returns_descending_cosine (test_live_end_to_end.LiveGateTests.test_topk_returns_descending_cosine) ... ok
+test_bootstrap_reestimates_quantile (test_measurement_fixes.AblationTests.test_bootstrap_reestimates_quantile) ... ok
+test_d_really_excludes_conflict (test_measurement_fixes.AblationTests.test_d_really_excludes_conflict) ... ok
+test_e_includes_conflict (test_measurement_fixes.AblationTests.test_e_includes_conflict) ... ok
+test_ties_are_reported_not_broken (test_measurement_fixes.AblationTests.test_ties_are_reported_not_broken) ... ok
+test_complete_span_normalization (test_measurement_fixes.GoldTests.test_complete_span_normalization) ... ok
+test_micro_macro_are_different (test_measurement_fixes.GoldTests.test_micro_macro_are_different) ... ok
+test_overlap_is_only_proxy (test_measurement_fixes.GoldTests.test_overlap_is_only_proxy) ... ok
+test_cannot_accept_missing_human_identity (test_measurement_fixes.HumanBoundaryTests.test_cannot_accept_missing_human_identity) ... ok
+test_canonical_plus_extra_is_candidate_not_label (test_measurement_fixes.HumanBoundaryTests.test_canonical_plus_extra_is_candidate_not_label) ... ok
+test_human_dev_cases (test_measurement_fixes.HumanBoundaryTests.test_human_dev_cases) ... skipped 'نیازمند ورودی کاربر: HUMAN_DEV_LABELS؛ هیچ برچسب انسانی جعل نشده'
+test_no_label_no_strict_decision (test_measurement_fixes.HumanBoundaryTests.test_no_label_no_strict_decision) ... ok
+test_arabic_output_persian_evidence (test_measurement_fixes.NumericTests.test_arabic_output_persian_evidence) ... ok
+test_legacy_digit_bug_is_exposed (test_measurement_fixes.NumericTests.test_legacy_digit_bug_is_exposed) ... ok
+test_new_number_is_still_found (test_measurement_fixes.NumericTests.test_new_number_is_still_found) ... ok
+test_persian_output_latin_evidence (test_measurement_fixes.NumericTests.test_persian_output_latin_evidence) ... ok
+test_reference_denominator_retains_invalid_refs (test_measurement_fixes.NumericTests.test_reference_denominator_retains_invalid_refs) ... ok
+test_reference_only_is_not_quantity (test_measurement_fixes.NumericTests.test_reference_only_is_not_quantity) ... ok
+test_gate_replays_exact_S_and_checks_decision (test_review_supplement.LocalValidationTests.test_gate_replays_exact_S_and_checks_decision) ... ok
+test_prompt_matches_historical_hash (test_review_supplement.LocalValidationTests.test_prompt_matches_historical_hash) ... ok
+test_remote_host_and_missing_models_never_trigger_download (test_review_supplement.LocalValidationTests.test_remote_host_and_missing_models_never_trigger_download) ... ok
+test_verdict_requires_complete_valid_word (test_review_supplement.LocalValidationTests.test_verdict_requires_complete_valid_word) ... ok
+test_duplicate_ids_rejected (test_review_supplement.SubgroupTests.test_duplicate_ids_rejected) ... ok
+test_group_is_metadata_not_score (test_review_supplement.SubgroupTests.test_group_is_metadata_not_score) ... ok
+test_human_export_is_masked_and_unlabelled (test_review_supplement.SubgroupTests.test_human_export_is_masked_and_unlabelled) ... ok
+test_judge_sample_frame_is_deduplicated (test_review_supplement.SubgroupTests.test_judge_sample_frame_is_deduplicated) ... ok
+test_paired_identical_decisions (test_review_supplement.SubgroupTests.test_paired_identical_decisions) ... ok
+test_real_subgroups_and_dev_threshold (test_review_supplement.SubgroupTests.test_real_subgroups_and_dev_threshold) ... ok
+test_refuses_to_replace_results (test_review_supplement.SubgroupTests.test_refuses_to_replace_results) ... ok
+test_wilson_edge_counts_are_not_zero_width (test_review_supplement.SubgroupTests.test_wilson_edge_counts_are_not_zero_width) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 1.718s
+
+OK (skipped=1)

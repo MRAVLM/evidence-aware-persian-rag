@@ -9,6 +9,7 @@ earlier audit reports; only from results/ and reports/.
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]   # repository root (this file lives in <root>/src/)
@@ -110,7 +111,7 @@ lo, hi = c07["ci95"]
 print("\n--- Phase 5 bootstrap, coverage 0.700 ---")
 print(f"  comparison          UAR(relevance) - UAR(gate) = {c07['uar_relevance']:.4f} - "
       f"{c07['uar_gate']:.4f} = {c07['diff']:+.4f}")
-print(f"  resampling unit     answerable item (paired over the 90 test items)")
+print("  resampling unit     question, stratified over 90 answerable and 90 IE items")
 print(f"  resamples           {c07.get('resamples')}")
 
 # The paper prints the released paired table, which reports both estimands.
@@ -201,7 +202,32 @@ chk("strict B coverage sd 0.019", 0.019, _strict["B"][3], 0.0006)
 chk("strict A UAR 1.000", 1.000, _strict["A"][0])
 chk("strict C UAR unchanged 0.178", 0.178, _strict["C"][0])
 chk("strict C coverage unchanged 0.689", 0.689, _strict["C"][1])
-chk("B answers that only append the refusal 19", 19, _append_refusal, 0.5)
+chk("B canonical-plus-content TEST outputs 19", 19, _append_refusal, 0.5)
+sys.path.insert(0, str(ROOT))
+from src.final_revision_audit import curve_summary, strict_summary
+
+_curve = curve_summary()
+for _row, _answered, _refused, _uar in zip(_curve["per_seed"], (84, 85, 85), (6, 5, 5),
+                                          (0.933, 0.944, 0.944)):
+    _seed = _row["seed"]
+    chk(f"tau=0.10 seed {_seed} answered IE {_answered}", _answered, _row["answered_ie"], 0)
+    chk(f"tau=0.10 seed {_seed} refused IE {_refused}", _refused, _row["refused_ie"], 0)
+    chk(f"tau=0.10 seed {_seed} UAR {_uar}", _uar, _row["uar"])
+    chk(f"tau=0.10 seed {_seed} coverage 1.000", 1.000, _row["coverage"])
+chk("tau=0.10 pooled answered IE 254", 254, _curve["answered_ie_pooled"], 0)
+chk("tau=0.10 mean UAR 0.941", 0.941, _curve["mean_uar"])
+chk("tau=0.10 mean coverage 1.000", 1.000, _curve["mean_coverage"])
+with (RES / "measurement_revision_v1" / "uar_coverage_operating_curve.csv").open(encoding="utf-8-sig") as fh:
+    _matched = [r for r in _csv.DictReader(fh) if float(r["tau"]) == 0.55]
+chk("C UAR at nearest B coverage 0.51", 0.51, _st.mean(float(r["uar"]) for r in _matched), 0.005)
+chk("C nearest B coverage 0.956", 0.956, _st.mean(float(r["coverage"]) for r in _matched))
+_changes = strict_summary()
+for _key, _printed in (("canonical_changes_ie", 13), ("canonical_changes_answerable", 6),
+                       ("noncanonical_changes_ie", 3), ("noncanonical_changes_answerable", 2),
+                       ("changed_instances", 24)):
+    chk(f"strict B {_key} {_printed}", _printed, _changes[_key], 0)
+chk("strict B changed IE instances 16", 16, _changes["deltas"]["uar"]["changed_instances"], 0)
+chk("strict B changed answerable instances 8", 8, _changes["deltas"]["coverage"]["changed_instances"], 0)
 with open(RES / "measurement_revision_v1" / "paired_C_vs_B_strict.csv", encoding="utf-8-sig") as fh:
     _sp = [row for row in _csv.DictReader(fh) if row["definition"] == "strict_rule"]
 for _row in _sp:
@@ -218,3 +244,4 @@ for label, paper, computed, tol in rows:
     bad += not ok
     print(f"  {'PASS' if ok else 'FAIL'}  {label:44s} paper {paper:>9.4f}  computed {computed:>9.4f}")
 print(f"\n{len(rows) - bad}/{len(rows)} checks pass; {bad} fail")
+raise SystemExit(0 if bad == 0 else 1)

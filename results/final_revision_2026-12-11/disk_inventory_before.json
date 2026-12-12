@@ -1,0 +1,732 @@
+{
+  "roots": [
+    "C:\\",
+    "D:\\",
+    "H:\\",
+    "M:\\"
+  ],
+  "directories": 476395,
+  "pdfs": [
+    {
+      "path": "<ROOT>\\.archive_local\\outdated_paper_versions\\paper_en_ieee.pdf",
+      "bytes": 248668,
+      "md5": "c6ac8b48ed44cefaae9a6aaabd64bd82",
+      "mtime": "2026-12-05T11:31:31"
+    },
+    {
+      "path": "<ROOT>\\.tmpbuild\\buildcheck2\\paper_en_ieee.pdf",
+      "bytes": 254191,
+      "md5": "ca2442239546a5f370a57fadce34e023",
+      "mtime": "2026-12-07T14:51:23"
+    },
+    {
+      "path": "<ROOT>\\.tmpbuild\\buildcheck3\\paper_en_ieee.pdf",
+      "bytes": 253650,
+      "md5": "9c887568cba6e677c15925c4bfcb8460",
+      "mtime": "2026-12-07T14:54:10"
+    },
+    {
+      "path": "<ROOT>\\.tmpbuild\\buildcheck4\\paper_en_ieee.pdf",
+      "bytes": 252940,
+      "md5": "9c452b936772502a9a87dc6d98f9b5ef",
+      "mtime": "2026-12-07T14:55:02"
+    },
+    {
+      "path": "<ROOT>\\.tmpbuild\\buildcheck5\\paper_en_ieee.pdf",
+      "bytes": 239745,
+      "md5": "2f0d6574496ebcf3a31b434e828e6377",
+      "mtime": "2026-12-07T15:01:31"
+    },
+    {
+      "path": "<ROOT>\\.tmpbuild\\buildcheck\\paper_en_ieee.pdf",
+      "bytes": 248668,
+      "md5": "1eaa55f6129bd99e699cf2fa9690c69f",
+      "mtime": "2026-12-05T12:39:54"
+    },
+    {
+      "path": "<ROOT>\\.tmpbuild\\buildcheck_c7\\paper_en_ieee.pdf",
+      "bytes": 239636,
+      "md5": "13b80f21d45d0103797f801cf415be4f",
+      "mtime": "2026-12-07T16:03:16"
+    },
+    {
+      "path": "<ROOT>\\.tmpbuild\\final_check\\paper_en_ieee.pdf",
+      "bytes": 239636,
+      "md5": "f5151fd524ed61903e272dade88dd6cf",
+      "mtime": "2026-12-08T15:17:36"
+    },
+    {
+      "path": "<ROOT>\\.tmpbuild\\final_revision_2026-12-11_before\\paper_en_ieee.pdf",
+      "bytes": 169678,
+      "md5": "a60e0df3f216e8e0f0fbb18246c5c549",
+      "mtime": "2026-12-11T16:07:53"
+    },
+    {
+      "path": "<ROOT>\\.tmpbuild\\live_run_2026-12-11\\paper_en_ieee.pdf",
+      "bytes": 169676,
+      "md5": "53999c49553f7031708bce0688fc5f1b",
+      "mtime": "2026-12-11T15:52:20"
+    },
+    {
+      "path": "<ROOT>\\.tmpbuild\\review_build_2026-12-10_v1\\paper_en_ieee.pdf",
+      "bytes": 168533,
+      "md5": "8434ec90f7598eca5b3b18948f8df4b2",
+      "mtime": "2026-12-10T14:40:48"
+    },
+    {
+      "path": "<ROOT>\\paper\\paper_en_ieee.pdf",
+      "bytes": 169676,
+      "md5": "53999c49553f7031708bce0688fc5f1b",
+      "mtime": "2026-12-11T15:52:20"
+    }
+  ],
+  "tools": [
+    "<ROOT>\\AppData\\Local\\Programs\\@codebufffreebuff-desktop\\resources\\git\\ucrt64\\bin\\pdftotext.exe",
+    "<ROOT>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\poppler\\Library\\bin\\pdfinfo.exe",
+    "C:\\Program Files\\Git\\mingw64\\bin\\pdftotext.exe",
+    "<ROOT>\\.tmpbuild\\tectonic.exe",
+    "<ROOT>\\.tmpbuild\\msvc\\tectonic.exe"
+  ],
+  "errors": [
+    {
+      "path": "C:\\Windows\\WUModels",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\WUModels'"
+    },
+    {
+      "path": "C:\\Windows\\Temp\\vmware-SYSTEM",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\Temp\\\\vmware-SYSTEM'"
+    },
+    {
+      "path": "C:\\Windows\\Tasks\\360Disabled",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\Tasks\\\\360Disabled'"
+    },
+    {
+      "path": "C:\\Windows\\SysWOW64\\Tasks",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\SysWOW64\\\\Tasks'"
+    },
+    {
+      "path": "C:\\Windows\\SysWOW64\\sru",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\SysWOW64\\\\sru'"
+    },
+    {
+      "path": "C:\\Windows\\SysWOW64\\Recovery\\Settings",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\SysWOW64\\\\Recovery\\\\Settings'"
+    },
+    {
+      "path": "C:\\Windows\\SysWOW64\\NetworkList",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\SysWOW64\\\\NetworkList'"
+    },
+    {
+      "path": "C:\\Windows\\SysWOW64\\Msdtc",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\SysWOW64\\\\Msdtc'"
+    },
+    {
+      "path": "C:\\Windows\\SysWOW64\\Configuration",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\SysWOW64\\\\Configuration'"
+    },
+    {
+      "path": "C:\\Windows\\SysWOW64\\config",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\SysWOW64\\\\config'"
+    },
+    {
+      "path": "C:\\Windows\\SysWOW64\\Com\\dmp",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\SysWOW64\\\\Com\\\\dmp'"
+    },
+    {
+      "path": "C:\\Windows\\SystemTemp",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\SystemTemp'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\WebThreatDefSvc",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\WebThreatDefSvc'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\WDI",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\WDI'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\wbem\\MOF",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\wbem\\\\MOF'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\Tasks",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\Tasks'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\sru",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\sru'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\spool\\SERVERS",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\spool\\\\SERVERS'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\spool\\PRINTERS",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\spool\\\\PRINTERS'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\SleepStudy",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\SleepStudy'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\Recovery\\Settings",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\Recovery\\\\Settings'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\networklist",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\networklist'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\MsDtc",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\MsDtc'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\LogFiles\\WMI\\RtBackup",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\LogFiles\\\\WMI\\\\RtBackup'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\ias",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\ias'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\DriverState",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\DriverState'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\drivers\\DriverData",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\drivers\\\\DriverData'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\Configuration",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\Configuration'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\config",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\config'"
+    },
+    {
+      "path": "C:\\Windows\\System32\\Com\\dmp",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\System32\\\\Com\\\\dmp'"
+    },
+    {
+      "path": "C:\\Windows\\ServiceState",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\ServiceState'"
+    },
+    {
+      "path": "C:\\Windows\\ServiceProfiles\\NetworkService",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\ServiceProfiles\\\\NetworkService'"
+    },
+    {
+      "path": "C:\\Windows\\ServiceProfiles\\LocalService",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\ServiceProfiles\\\\LocalService'"
+    },
+    {
+      "path": "C:\\Windows\\ServiceProfiles\\IntelTelemetryAgent",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\ServiceProfiles\\\\IntelTelemetryAgent'"
+    },
+    {
+      "path": "C:\\Windows\\ServiceProfiles\\IntelProfileAgent",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\ServiceProfiles\\\\IntelProfileAgent'"
+    },
+    {
+      "path": "C:\\Windows\\security\\cap",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\security\\\\cap'"
+    },
+    {
+      "path": "C:\\Windows\\security\\audit",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\security\\\\audit'"
+    },
+    {
+      "path": "C:\\Windows\\Resources\\Themes\\aero\\VSCache",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\Resources\\\\Themes\\\\aero\\\\VSCache'"
+    },
+    {
+      "path": "C:\\Windows\\Provisioning\\Autopilot",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\Provisioning\\\\Autopilot'"
+    },
+    {
+      "path": "C:\\Windows\\Prefetch",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\Prefetch'"
+    },
+    {
+      "path": "C:\\Windows\\PLA\\Templates",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\PLA\\\\Templates'"
+    },
+    {
+      "path": "C:\\Windows\\PLA\\Rules",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\PLA\\\\Rules'"
+    },
+    {
+      "path": "C:\\Windows\\PLA\\Reports",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\PLA\\\\Reports'"
+    },
+    {
+      "path": "C:\\Windows\\ModemLogs",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\ModemLogs'"
+    },
+    {
+      "path": "C:\\Windows\\Minidump",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\Minidump'"
+    },
+    {
+      "path": "C:\\Windows\\Microsoft\\Windows\\Models",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\Microsoft\\\\Windows\\\\Models'"
+    },
+    {
+      "path": "C:\\Windows\\Logs\\SystemRestore",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\Logs\\\\SystemRestore'"
+    },
+    {
+      "path": "C:\\Windows\\LiveKernelReports",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\LiveKernelReports'"
+    },
+    {
+      "path": "C:\\Windows\\CSC",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\CSC'"
+    },
+    {
+      "path": "C:\\Windows\\appcompat\\UA",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\appcompat\\\\UA'"
+    },
+    {
+      "path": "C:\\Windows\\appcompat\\Programs",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\appcompat\\\\Programs'"
+    },
+    {
+      "path": "C:\\Windows\\appcompat\\Backup",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\appcompat\\\\Backup'"
+    },
+    {
+      "path": "C:\\Windows\\appcompat\\appraiser",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\appcompat\\\\appraiser'"
+    },
+    {
+      "path": "C:\\Windows\\appcompat\\AIDD",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Windows\\\\appcompat\\\\AIDD'"
+    },
+    {
+      "path": "C:\\System Volume Information",
+      "error": "[WinError 5] Access is denied: 'C:\\\\System Volume Information'"
+    },
+    {
+      "path": "C:\\ProgramData\\ZeroTier\\One\\controller.d",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\ZeroTier\\\\One\\\\controller.d'"
+    },
+    {
+      "path": "C:\\ProgramData\\Whesvc",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Whesvc'"
+    },
+    {
+      "path": "C:\\ProgramData\\VMware\\VMware USB Arbitration Service",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\VMware\\\\VMware USB Arbitration Service'"
+    },
+    {
+      "path": "C:\\ProgramData\\v4freedom\\core-service",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\v4freedom\\\\core-service'"
+    },
+    {
+      "path": "C:\\ProgramData\\Packages",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Packages'"
+    },
+    {
+      "path": "C:\\ProgramData\\NVIDIA Corporation\\NvTelemetry",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\NVIDIA Corporation\\\\NvTelemetry'"
+    },
+    {
+      "path": "C:\\ProgramData\\NVIDIA Corporation\\NVIDIA App\\NvDriverDiagnostics\\storage",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\NVIDIA Corporation\\\\NVIDIA App\\\\NvDriverDiagnostics\\\\storage'"
+    },
+    {
+      "path": "C:\\ProgramData\\Netbird",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Netbird'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender Advanced Threat Protection\\Temp\\PSScriptOutputs",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender Advanced Threat Protection\\\\Temp\\\\PSScriptOutputs'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender Advanced Threat Protection\\Task",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender Advanced Threat Protection\\\\Task'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender Advanced Threat Protection\\SenseNDR",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender Advanced Threat Protection\\\\SenseNDR'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender Advanced Threat Protection\\SenseCM",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender Advanced Threat Protection\\\\SenseCM'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender Advanced Threat Protection\\Platform",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender Advanced Threat Protection\\\\Platform'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender Advanced Threat Protection\\ImageCache",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender Advanced Threat Protection\\\\ImageCache'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender Advanced Threat Protection\\Downloads",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender Advanced Threat Protection\\\\Downloads'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender Advanced Threat Protection\\DLP",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender Advanced Threat Protection\\\\DLP'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender Advanced Threat Protection\\DataScan\\Classification",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender Advanced Threat Protection\\\\DataScan\\\\Classification'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender Advanced Threat Protection\\DataCollection",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender Advanced Threat Protection\\\\DataCollection'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender Advanced Threat Protection\\Cyber",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender Advanced Threat Protection\\\\Cyber'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender Advanced Threat Protection\\Cache",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender Advanced Threat Protection\\\\Cache'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Support",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Support'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Scans",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Scans'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Quarantine",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Quarantine'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Payloads\\None",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Payloads\\\\None'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Payloads\\Intune",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Payloads\\\\Intune'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Payloads\\Immune",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Payloads\\\\Immune'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Network Inspection System",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Network Inspection System'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Models",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Models'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\LocalCopy",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\LocalCopy'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Features",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Features'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Definition Updates\\Default",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Definition Updates\\\\Default'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Definition Updates\\Backup",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Definition Updates\\\\Backup'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Clean Store",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Clean Store'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Certificates",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Certificates'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\WSAIFabric",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WSAIFabric'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\WindowsApps",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WindowsApps'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\wfp",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\wfp'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportArchive\\NonCritical_Update;MoUpdateO_2f4efb8c7369c61f6d2b8744c30d2ced13e1e3_00000000_8af86458-ac57-43c9-9b55-ec933a206ffa",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\ReportArchive\\\\NonCritical_Update;MoUpdateO_2f4efb8c7369c61f6d2b8744c30d2ced13e1e3_00000000_8af86458-ac57-43c9-9b55-ec933a206ffa'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportArchive\\Critical_10.0.26100.10068_146bdf646a799c22e41d6e1967e1f59cd41a60_00000000_1da91afd-1a75-403f-8ac1-90a6f0c224ca",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\ReportArchive\\\\Critical_10.0.26100.10068_146bdf646a799c22e41d6e1967e1f59cd41a60_00000000_1da91afd-1a75-403f-8ac1-90a6f0c224ca'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportArchive\\AppHang_explorer.exe_bc0d2b286861e3bfe83f4b0241d4b8ca8074a9_7c5f7efa_a1b222eb-b1c5-4d67-9b16-f0547c33e379",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\ReportArchive\\\\AppHang_explorer.exe_bc0d2b286861e3bfe83f4b0241d4b8ca8074a9_7c5f7efa_a1b222eb-b1c5-4d67-9b16-f0547c33e379'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportArchive\\AppCrash_QHActiveDefense._368e84cf76a349d29ca23f82887331fdcf0bef_ebea6136_0c45dca3-79ee-48c9-b9fe-f16b2431f159",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\WER\\\\ReportArchive\\\\AppCrash_QHActiveDefense._368e84cf76a349d29ca23f82887331fdcf0bef_ebea6136_0c45dca3-79ee-48c9-b9fe-f16b2431f159'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\SystemData",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\SystemData'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Power Efficiency Diagnostics",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\Power Efficiency Diagnostics'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\PackagedEventProviders",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\PackagedEventProviders'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Models",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\Models'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\LfSvc",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\LfSvc'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\CapabilityAccessManager",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\CapabilityAccessManager'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\AppRepository",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\AppRepository'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\UOPProviders\\Microsoft.Windows.Update.AutomaticAppUpdater",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\UOPProviders\\\\Microsoft.Windows.Update.AutomaticAppUpdater'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\SmsRouter",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\SmsRouter'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Search\\Data",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Search\\\\Data'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Provisioning\\AssetCache",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Provisioning\\\\AssetCache'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Network\\Downloader",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Network\\\\Downloader'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\NetFramework\\BreadcrumbStore",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\NetFramework\\\\BreadcrumbStore'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Diagnosis",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Diagnosis'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Crypto\\SystemKeys",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Crypto\\\\SystemKeys'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Crypto\\RSA\\S-1-5-18",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Crypto\\\\RSA\\\\S-1-5-18'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Crypto\\PCPKSP\\WindowsEK",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Crypto\\\\PCPKSP\\\\WindowsEK'"
+    },
+    {
+      "path": "C:\\ProgramData\\Microsoft\\Crypto\\PCPKSP\\WindowsAIK",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Microsoft\\\\Crypto\\\\PCPKSP\\\\WindowsAIK'"
+    },
+    {
+      "path": "C:\\ProgramData\\Intel Package Cache {9FD91C5C-44AE-4D9D-85BE-AE52816B0294}",
+      "error": "[WinError 5] Access is denied: 'C:\\\\ProgramData\\\\Intel Package Cache {9FD91C5C-44AE-4D9D-85BE-AE52816B0294}'"
+    },
+    {
+      "path": "C:\\Program Files (x86)\\ASUS\\CrashReports",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Program Files (x86)\\\\ASUS\\\\CrashReports'"
+    },
+    {
+      "path": "C:\\Program Files\\WireGuard\\Data",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Program Files\\\\WireGuard\\\\Data'"
+    },
+    {
+      "path": "C:\\Program Files\\WindowsApps",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Program Files\\\\WindowsApps'"
+    },
+    {
+      "path": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\Classification\\Configuration",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Program Files\\\\Windows Defender Advanced Threat Protection\\\\Classification\\\\Configuration'"
+    },
+    {
+      "path": "C:\\Program Files\\ExpressVPN\\data\\csdk",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Program Files\\\\ExpressVPN\\\\data\\\\csdk'"
+    },
+    {
+      "path": "C:\\Program Files\\ExpressVPN\\data\\api_client",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Program Files\\\\ExpressVPN\\\\data\\\\api_client'"
+    },
+    {
+      "path": "C:\\PerfLogs",
+      "error": "[WinError 5] Access is denied: 'C:\\\\PerfLogs'"
+    },
+    {
+      "path": "C:\\found.012",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.012'"
+    },
+    {
+      "path": "C:\\found.011",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.011'"
+    },
+    {
+      "path": "C:\\found.010",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.010'"
+    },
+    {
+      "path": "C:\\found.009",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.009'"
+    },
+    {
+      "path": "C:\\found.008",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.008'"
+    },
+    {
+      "path": "C:\\found.007",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.007'"
+    },
+    {
+      "path": "C:\\found.006",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.006'"
+    },
+    {
+      "path": "C:\\found.005",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.005'"
+    },
+    {
+      "path": "C:\\found.004",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.004'"
+    },
+    {
+      "path": "C:\\found.003",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.003'"
+    },
+    {
+      "path": "C:\\found.002",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.002'"
+    },
+    {
+      "path": "C:\\found.001",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.001'"
+    },
+    {
+      "path": "C:\\found.000",
+      "error": "[WinError 5] Access is denied: 'C:\\\\found.000'"
+    },
+    {
+      "path": "C:\\Config.Msi",
+      "error": "[WinError 5] Access is denied: 'C:\\\\Config.Msi'"
+    },
+    {
+      "path": "C:\\$Recycle.Bin\\S-1-5-18",
+      "error": "[WinError 5] Access is denied: 'C:\\\\$Recycle.Bin\\\\S-1-5-18'"
+    },
+    {
+      "path": "D:\\System Volume Information",
+      "error": "[WinError 5] Access is denied: 'D:\\\\System Volume Information'"
+    },
+    {
+      "path": "H:\\System Volume Information",
+      "error": "[WinError 5] Access is denied: 'H:\\\\System Volume Information'"
+    },
+    {
+      "path": "M:\\System Volume Information",
+      "error": "[WinError 5] Access is denied: 'M:\\\\System Volume Information'"
+    }
+  ],
+  "skipped_reparse_directories": [
+    "C:\\Documents and Settings",
+    "C:\\Users\\Default User",
+    "C:\\Users\\Public\\Documents\\My Music",
+    "C:\\Users\\Public\\Documents\\My Pictures",
+    "C:\\Users\\Public\\Documents\\My Videos",
+    "C:\\Users\\New folder\\AMIR\\OneDrive",
+    "C:\\Users\\Default\\Application Data",
+    "C:\\Users\\Default\\Cookies",
+    "C:\\Users\\Default\\Local Settings",
+    "C:\\Users\\Default\\My Documents",
+    "C:\\Users\\Default\\NetHood",
+    "C:\\Users\\Default\\PrintHood",
+    "C:\\Users\\Default\\Recent",
+    "C:\\Users\\Default\\SendTo",
+    "C:\\Users\\Default\\Start Menu",
+    "C:\\Users\\Default\\Templates",
+    "C:\\Users\\Default\\Documents\\My Music",
+    "C:\\Users\\Default\\Documents\\My Pictures",
+    "C:\\Users\\Default\\Documents\\My Videos",
+    "C:\\Users\\Default\\Documents\\Documents\\My Music",
+    "C:\\Users\\Default\\Documents\\Documents\\My Pictures",
+    "C:\\Users\\Default\\Documents\\Documents\\My Videos",
+    "C:\\Users\\Default\\AppData\\Local\\Application Data",
+    "C:\\Users\\Default\\AppData\\Local\\History",
+    "C:\\Users\\Default\\AppData\\Local\\Temporary Internet Files",
+    "C:\\Users\\Default\\AppData\\Local\\Microsoft\\Windows\\Temporary Internet Files",
+    "<ROOT>\\.mysqlsh-gui",
+    "<ROOT>\\Application Data",
+    "<ROOT>\\Cookies",
+    "<ROOT>\\Local Settings",
+    "<ROOT>\\My Documents",
+    "<ROOT>\\NetHood",
+    "<ROOT>\\OneDrive",
+    "<ROOT>\\PrintHood",
+    "<ROOT>\\Recent",
+    "<ROOT>\\SendTo",
+    "<ROOT>\\Start Menu",
+    "<ROOT>\\Templates",
+    "<ROOT>\\AppData\\Roaming\\uv\\python\\cpython-3.13-windows-x86_64-none",
+    "<ROOT>\\AppData\\Local\\Application Data",
+    "<ROOT>\\AppData\\Local\\History",
+    "<ROOT>\\AppData\\Local\\Temporary Internet Files",
+    "<ROOT>\\AppData\\Local\\pnpm\\store\\v11\\projects\\91b6a0bec74661ea581045c19471e0b3",
+    "<ROOT>\\AppData\\Local\\Microsoft\\Windows\\INetCache\\Content.IE5",
+    "<ROOT>\\AppData\\Local\\Microsoft\\Windows\\INetCache\\Low\\Content.IE5",
+    "<ROOT>\\.codex\\plugins\\cache\\openai-bundled\\chrome\\latest",
+    "<ROOT>\\.bun\\install\\cache\\esprima\\4.0.1@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@vscode\\tree-sitter-wasm\\0.3.1@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.148.0-aadc61bb3f0b7304@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.148.0@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.152.0@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.152.1-aadc61bb3f0b7304@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.152.1@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.154.0@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.160.0@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.161.0@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.163.0-aadc61bb3f0b7304@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.163.0@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.164.0-aadc61bb3f0b7304@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.164.0@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.165.0-aadc61bb3f0b7304@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.165.0@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.166.0-aadc61bb3f0b7304@@@1",
+    "<ROOT>\\.bun\\install\\cache\\@openai\\codex\\0.166.0@@@1",
+    "C:\\ProgramData\\Application Data",
+    "C:\\ProgramData\\Desktop",
+    "C:\\ProgramData\\Documents",
+    "C:\\ProgramData\\Start Menu",
+    "C:\\ProgramData\\Templates",
+    "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\CurrentVersion",
+    "C:\\Program Files\\NVIDIA Corporation\\NvTelemetry\\plugin\\NvLocalizedConfig",
+    "C:\\Program Files\\NVIDIA Corporation\\NvContainer\\plugins\\User\\NvBackend",
+    "C:\\Program Files\\NVIDIA Corporation\\NvContainer\\plugins\\User\\NVIDIA App",
+    "C:\\Program Files\\NVIDIA Corporation\\NvContainer\\plugins\\Session\\NVIDIA App",
+    "C:\\Program Files\\NVIDIA Corporation\\NvContainer\\plugins\\LocalSystem\\NvCpl",
+    "C:\\Program Files\\NVIDIA Corporation\\NvContainer\\plugins\\LocalSystem\\NvTelemetry",
+    "C:\\Program Files\\NVIDIA Corporation\\NvContainer\\plugins\\LocalSystem\\ShadowPlay",
+    "C:\\Program Files\\NVIDIA Corporation\\NvContainer\\plugins\\LocalSystem\\Watchdog"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "started_utc": "2026-12-11T09:01:45+00:00",
+  "scope": "live end-to-end: embeddings, retrieval, gate features, decisions, generation",
+  "embedding_backend": "Ollama llama.cpp GGUF (F16, CLS pooling, 1024 dims); the archive used HuggingFace transformers FP32 - cross-backend test, not byte-identical vector reproduction",
+  "human_labels_read": false,
+  "dev_only_policy_fit": true,
+  "end_to_end_C": true,
+  "judge_enabled": true,
+  "source_sha256_before_run": {
+    "src/live_end_to_end.py": "05f7551222266d49a52c71e7ecab30b906b290eedd61518189edba7e3dc33370",
+    "configs/config.yaml": "a4d0f614c8f102534ce8469244ffbdfb095c37eadc20277858a6852a14df2248",
+    "data/processed/corpus.jsonl": "9bab2b7a9ce8779ddb0869f9045bf05d09beda5d5e51f26fbd42260a11461f30",
+    "data/splits/dev.jsonl": "31c9f44881336e60ea4d38cee8029ac2b489e6134051dcf59ca1537d5a23619c",
+    "data/splits/test.jsonl": "6c72f43fbe92b426231ca605f289214115242ea5b9cedb90cf5ff8634e67b942",
+    "results/predictions/evidence_aware_test_seed1.jsonl": "6536a2a7fe0ec4452d8e64c411811146a8e7d960635443bfad9d65020dadb351",
+    "results/metrics/gate_calibration.json": "06cdef699e51bf8a8bcc75a0c41a93261132cd2fb947b07f127e8697f8e56c63"
+  },
+  "host": "http://127.0.0.1:11435",
+  "unload_before_baseline": [],
+  "k": 5,
+  "alpha": 0.5,
+  "models": {
+    "embedding": {
+      "name": "bge-m3:latest",
+      "model": "bge-m3:latest",
+      "modified_at": "2026-12-10T22:40:32.0114495+03:30",
+      "size": 1157672605,
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "bert",
+        "families": [
+          "bert"
+        ],
+        "parameter_size": "566.70M",
+        "quantization_level": "F16",
+        "context_length": 8192,
+        "embedding_length": 1024,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "embedding"
+      ]
+    },
+    "generator": {
+      "name": "qwen2.5:1.5b-instruct",
+      "model": "qwen2.5:1.5b-instruct",
+      "modified_at": "2026-12-03T15:59:01.1443459+03:30",
+      "size": 986061892,
+      "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "1.5B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 1536,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools"
+      ]
+    },
+    "judge": {
+      "name": "qwen2.5:3b",
+      "model": "qwen2.5:3b",
+      "modified_at": "2026-12-09T16:09:07.6115082+03:30",
+      "size": 1929912432,
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools"
+      ]
+    }
+  }
+}

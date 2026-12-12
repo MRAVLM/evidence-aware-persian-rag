@@ -1,0 +1,47 @@
+--- annotation/labeling_sheet_coder1.csv (registered backup)
++++ annotation/labeling_sheet_coder1.csv (option B; cell-only diff)
+@@ dev:prompted:1:pilot_004 / human_label @@
+- pure_abstain
++ ""
+@@ dev:prompted:1:pilot_006 / human_label @@
+- pure_abstain
++ ""
+@@ dev:prompted:1:pilot_016 / human_label @@
+- hybrid_answer
++ ""
+@@ dev:prompted:1:pilot_017 / human_label @@
+- answer_only
++ ""
+@@ dev:prompted:1:pilot_037 / human_label @@
+- pure_abstain
++ ""
+@@ dev:prompted:1:edu1_005 / human_label @@
+- hybrid_answer
++ ""
+@@ dev:prompted:1:org1_050 / human_label @@
+- pure_abstain
++ ""
+@@ dev:prompted:1:edu2_035 / human_label @@
+- hybrid_answer
++ ""
+@@ dev:prompted:1:edu1_024 / human_label @@
+- hybrid_answer
++ ""
+@@ dev:prompted:1:edu2_029 / human_label @@
+- answer_only
++ ""
+@@ dev:prompted:1:it1_034 / human_label @@
+- hybrid_answer
++ ""
+@@ dev:prompted:1:edu1_039 / human_label @@
+- hybrid_answer
++ ""
+@@ dev:prompted:1:it2_044 / human_label @@
+- hybrid_answer
++ ""
+@@ dev:prompted:1:edu1_042 / human_label @@
+- hybrid_answer
++ ""
+@@ dev:prompted:1:it1_018 / human_label @@
+- hybrid_answer
++ ""

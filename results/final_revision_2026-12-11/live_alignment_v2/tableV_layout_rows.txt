@@ -1,0 +1,6 @@
+                                                                                  Mean latency, hist. (s)      0.95±0.10  0.91±0.02   0.44±0.04
+                                                                                  VRAM above, hist. (MiB)      1477±137   1317±130   not measured
+                                                                                  Gate replay (s/180 q)
+                                                                                  What executes (hist.)             –          –         0.002
+                                                                                  Live C latency (s/query)     –          –          0.398
+                                                                                  Live system GPU delta (MiB)  –          –          2076

@@ -1,0 +1,75 @@
+{
+  "scope": [
+    "final_revision_2026-12-11",
+    "live_e2e_2026-12-11_v1",
+    "review_revision_2026-12-10_v3"
+  ],
+  "files_with_hits": [
+    {
+      "path": "results/final_revision_2026-12-11/arithmetic_audit.stdout.txt",
+      "bytes": 11118,
+      "sha256_before": "3063db60cb4f0c582630f729712b959839de35d1b7b09f801417f5a6fae1d4ed",
+      "matches": 1
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_identity.json",
+      "bytes": 708,
+      "sha256_before": "0267738f4db9ddb77d9078b8d73d7171363d8d568fd7d44ee34e9ab37595e341",
+      "matches": 1
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_rebuild_stdout.txt",
+      "bytes": 772,
+      "sha256_before": "370a587f4e7577c2cb56c8f1ee80092b320ee2ae6970ffea066db2f4b1d257fc",
+      "matches": 3
+    },
+    {
+      "path": "results/final_revision_2026-12-11/before_source_pdf_match.json",
+      "bytes": 698,
+      "sha256_before": "89bfaf43f806b573535efd16199f31d632a5aef851a90fdd36d13efec539bb3e",
+      "matches": 2
+    },
+    {
+      "path": "results/final_revision_2026-12-11/build_final.stdout.txt",
+      "bytes": 759,
+      "sha256_before": "b8f14b071b7fe3e735e7c8452ceddb784d561ff764435e887b4e6e8f0fd6da6c",
+      "matches": 3
+    },
+    {
+      "path": "results/final_revision_2026-12-11/build_v1.stdout.txt",
+      "bytes": 760,
+      "sha256_before": "3624476984a4c210ebf9249d47d11571049df9ab5a668f4f0e04d976215f42ee",
+      "matches": 3
+    },
+    {
+      "path": "results/final_revision_2026-12-11/build_v2.stdout.txt",
+      "bytes": 759,
+      "sha256_before": "e46470357fb61f7a9dfd7ee85a4b1e3fc3ae1e2e6633f95f7f820ee76441ee0b",
+      "matches": 3
+    },
+    {
+      "path": "results/final_revision_2026-12-11/disk_inventory_before.json",
+      "bytes": 33987,
+      "sha256_before": "c26bf11e7913314e9ebc87e6b9537d7eaca0f72f86f0c2d3a7c7ad99deda98cb",
+      "matches": 54
+    },
+    {
+      "path": "results/final_revision_2026-12-11/final_identity.json",
+      "bytes": 1488,
+      "sha256_before": "d461522e20b841eeba0910d9aa3238e954d608b451f48d8fb115ee92bf848d56",
+      "matches": 4
+    },
+    {
+      "path": "results/final_revision_2026-12-11/pdf_inventory_final.csv",
+      "bytes": 2474,
+      "sha256_before": "02abcfd5c14512a4e370a9685673473930ff6d3e598492609dba5b60a793475e",
+      "matches": 15
+    },
+    {
+      "path": "results/final_revision_2026-12-11/reviewer_report_fa.txt",
+      "bytes": 24037,
+      "sha256_before": "e1b241c52c4ffea3fbb1e40b372c46e44ede6f588e65053ddb522625da82ca8c",
+      "matches": 3
+    }
+  ]
+}

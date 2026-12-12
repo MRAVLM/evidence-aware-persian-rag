@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "operation": "Exact authorization proofs from immutable historical originals and current staged blobs; no CSV rewrite",
+  "historical_manifest": "results/review_revision_2026-12-10_v3/historical_inputs_sha256.json",
+  "historical_manifest_sha256": "60eb47f71fdf288f3225489af37c598ac594c3c7b48bb32d3210e87fb56fafb4",
+  "originals_private_backup_id": "authorized_cell_audit_20261212_v1/historical_originals (local only, never staged)",
+  "rules": "Only human_label to empty on the fixed 15 DEV keys; only the two explicitly allowed model-suggestion destinations; exactly two updated ledgers; the sealed historical key must be absent from index",
+  "files": [
+    {
+      "path": "results/measurement_revision_v1/annotation/dev_all_systems_review.csv",
+      "kind": "authorized cell edit",
+      "sha256_original": "5e8fd89d512c42abe22b9fc474e7cef1d12df63b456fa9b88be301107a51096d",
+      "sha256_index": "1606abb3c4bbe79dc41c8797e7d7356c211da9b2e6b92ab44e647943af8e5a17",
+      "changed_cells": [
+        {
+          "key": "dev:prompted:1:pilot_004",
+          "column": "human_label",
+          "before": "pure_abstain",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:pilot_006",
+          "column": "human_label",
+          "before": "pure_abstain",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:pilot_016",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:pilot_017",
+          "column": "human_label",
+          "before": "answer_only",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:pilot_037",
+          "column": "human_label",
+          "before": "pure_abstain",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:edu1_005",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:org1_050",
+          "column": "human_label",
+          "before": "pure_abstain",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:edu2_035",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:edu1_024",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:edu2_029",
+          "column": "human_label",
+          "before": "answer_only",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:it1_034",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:edu1_039",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:it2_044",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:edu1_042",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:it1_018",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        }
+      ],
+      "index_line_endings": "original"
+    },
+    {
+      "path": "results/measurement_revision_v1/annotation/dev_B_canonical_plus_extra.csv",
+      "kind": "authorized cell edit",
+      "sha256_original": "645137aeced7c40f592f43c27aa888bc8411de40905fc50a007c646da0318999",
+      "sha256_index": "1ced92d2989295d276f1cacf11d1a03883b2756e238477460ac2278e062441a9",
+      "changed_cells": [
+        {
+          "key": "dev:prompted:1:pilot_004",
+          "column": "human_label",
+          "before": "pure_abstain",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:pilot_006",
+          "column": "human_label",
+          "before": "pure_abstain",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:pilot_016",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:pilot_017",
+          "column": "human_label",
+          "before": "answer_only",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:pilot_037",
+          "column": "human_label",
+          "before": "pure_abstain",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:edu1_005",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:org1_050",
+          "column": "human_label",
+          "before": "pure_abstain",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:edu2_035",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:edu1_024",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:edu2_029",
+          "column": "human_label",
+          "before": "answer_only",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:it1_034",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:edu1_039",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:it2_044",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:edu1_042",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        },
+        {
+          "key": "dev:prompted:1:it1_018",
+          "column": "human_label",
+          "before": "hybrid_answer",
+          "after": ""
+        }
+      ],
+      "index_line_endings": "CRLF-to-LF only; mixed original layout restored from private backup"
+    },
+    {
+      "path": "results/measurement_revision_v1/article_revision_log.md",
+      "kind": "updated ledger",
+      "sha256_original": "012e58514ad241cbdbfe38c74bfa093e72f273c04451211345afd14f0755a6be",
+      "sha256_index": "e29b3ad0a1e74d8382bb54bc5658201e1c592c4bc81c9b0089043b8df814825b",
+      "changed_cells": []
+    },
+    {
+      "path": "results/measurement_revision_v1/stage_status.csv",
+      "kind": "updated ledger",
+      "sha256_original": "298d6e4270276e20dfff948d11a2f62e71684aa91783c947b6c2a3d6d9195ac9",
+      "sha256_index": "24047f0719e14189a2c456f36184d1e0ba92d371ea05efd0a79e0f19fabd241a",
+      "changed_cells": []
+    },
+    {
+      "path": "results/measurement_revision_v1/annotation/test_all_systems_review.csv",
+      "kind": "authorized cell edit",
+      "sha256_original": "cabda238143e3d00a38f6f6b5e719ac008bb518ab346bc0e782d7096d3211d0b",
+      "sha256_index": "dafb5e7dddf623b6fe83169cb1a977e06d7a21a19468f1d5f93fdadb6b1569fb",
+      "changed_cells": [],
+      "index_line_endings": "CRLF-to-LF only; mixed original layout restored from private backup"
+    },
+    {
+      "path": "results/measurement_revision_v2_rerun/annotation/dev_B_canonical_plus_extra.csv",
+      "kind": "authorized cell edit",
+      "sha256_original": "0b6fded96f9cc2b94b183e6c2b0c3603136ce382ff8de5304ef611110400b51f",
+      "sha256_index": "d3320b879bd814bc7011c709cb7522511e1b551f2414a9cd5eb83615f9c88645",
+      "changed_cells": [],
+      "index_line_endings": "CRLF-to-LF only; mixed original layout restored from private backup"
+    },
+    {
+      "path": "results/measurement_revision_v2_rerun/annotation/dev_all_systems_review.csv",
+      "kind": "authorized cell edit",
+      "sha256_original": "e7a69fab7d682dbd02a57e6c149c699f6ac4203f15ef039980cc2003c965bc38",
+      "sha256_index": "ed1cdf56f86e1ea71844ee4ae5aadb00e16d2ef335bba52b485fa51a939d574c",
+      "changed_cells": [],
+      "index_line_endings": "CRLF-to-LF only; mixed original layout restored from private backup"
+    },
+    {
+      "path": "results/measurement_revision_v2_rerun/annotation/test_B_canonical_plus_extra.csv",
+      "kind": "authorized cell edit",
+      "sha256_original": "7e35f358356a7d93c51d420c82bdc68987fbc852ea58e30159a42e805611d711",
+      "sha256_index": "325c62082ebec33042c1d6cf02aa733f67b47015f4bf3b1f2c003d2467e3acca",
+      "changed_cells": [],
+      "index_line_endings": "CRLF-to-LF only; mixed original layout restored from private backup"
+    },
+    {
+      "path": "results/measurement_revision_v2_rerun/annotation/test_all_systems_review.csv",
+      "kind": "authorized cell edit",
+      "sha256_original": "cabda238143e3d00a38f6f6b5e719ac008bb518ab346bc0e782d7096d3211d0b",
+      "sha256_index": "dafb5e7dddf623b6fe83169cb1a977e06d7a21a19468f1d5f93fdadb6b1569fb",
+      "changed_cells": [],
+      "index_line_endings": "CRLF-to-LF only; mixed original layout restored from private backup"
+    },
+    {
+      "path": "results/review_revision_2026-12-10_v2/private_do_not_share_with_coders/judge_key.json",
+      "kind": "excluded by design",
+      "sha256_original": "e2dbe0cd0835f7f1fb6a10eb2f2fd4f4074bb832c04118257a0f7e3c1036aa10",
+      "sha256_index": null,
+      "changed_cells": []
+    }
+  ]
+}

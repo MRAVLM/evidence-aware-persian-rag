@@ -1,0 +1,22 @@
+{
+  "docx": "research_audit_2026-12-13_v2\\manuscript\\paper_en_ieee.docx",
+  "docx_bytes": 97821,
+  "under_10_mb": true,
+  "zip_entries": 8,
+  "word_document_xml_well_formed": true,
+  "tables": 5,
+  "drawings": 1,
+  "docx_paragraphs": 262,
+  "word_pdf_pages": 9,
+  "required_strings_checked": 27,
+  "required_strings_missing_in_word_pdf": [],
+  "persian_refusal_present_in_word_pdf": true,
+  "persian_refusal_present_in_docx": true,
+  "error_markers_found": [],
+  "token_overlap_word_vs_reference": 0.9681,
+  "word_pdf_tokens": 6041,
+  "reference_pdf_tokens": 6041,
+  "last_reference_present": true,
+  "comparison": "Word PDF text against the original IEEE PDF text; both normalised (ligatures, quotes, Persian yeh/kaf, whitespace). Overlap below 1 is expected from PDF hyphenation and math glyph extraction.",
+  "pass": true
+}

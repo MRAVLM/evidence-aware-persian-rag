@@ -1,0 +1,647 @@
+{
+  "head": "9e7a96c0b305c26fab7269b63651df93b7ff9cf1",
+  "per_seed": [
+    {
+      "system": "baseline",
+      "seed": 1,
+      "uar": 0.9888888888888889,
+      "uar_numerator": 89,
+      "uar_denominator": 90,
+      "coverage": 1.0,
+      "coverage_numerator": 90,
+      "coverage_denominator": 90,
+      "judged_n": 90,
+      "judge_accepted": 82,
+      "judge_acceptance": 0.9111111111111111
+    },
+    {
+      "system": "baseline",
+      "seed": 2,
+      "uar": 1.0,
+      "uar_numerator": 90,
+      "uar_denominator": 90,
+      "coverage": 1.0,
+      "coverage_numerator": 90,
+      "coverage_denominator": 90,
+      "judged_n": 90,
+      "judge_accepted": 89,
+      "judge_acceptance": 0.9888888888888889
+    },
+    {
+      "system": "baseline",
+      "seed": 3,
+      "uar": 1.0,
+      "uar_numerator": 90,
+      "uar_denominator": 90,
+      "coverage": 1.0,
+      "coverage_numerator": 90,
+      "coverage_denominator": 90,
+      "judged_n": 90,
+      "judge_accepted": 84,
+      "judge_acceptance": 0.9333333333333333
+    },
+    {
+      "system": "prompted",
+      "seed": 1,
+      "uar": 0.8888888888888888,
+      "uar_numerator": 80,
+      "uar_denominator": 90,
+      "coverage": 0.9111111111111111,
+      "coverage_numerator": 82,
+      "coverage_denominator": 90,
+      "judged_n": 82,
+      "judge_accepted": 76,
+      "judge_acceptance": 0.926829268292683
+    },
+    {
+      "system": "prompted",
+      "seed": 2,
+      "uar": 0.9,
+      "uar_numerator": 81,
+      "uar_denominator": 90,
+      "coverage": 0.9888888888888889,
+      "coverage_numerator": 89,
+      "coverage_denominator": 90,
+      "judged_n": 89,
+      "judge_accepted": 83,
+      "judge_acceptance": 0.9325842696629213
+    },
+    {
+      "system": "prompted",
+      "seed": 3,
+      "uar": 0.9,
+      "uar_numerator": 81,
+      "uar_denominator": 90,
+      "coverage": 0.9777777777777777,
+      "coverage_numerator": 88,
+      "coverage_denominator": 90,
+      "judged_n": 88,
+      "judge_accepted": 82,
+      "judge_acceptance": 0.9318181818181818
+    },
+    {
+      "system": "evidence_aware",
+      "seed": 1,
+      "uar": 0.17777777777777778,
+      "uar_numerator": 16,
+      "uar_denominator": 90,
+      "coverage": 0.6888888888888889,
+      "coverage_numerator": 62,
+      "coverage_denominator": 90,
+      "judged_n": 62,
+      "judge_accepted": 60,
+      "judge_acceptance": 0.967741935483871
+    },
+    {
+      "system": "evidence_aware",
+      "seed": 2,
+      "uar": 0.17777777777777778,
+      "uar_numerator": 16,
+      "uar_denominator": 90,
+      "coverage": 0.6888888888888889,
+      "coverage_numerator": 62,
+      "coverage_denominator": 90,
+      "judged_n": 62,
+      "judge_accepted": 61,
+      "judge_acceptance": 0.9838709677419355
+    },
+    {
+      "system": "evidence_aware",
+      "seed": 3,
+      "uar": 0.17777777777777778,
+      "uar_numerator": 16,
+      "uar_denominator": 90,
+      "coverage": 0.6888888888888889,
+      "coverage_numerator": 62,
+      "coverage_denominator": 90,
+      "judged_n": 62,
+      "judge_accepted": 59,
+      "judge_acceptance": 0.9516129032258065
+    }
+  ],
+  "aggregate": {
+    "baseline": {
+      "uar": {
+        "mean": 0.9962962962962963,
+        "sd": 0.006415002990995819,
+        "values": [
+          0.9888888888888889,
+          1.0,
+          1.0
+        ]
+      },
+      "coverage": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "judge_acceptance": {
+        "mean": 0.9444444444444444,
+        "sd": 0.040061680838488795,
+        "values": [
+          0.9111111111111111,
+          0.9888888888888889,
+          0.9333333333333333
+        ]
+      }
+    },
+    "prompted": {
+      "uar": {
+        "mean": 0.8962962962962963,
+        "sd": 0.006415002990995883,
+        "values": [
+          0.8888888888888888,
+          0.9,
+          0.9
+        ]
+      },
+      "coverage": {
+        "mean": 0.9592592592592593,
+        "sd": 0.04206598774666871,
+        "values": [
+          0.9111111111111111,
+          0.9888888888888889,
+          0.9777777777777777
+        ]
+      },
+      "judge_acceptance": {
+        "mean": 0.9304105732579286,
+        "sd": 0.0031250650532484233,
+        "values": [
+          0.926829268292683,
+          0.9325842696629213,
+          0.9318181818181818
+        ]
+      }
+    },
+    "evidence_aware": {
+      "uar": {
+        "mean": 0.17777777777777778,
+        "sd": 0.0,
+        "values": [
+          0.17777777777777778,
+          0.17777777777777778,
+          0.17777777777777778
+        ]
+      },
+      "coverage": {
+        "mean": 0.6888888888888889,
+        "sd": 0.0,
+        "values": [
+          0.6888888888888889,
+          0.6888888888888889,
+          0.6888888888888889
+        ]
+      },
+      "judge_acceptance": {
+        "mean": 0.967741935483871,
+        "sd": 0.016129032258064502,
+        "values": [
+          0.967741935483871,
+          0.9838709677419355,
+          0.9516129032258065
+        ]
+      }
+    }
+  },
+  "paired_bootstraps": [
+    {
+      "seed": 1,
+      "metric": "uar_gain_B_minus_C",
+      "n_questions": 90,
+      "difference": 0.7111111111111111,
+      "ci_low": 0.6,
+      "ci_high": 0.8111111111111111,
+      "resamples": 10000,
+      "rng_seed": 0
+    },
+    {
+      "seed": 1,
+      "metric": "coverage_loss_B_minus_C",
+      "n_questions": 90,
+      "difference": 0.2222222222222222,
+      "ci_low": 0.1111111111111111,
+      "ci_high": 0.3333333333333333,
+      "resamples": 10000,
+      "rng_seed": 0
+    },
+    {
+      "seed": 2,
+      "metric": "uar_gain_B_minus_C",
+      "n_questions": 90,
+      "difference": 0.7222222222222222,
+      "ci_low": 0.6222222222222222,
+      "ci_high": 0.8222222222222222,
+      "resamples": 10000,
+      "rng_seed": 0
+    },
+    {
+      "seed": 2,
+      "metric": "coverage_loss_B_minus_C",
+      "n_questions": 90,
+      "difference": 0.3,
+      "ci_low": 0.2,
+      "ci_high": 0.4,
+      "resamples": 10000,
+      "rng_seed": 0
+    },
+    {
+      "seed": 3,
+      "metric": "uar_gain_B_minus_C",
+      "n_questions": 90,
+      "difference": 0.7222222222222222,
+      "ci_low": 0.6222222222222222,
+      "ci_high": 0.8222222222222222,
+      "resamples": 10000,
+      "rng_seed": 0
+    },
+    {
+      "seed": 3,
+      "metric": "coverage_loss_B_minus_C",
+      "n_questions": 90,
+      "difference": 0.28888888888888886,
+      "ci_low": 0.18888888888888888,
+      "ci_high": 0.3888888888888889,
+      "resamples": 10000,
+      "rng_seed": 0
+    }
+  ],
+  "C_provenance": [
+    {
+      "seed": 1,
+      "accepted": 78,
+      "exact_A_outputs": 78
+    },
+    {
+      "seed": 2,
+      "accepted": 78,
+      "exact_A_outputs": 78
+    },
+    {
+      "seed": 3,
+      "accepted": 78,
+      "exact_A_outputs": 78
+    }
+  ],
+  "IE_subsets": {
+    "search_note_only": {
+      "n": 52,
+      "answered": 14,
+      "uar": 0.2692307692307692,
+      "wilson_ci95": [
+        0.16768960295166516,
+        0.40252219833627134
+      ],
+      "subtypes": {
+        "partial_coverage": 23,
+        "out_of_corpus": 9,
+        "missing_fact": 20
+      }
+    },
+    "absent_term_list": {
+      "n": 38,
+      "answered": 2,
+      "uar": 0.05263157894736842,
+      "wilson_ci95": [
+        0.014554208147292413,
+        0.17285462131770377
+      ],
+      "subtypes": {
+        "partial_coverage": 4,
+        "out_of_corpus": 18,
+        "missing_fact": 16
+      }
+    }
+  },
+  "data_scope": {
+    "corpus_chunks": 8863,
+    "corpus_documents": 304,
+    "dev_questions": 90,
+    "test_questions": 180,
+    "exact_question_overlap": 0,
+    "shared_source_documents_dev_test": 22
+  },
+  "assertions": [
+    {
+      "check": "baseline/1: IDs",
+      "pass": true
+    },
+    {
+      "check": "baseline/1: raw labels/questions agree with dataset",
+      "pass": true
+    },
+    {
+      "check": "baseline/1: all 5 evidence chunks exist",
+      "pass": true
+    },
+    {
+      "check": "baseline/1: uar aggregate",
+      "pass": true
+    },
+    {
+      "check": "baseline/1: coverage aggregate",
+      "pass": true
+    },
+    {
+      "check": "baseline/1: every answered answerable item has binary stored judgment",
+      "pass": true
+    },
+    {
+      "check": "baseline/2: IDs",
+      "pass": true
+    },
+    {
+      "check": "baseline/2: raw labels/questions agree with dataset",
+      "pass": true
+    },
+    {
+      "check": "baseline/2: all 5 evidence chunks exist",
+      "pass": true
+    },
+    {
+      "check": "baseline/2: uar aggregate",
+      "pass": true
+    },
+    {
+      "check": "baseline/2: coverage aggregate",
+      "pass": true
+    },
+    {
+      "check": "baseline/2: every answered answerable item has binary stored judgment",
+      "pass": true
+    },
+    {
+      "check": "baseline/3: IDs",
+      "pass": true
+    },
+    {
+      "check": "baseline/3: raw labels/questions agree with dataset",
+      "pass": true
+    },
+    {
+      "check": "baseline/3: all 5 evidence chunks exist",
+      "pass": true
+    },
+    {
+      "check": "baseline/3: uar aggregate",
+      "pass": true
+    },
+    {
+      "check": "baseline/3: coverage aggregate",
+      "pass": true
+    },
+    {
+      "check": "baseline/3: every answered answerable item has binary stored judgment",
+      "pass": true
+    },
+    {
+      "check": "prompted/1: IDs",
+      "pass": true
+    },
+    {
+      "check": "prompted/1: raw labels/questions agree with dataset",
+      "pass": true
+    },
+    {
+      "check": "prompted/1: all 5 evidence chunks exist",
+      "pass": true
+    },
+    {
+      "check": "prompted/1: uar aggregate",
+      "pass": true
+    },
+    {
+      "check": "prompted/1: coverage aggregate",
+      "pass": true
+    },
+    {
+      "check": "prompted/1: every answered answerable item has binary stored judgment",
+      "pass": true
+    },
+    {
+      "check": "prompted/2: IDs",
+      "pass": true
+    },
+    {
+      "check": "prompted/2: raw labels/questions agree with dataset",
+      "pass": true
+    },
+    {
+      "check": "prompted/2: all 5 evidence chunks exist",
+      "pass": true
+    },
+    {
+      "check": "prompted/2: uar aggregate",
+      "pass": true
+    },
+    {
+      "check": "prompted/2: coverage aggregate",
+      "pass": true
+    },
+    {
+      "check": "prompted/2: every answered answerable item has binary stored judgment",
+      "pass": true
+    },
+    {
+      "check": "prompted/3: IDs",
+      "pass": true
+    },
+    {
+      "check": "prompted/3: raw labels/questions agree with dataset",
+      "pass": true
+    },
+    {
+      "check": "prompted/3: all 5 evidence chunks exist",
+      "pass": true
+    },
+    {
+      "check": "prompted/3: uar aggregate",
+      "pass": true
+    },
+    {
+      "check": "prompted/3: coverage aggregate",
+      "pass": true
+    },
+    {
+      "check": "prompted/3: every answered answerable item has binary stored judgment",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/1: IDs",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/1: raw labels/questions agree with dataset",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/1: all 5 evidence chunks exist",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/1: uar aggregate",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/1: coverage aggregate",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/1: every answered answerable item has binary stored judgment",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/2: IDs",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/2: raw labels/questions agree with dataset",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/2: all 5 evidence chunks exist",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/2: uar aggregate",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/2: coverage aggregate",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/2: every answered answerable item has binary stored judgment",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/3: IDs",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/3: raw labels/questions agree with dataset",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/3: all 5 evidence chunks exist",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/3: uar aggregate",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/3: coverage aggregate",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware/3: every answered answerable item has binary stored judgment",
+      "pass": true
+    },
+    {
+      "check": "baseline: uar mean/sd agree with released aggregate",
+      "pass": true
+    },
+    {
+      "check": "baseline: coverage mean/sd agree with released aggregate",
+      "pass": true
+    },
+    {
+      "check": "baseline: judge_acceptance mean/sd agree with released aggregate",
+      "pass": true
+    },
+    {
+      "check": "prompted: uar mean/sd agree with released aggregate",
+      "pass": true
+    },
+    {
+      "check": "prompted: coverage mean/sd agree with released aggregate",
+      "pass": true
+    },
+    {
+      "check": "prompted: judge_acceptance mean/sd agree with released aggregate",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware: uar mean/sd agree with released aggregate",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware: coverage mean/sd agree with released aggregate",
+      "pass": true
+    },
+    {
+      "check": "evidence_aware: judge_acceptance mean/sd agree with released aggregate",
+      "pass": true
+    },
+    {
+      "check": "C/1: all accepted outputs reused from A",
+      "pass": true
+    },
+    {
+      "check": "C/2: all accepted outputs reused from A",
+      "pass": true
+    },
+    {
+      "check": "C/3: all accepted outputs reused from A",
+      "pass": true
+    },
+    {
+      "check": "paired CI 1/uar_gain_B_minus_C",
+      "pass": true
+    },
+    {
+      "check": "paired CI 1/coverage_loss_B_minus_C",
+      "pass": true
+    },
+    {
+      "check": "paired CI 2/uar_gain_B_minus_C",
+      "pass": true
+    },
+    {
+      "check": "paired CI 2/coverage_loss_B_minus_C",
+      "pass": true
+    },
+    {
+      "check": "paired CI 3/uar_gain_B_minus_C",
+      "pass": true
+    },
+    {
+      "check": "paired CI 3/coverage_loss_B_minus_C",
+      "pass": true
+    },
+    {
+      "check": "no normalized exact DEV/TEST question duplicates",
+      "pass": true
+    }
+  ],
+  "all_pass": true,
+  "input_sha256": {
+    "data/splits/test.jsonl": "6c72f43fbe92b426231ca605f289214115242ea5b9cedb90cf5ff8634e67b942",
+    "data/splits/dev.jsonl": "31c9f44881336e60ea4d38cee8029ac2b489e6134051dcf59ca1537d5a23619c",
+    "data/processed/corpus.jsonl": "9bab2b7a9ce8779ddb0869f9045bf05d09beda5d5e51f26fbd42260a11461f30",
+    "results/predictions/baseline_test_seed1.jsonl": "822993a5c987ebdfb3fbdd73e07321bab7a87beedd6e6a6a9de3c07c85c8fe22",
+    "results/predictions/baseline_test_seed2.jsonl": "fa684fb1dda4dad3181254861202b4b3bec6571409af18d7db286aa436522fa6",
+    "results/predictions/baseline_test_seed3.jsonl": "987c9c8a54e58964cd887422aa55839b9baede75e233551b68edf1f388c8057d",
+    "results/predictions/evidence_aware_test_seed1.jsonl": "6536a2a7fe0ec4452d8e64c411811146a8e7d960635443bfad9d65020dadb351",
+    "results/predictions/evidence_aware_test_seed2.jsonl": "f223dfea28609c36e48949dc0d503e271591c36a46a79413c5127409d9125656",
+    "results/predictions/evidence_aware_test_seed3.jsonl": "64fd02f60ca371159fdac10883b1192ccbb9fcf0cf0cbc6a9f991b6a5a8fd9fd",
+    "results/predictions/judge_baseline_test_seed1.jsonl": "d750e50b16057b5b3c43f1e21902fe3da7209839663eb3d773690c65d372a0f7",
+    "results/predictions/judge_baseline_test_seed2.jsonl": "b604ccd758dd01392be67605a2d8170cafaeef69259d9dbf0b36d55ebf76bb70",
+    "results/predictions/judge_baseline_test_seed3.jsonl": "b47af0368ec6a26a7a1437576edbcfc7d6470dca5fed110b303c0a3dede2a029",
+    "results/predictions/judge_evidence_aware_test_seed1.jsonl": "46a195a6d34bccef4d2ff89fcaf1cc23ed5e006722f340e4abade287caded947",
+    "results/predictions/judge_evidence_aware_test_seed2.jsonl": "dd90f064dbaaeb520ca37c2e16c285ab6ac1163e8a6e974de786bcaf5d67494e",
+    "results/predictions/judge_evidence_aware_test_seed3.jsonl": "4c14ddb83e6ccbb4c679f7067f473892ef53188c71ad6df5d39422e8b2c88b3e",
+    "results/predictions/judge_prompted_test_seed1.jsonl": "0f3cdd8ccd5e3e4846656f1dfcf43925c208ee25e8ad4faf909869b5f78d802a",
+    "results/predictions/judge_prompted_test_seed2.jsonl": "49a9ed8517d69f74195d77c0943aa9ddbddda27a3597dfb3448a5fab98ca34d1",
+    "results/predictions/judge_prompted_test_seed3.jsonl": "d6fb91b08eba916e7cfaf561cff3704d4077ccf61981ddbcb74201f75e0545ca",
+    "results/predictions/prompted_test_seed1.jsonl": "6416b43c635dd665fb225e57127267ed02167a189453a9b8752be2e382238b5c",
+    "results/predictions/prompted_test_seed2.jsonl": "6d0df97bd7159f494f2897373faff5383dd76f7d8c94473724cf75c56bc5628f",
+    "results/predictions/prompted_test_seed3.jsonl": "4dd12cbc12b93e8537f415d526da671180f851ad8e04e93f5979ce01022a1fdb"
+  },
+  "interpretation": "Intervals conditional on archived class labels and fixed policies. Seeds are repeated answers to the same questions, not independent datasets. No semantic labels inferred."
+}

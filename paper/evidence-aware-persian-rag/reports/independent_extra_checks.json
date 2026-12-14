@@ -1,0 +1,66 @@
+{
+  "live_test_size": 180,
+  "dataset_test_size": 180,
+  "top5_equal_as_sets": 176,
+  "top5_equal_as_ordered_lists": 165,
+  "archived_top1_in_live_top5": 180,
+  "summary_field_named_identical_top5_lists": 176,
+  "note_on_summary_field": "identical_top5_lists counts equal SETS (code: len(set(new)&set(old))==k), so 176 is a set statistic; ordered equality is reported separately here.",
+  "latency_mean_recomputed_from_predictions_jsonl": 0.3983,
+  "latency_mean_in_summary": 0.3983,
+  "latency_scope": "sum of per-query embed/search/features/gate timings plus generation wall time; retrieval and generation executed in separate phases, so this is not continuous-request latency.",
+  "generation_only_mean_recomputed": 0.8593,
+  "gpu_delta_recomputed": 2076.0,
+  "gpu_delta_reported": 2076.0,
+  "gpu_samples": 254,
+  "process_rss_peak_mb": 428.5,
+  "historical_A_baseline_derivation": {
+    "peak_vram_mb": 3128.0,
+    "delta_mb": 1337.0,
+    "baseline_mb": 1791.0
+  },
+  "diagnostic_nearest_B": {
+    "B_coverage": 0.9592592592592593,
+    "tau": 0.55,
+    "C_uar": 0.5111111111111111,
+    "C_coverage": 0.9555555555555556
+  },
+  "matched_coverage_700": {
+    "a_relevance_only": {
+      "uar": 0.2222222222222222,
+      "coverage": 0.7,
+      "n_answered_ie": 20
+    },
+    "d_coverage_consistency": {
+      "uar": 0.17777777777777778,
+      "coverage": 0.7,
+      "n_answered_ie": 16
+    },
+    "deployed_frozen_tau_0.75": {
+      "uar": 0.17777777777777778,
+      "coverage": 0.7,
+      "n_answered_ie": 16
+    },
+    "e_full_with_conflict": {
+      "uar": 0.17777777777777778,
+      "coverage": 0.7,
+      "n_answered_ie": 16
+    }
+  },
+  "matched_coverage_800": {
+    "a_relevance_only": {
+      "uar": 0.2777777777777778,
+      "coverage": 0.8
+    },
+    "d_coverage_consistency": {
+      "uar": 0.3111111111111111,
+      "coverage": 0.8
+    },
+    "deployed_frozen_tau_0.75": {
+      "uar": 0.3111111111111111,
+      "coverage": 0.8
+    }
+  },
+  "conflict_auc_test_positive_answerable": 0.5274074074074074,
+  "all_recomputed_values_agree": true
+}

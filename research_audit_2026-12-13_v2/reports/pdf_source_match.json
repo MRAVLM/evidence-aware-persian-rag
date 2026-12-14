@@ -1,0 +1,34 @@
+{
+  "delivered_pdf": "research_audit_2026-12-13_v2\\manuscript\\paper_en_ieee.pdf",
+  "delivered_sha256": "8eaa8efb4e3e08f2ddd11177ee02ea09100d0d644691c2c735c62f62906e6ab0",
+  "rebuilt_pdf": "research_audit_2026-12-13_v2\\manuscript_rebuild\\paper_en_ieee.pdf",
+  "rebuilt_sha256": "fe8016abc02d1699115ffb6f0aed8727c965976c6faee46b462cef36a86a55fb",
+  "delivered_pages": 7,
+  "rebuilt_pages": 7,
+  "page_size_points": [
+    612.0,
+    792.0
+  ],
+  "fonts": {
+    "IHAIZV+TeXGyreTermes-Regular-Identity-H": true,
+    "BZIVMZ+TeXGyreTermes-BoldItalic-Identity-H": true,
+    "IXFAWU+TeXGyreTermes-Bold-Identity-H": true,
+    "TQTHRL+TeXGyreTermesMath-Regular-Identity-H": true,
+    "YEUUOC+TeXGyreTermes-Italic-Identity-H": true,
+    "AKHCZK+Amiri-Regular": true,
+    "VDVGTR+TeXGyreCursor-Regular-Identity-H": true
+  },
+  "all_fonts_embedded": true,
+  "required_strings_checked": 62,
+  "required_strings_missing": [],
+  "overfull_hbox": 0,
+  "underfull_hbox": 7,
+  "missing_character_warnings": 0,
+  "tex_errors": [],
+  "delivered_text_characters": 36634,
+  "rebuilt_text_characters": 36634,
+  "normalised_text_identical": true,
+  "first_text_difference": null,
+  "comparison_method": "PyMuPDF text extraction from both PDFs, whitespace-normalised; the rebuilt PDF comes from a byte-identical copy of the LaTeX, bibliography and figure.",
+  "pass": true
+}

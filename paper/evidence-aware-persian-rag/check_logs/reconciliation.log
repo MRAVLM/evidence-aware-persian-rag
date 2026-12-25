@@ -1,0 +1,69 @@
+$ /tmp/review-venv/bin/python -m src.reconciliation_checks --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
+Repository root: /workspace/chats/39f61d71ffc55c0c7d36854e
+Manuscript: paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
+Manuscript sha256: 2b0cc266bdb39b2305e1705ecdea07cbd5c725ef160ac72046e66820b21a4ff1
+HEAD: ed2d6a9eb68386ae1b01e66ada47c020472d8712
+
+SPLIT COUNTS AND HASHES
+PASS  dev education|answerable  [jsonl=15 summary=15]
+PASS  dev education|insufficient_evidence  [jsonl=14 summary=14]
+PASS  dev it|answerable  [jsonl=15 summary=15]
+PASS  dev it|insufficient_evidence  [jsonl=14 summary=14]
+PASS  dev org|answerable  [jsonl=15 summary=15]
+PASS  dev org|insufficient_evidence  [jsonl=17 summary=17]
+PASS  dev row count  [90]
+PASS  test education|answerable  [jsonl=30 summary=30]
+PASS  test education|insufficient_evidence  [jsonl=31 summary=31]
+PASS  test it|answerable  [jsonl=30 summary=30]
+PASS  test it|insufficient_evidence  [jsonl=31 summary=31]
+PASS  test org|answerable  [jsonl=30 summary=30]
+PASS  test org|insufficient_evidence  [jsonl=28 summary=28]
+PASS  test row count  [180]
+PASS  dev hash matches preservation manifest  [31c9f44881336e60ea4d38cee8029ac2b489e6134051dcf59ca1537d5a23619c]
+PASS  test hash matches preservation manifest  [6c72f43fbe92b426231ca605f289214115242ea5b9cedb90cf5ff8634e67b942]
+PASS  dev hash matches ablation_dev_lock  [31c9f44881336e60ea4d38cee8029ac2b489e6134051dcf59ca1537d5a23619c]
+NOTE  split_summary.json historical manifest hash f0a961e9906adb9a295c094cee3ef8011358030fba4e044c5c925d9aa31c7fd2; corrected file hash 8d0c0e55a54c6521872f858a67dc0345ae4a32ec223cebb8f1a48a93c8262553
+PASS  split_summary.json is the corrected derived file  [historical manifest preserves the pre-correction hash]
+
+MEAN ARCHIVED GATE SCORE S (per seed)
+PASS  mean S seed 1 refused_answerable  [n=28 mean=0.652746]
+PASS  mean S seed 1 passed_answerable  [n=62 mean=0.860200]
+PASS  mean S seed 1 insufficient_evidence  [n=90 mean=0.541836]
+PASS  mean S seed 2 refused_answerable  [n=28 mean=0.652746]
+PASS  mean S seed 2 passed_answerable  [n=62 mean=0.860200]
+PASS  mean S seed 2 insufficient_evidence  [n=90 mean=0.541836]
+PASS  mean S seed 3 refused_answerable  [n=28 mean=0.652746]
+PASS  mean S seed 3 passed_answerable  [n=62 mean=0.860200]
+PASS  mean S seed 3 insufficient_evidence  [n=90 mean=0.541836]
+PASS  mean S is identical across seeds for refused_answerable  [0.652746]
+PASS  mean S is identical across seeds for passed_answerable  [0.860200]
+PASS  mean S is identical across seeds for insufficient_evidence  [0.541836]
+AUTHOR_INPUT_REQUIRED  mean archived gate score S  [submitted 0.676/0.856/0.555; archived predictions give 0.653/0.860/0.542; author must choose the intended statistic or confirm the recomputed values]
+
+IE-SUBTYPE RESIDUAL UAR (three seeds pooled)
+PASS  residual UAR missing_fact  [12/108=0.111111]
+PASS  residual UAR out_of_corpus  [3/81=0.037037]
+PASS  residual UAR partial_coverage  [33/81=0.407407]
+
+H2 PAIRED BOOTSTRAP (A UAR minus B UAR; 90 IE items; 10,000 draws; RNG 0)
+PASS  H2 bootstrap seed 1  [mean=0.100000 CI=[0.033333,0.166667]]
+PASS  H2 bootstrap seed 2  [mean=0.100000 CI=[0.044444,0.166667]]
+PASS  H2 bootstrap seed 3  [mean=0.100000 CI=[0.044444,0.166667]]
+PASS  manuscript prints the seed-specific H2 intervals  [[0.03,0.17] and [0.04,0.17]]
+
+LIVE TOP-FIVE COMPARISON
+PASS  live top-five counts  [n=180 sets=176 ordered=165 top1=180]
+
+MANUSCRIPT STRUCTURE, NUMERIC TOKENS AND REFERENCES
+PASS  section/table/figure/equation/cite counts  [(6, 5, 1, 1, 27)]
+PASS  no original numeric token is missing  [missing=[]]
+PASS  new numeric tokens are limited to documented corrections  [new=['0.542', '0.653', '0.859', '0.860']]
+PASS  citation keys resolve  [cited=22 missing=[]]
+PASS  reference labels resolve  [labels=9 refs=8 unresolved=[]]
+PLACEHOLDER  [SOURCE CONFLICT  count=1
+PLACEHOLDER  [AUTHOR INPUT NEEDED  count=1
+PASS  author-input placeholders are visible  [mean-S conflict and AI-use disclosure]
+
+44/44 deterministic checks pass; 0 fail
+AUTHOR INPUT STILL REQUIRED: mean archived gate score S
+EXIT=0

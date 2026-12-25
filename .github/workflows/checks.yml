@@ -1,15 +1,20 @@
 name: checks
 
-# Every push re-derives the paper's numbers from the released artifacts. The four
-# commands below are the ones printed in SUBMISSION_CHECKLIST.md, so the "73/73"
-# and "119/119" counts can be checked by anyone without running anything locally.
+# Deterministic checks for the revised release-bundle manuscript.
+# This workflow does not run model inference and does not download model weights.
+# The final "Author-input gate" step fails while the mean-S decision is open.
 
 on:
   push:
+  pull_request:
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   numbers:
@@ -19,29 +24,88 @@ jobs:
 
       - uses: actions/setup-python@v5
         with:
-          # Pinned to the exact interpreter that produced the results (CPython 3.14.7,
-          # MSC v.1944), not to a floating minor; requirements.txt pins the libraries.
-          # If this patch is ever absent from the runner's manifest, the job fails here
-          # and the fix is to bump this one line.
-          python-version: "3.14.7"
+          python-version: "3.12.3"
           cache: pip
 
-      - name: Install the measurement environment
+      - name: Install pinned measurement dependencies
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
 
+      - name: Print the target manuscript and hash
+        run: |
+          sha256sum \
+            paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex \
+            paper/evidence-aware-persian-rag/evidence-aware-persian-rag.tex \
+            paper/paper_en_ieee.tex
+
       - name: Unit tests
         run: python -m unittest discover -s tests -v
 
-      - name: Numbers against the artifacts
+      - name: Headline numbers
         run: python src/verify_numbers.py
 
-      - name: Table cells against the artifacts
-        run: python src/check_tables.py
+      - name: Revised manuscript table cells
+        run: python src/check_tables.py --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
 
-      - name: Table I definition
-        run: python src/check_table1.py
+      - name: Revised manuscript Table I citation definition
+        run: python src/check_table1.py --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
 
-      - name: Labelling sheets are intact
+      - name: Legacy table cells (backward compatibility)
+        run: python src/check_tables.py --tex paper/paper_en_ieee.tex
+
+      - name: Legacy Table I citation definition (backward compatibility)
+        run: python src/check_table1.py --tex paper/paper_en_ieee.tex
+
+      - name: Live-scope alignment from TeX source
+        run: python -m src.check_live_alignment --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
+
+      - name: Labelling sheets are structurally intact
         run: python src/cohen_kappa.py --validate
+
+      - name: Splits, scores, bootstrap and manuscript integrity
+        run: python -m src.reconciliation_checks --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
+
+      - name: Author-input gate (expected to fail while mean-S is unresolved)
+        run: >-
+          python -m src.reconciliation_checks
+          --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
+          --enforce-author-decisions
+
+  latex:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.3"
+
+      - name: Compile revised manuscript with XeLaTeX
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: paper/evidence-aware-persian-rag
+          root_file: evidence-aware-persian-rag-revised.tex
+          args: -xelatex -interaction=nonstopmode -halt-on-error -file-line-error
+
+      - name: Install poppler-utils
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+
+      - name: Check extracted PDF text and live-scope alignment
+        run: |
+          pdftotext paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf /tmp/revised_pdf.txt
+          python -m src.check_live_alignment \
+            --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex \
+            --pdf-text /tmp/revised_pdf.txt
+
+      - name: Upload compiled PDF and TeX logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: revised-manuscript-pdf
+          if-no-files-found: error
+          path: |
+            paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf
+            paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.log

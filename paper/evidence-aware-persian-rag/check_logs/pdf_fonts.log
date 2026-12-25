@@ -1,0 +1,11 @@
+$ /tmp/review-venv/bin/python <pdf font/page audit>
+pages 7
+EMBEDDED /AKHCZK+Amiri-Regular first_page 2
+EMBEDDED /BZIVMZ+TeXGyreTermes-BoldItalic-Identity-H first_page 1
+EMBEDDED /IHAIZV+TeXGyreTermes-Regular-Identity-H first_page 7
+EMBEDDED /IXFAWU+TeXGyreTermes-Bold-Identity-H first_page 5
+EMBEDDED /TQTHRL+TeXGyreTermesMath-Regular-Identity-H first_page 6
+EMBEDDED /VDVGTR+TeXGyreCursor-Regular-Identity-H first_page 7
+EMBEDDED /YEUUOC+TeXGyreTermes-Italic-Identity-H first_page 7
+unique_fonts 7 all_embedded True
+EXIT=0

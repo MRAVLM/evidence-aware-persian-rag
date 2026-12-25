@@ -11,7 +11,9 @@ expected side, so a typo in a table cannot hide.
 """
 from __future__ import annotations
 
+import argparse
 import csv
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -19,7 +21,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RES = ROOT / "results"
 REV = RES / "measurement_revision_v1"
-TEX = ROOT / "paper" / "paper_en_ieee.tex"
+DEFAULT_TEX = ROOT / "paper" / "evidence-aware-persian-rag" / "evidence-aware-persian-rag-revised.tex"
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--tex", type=Path, default=DEFAULT_TEX,
+                    help="LaTeX manuscript to check (default: revised release-bundle manuscript)")
+args = parser.parse_args()
+TEX = args.tex if args.tex.is_absolute() else ROOT / args.tex
+if not TEX.exists():
+    raise SystemExit(f"FAIL  manuscript not found: {TEX}")
 
 rec = json.loads((RES / "recomputed.json").read_text(encoding="utf-8"))
 gate = json.loads((RES / "gate_ablation.json").read_text(encoding="utf-8"))
@@ -32,6 +42,7 @@ with (REV / "taxonomy_counts.csv").open(encoding="utf-8-sig") as fh:
            for r in csv.DictReader(fh)}
 
 tex = TEX.read_text(encoding="utf-8")
+tex_sha256 = hashlib.sha256(TEX.read_bytes()).hexdigest()
 
 results: list[tuple[bool, str]] = []
 
@@ -210,7 +221,7 @@ chk("cost C gate replay s/180 q", num(replay_row[3]), max(replays), 0.0006)
 results.append((vram_row[3] == "not measured" and "hist." in vram_row[0],
                 "cost table C historical VRAM is not measured; separate live row is scoped"))
 live = json.loads((RES / "live_e2e_2026-12-11_v1" / "summary.json").read_text(encoding="utf-8"))
-live_lat = t4.get("Live C latency (s/query)")
+live_lat = t4.get("Live-stage sum (s/query)") or t4.get("Live C latency (s/query)")
 live_gpu = t4.get("Live system GPU delta (MiB)")
 chk("cost live C end-to-end latency (s/query)", num(live_lat[3]) if live_lat else None,
     live["generation"]["per_query_total_s"]["mean"], 0.0005)
@@ -241,7 +252,8 @@ for row, system, remaining in zip(t_err, SYS.values(), caption_remaining.groups(
 
 # ----------------------------------------------------------------- print ----
 bad = 0
-print("# Every printed table of paper_en_ieee.tex against results/")
+print(f"# Every printed table of {TEX.relative_to(ROOT) if TEX.is_relative_to(ROOT) else TEX} against results/")
+print(f"# manuscript sha256: {tex_sha256}")
 print(f"# (Table I citation column: see src/check_table1.py)")
 for ok, line in results:
     bad += not ok

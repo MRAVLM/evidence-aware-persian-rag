@@ -1,0 +1,11 @@
+Environment
+Python: Python 3.12.3
+numpy: 2.4.3
+Pip: pip 24.0 from /tmp/review-venv/lib/python3.12/site-packages/pip (python 3.12)
+HEAD: ed2d6a9eb68386ae1b01e66ada47c020472d8712
+9e7a96c: 9e7a96c0b305c26fab7269b63651df93b7ff9cf1
+Remote HEAD: ref: refs/heads/main	HEAD ed2d6a9eb68386ae1b01e66ada47c020472d8712	HEAD 
+check_tables last commit: 9e7a96c0b305c26fab7269b63651df93b7ff9cf1 2026-12-12T12:27:37+03:30 Release measurement package: clear unverified DEV labels, align live scope, keep audit keys private
+paper last commit: 9e7a96c0b305c26fab7269b63651df93b7ff9cf1 2026-12-12T12:27:37+03:30 Release measurement package: clear unverified DEV labels, align live scope, keep audit keys private
+bundle last commit: 669953e7cca0a2b5deeb67c3368d01aa85061db2 2026-12-14T15:32:53+03:30 Add evidence-aware-persian-rag release bundle (PDF, Word, LaTeX, audit reports)
+yaml: 6.0.3

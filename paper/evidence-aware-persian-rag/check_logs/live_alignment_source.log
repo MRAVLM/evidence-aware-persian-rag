@@ -1,0 +1,33 @@
+$ /tmp/review-venv/bin/python -m src.check_live_alignment --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
+Manuscript: paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
+Manuscript sha256: 2b0cc266bdb39b2305e1705ecdea07cbd5c725ef160ac72046e66820b21a4ff1
+Abstract source whitespace words: 231
+PASS  Abstract <= 240 words
+PASS  Abstract retains 0.996, 0.896 and 0.178
+PASS  Abstract retains 1.000, 0.959 and 0.689
+PASS  Abstract retains 0.51
+PASS  Abstract retains 0.956
+PASS  Abstract retains 0.222
+PASS  Abstract retains 0.178
+PASS  Abstract retains 0.398
+PASS  Abstract retains 0.44
+PASS  Abstract retains 2076
+PASS  live latency 0.398 rounds summary mean
+PASS  live sampled GPU delta 2076 agrees with summary
+PASS  live GPU delta equals sampled peak minus baseline
+PASS  gate agreement and TEST size agree with summary
+PASS  F16 qualifier is the embedding, generator stays Q4_K_M
+PASS  Introduction H4/Contributions distinguishes live 0.398 from historical 0.44
+PASS  IV-C distinguishes live 0.398 from historical 0.44
+PASS  IV-F distinguishes live 0.398 from historical 0.44
+PASS  V-E distinguishes live 0.398 from historical 0.44
+PASS  Table I distinguishes live 0.398 from historical 0.44
+PASS  Conclusion distinguishes live 0.398 from historical 0.44
+PASS  no blanket H4 untested claim
+PASS  memory caveat includes Ollama CPU processes
+PASS  rounding coincidence is only in Table I footnote
+PASS  Table V labels historical VRAM separately
+PASS  Table V has separate measured live rows
+
+26/26 live-alignment checks pass
+EXIT=0

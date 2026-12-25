@@ -1,0 +1,5 @@
+$ /tmp/review-venv/bin/python -c import yaml; d=yaml.safe_load(open(".github/workflows/checks.yml")); print("jobs", sorted(d["jobs"])); print("permissions", d.get("permissions")); print("triggers", sorted(d.get("on", d.get(True, {}))))
+jobs ['latex', 'numbers']
+permissions {'contents': 'read'}
+triggers ['pull_request', 'push', 'workflow_dispatch']
+EXIT=0

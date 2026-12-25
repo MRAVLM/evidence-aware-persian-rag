@@ -1,0 +1,6 @@
+$ /tmp/review-venv/bin/python <config vs frozen results check>
+config defaults: {'w1': 0.5, 'w2': 0.3, 'w3': 0.2, 'tau': 0.5}
+dev-lock selected d: {'tau': 0.7468, 'dev_balanced_accuracy': 0.8777777777777778, 'weights': [0.8, 0.2, 0.0], 'n_weight_candidates': 11}
+test frozen: {'tau': 0.75, 'uar': 0.17777777777777778, 'coverage': 0.6888888888888889, 'balanced_accuracy': 0.7555555555555555, 'n_answered_ie': 16, 'n_answered_answerable': 62}
+NOTE config defaults are used for live-fit tie breaking; deployed values are 0.8, 0.2, 0.0 and tau 0.75
+EXIT=0

@@ -137,10 +137,14 @@ generation:
 # Each component is min-max calibrated on the development split.
 # ----------------------------------------------------------------------------
 gate:
-  w1: 0.5        # Coverage      (tuned on dev)
-  w2: 0.3        # Consistency   (tuned on dev)
-  w3: 0.2        # Conflict      (tuned on dev)
-  tau: 0.5       # decision threshold (tuned on dev); S >= tau -> answer, else abstain
+  # These are the original pre-specified defaults. The live DEV fit uses them only
+  # to break ties. The frozen historical deployed values are w=(0.8, 0.2, 0.0) and
+  # tau*=0.75; see results/gate_ablation.json and
+  # results/measurement_revision_v1/ablation_dev_lock.json.
+  w1: 0.5        # pre-specified Coverage default
+  w2: 0.3        # pre-specified Consistency default
+  w3: 0.2        # pre-specified Conflict default
+  tau: 0.5       # pre-specified threshold default; S >= tau -> answer, else abstain
   tau_grid: [0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90]
   weight_grid: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]   # simplex grid, w1+w2+w3 = 1
   coverage:

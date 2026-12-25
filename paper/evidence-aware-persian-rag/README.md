@@ -38,9 +38,13 @@ annotation was produced.
 
 ## Verification summary
 
-- 97/97 numeric claims in the repository checker, 127/127 printed table cells,
-  26/26 live-scope checks, 73/73 independent raw-count/paired-bootstrap checks.
-- 76 unit tests discovered: 75 pass, 1 skips because human labels are absent.
+- 97/97 numeric claims in the repository checker, 127/127 printed table cells in the
+  revised source, 26/26 live-scope checks, 44/44 deterministic reconciliation checks.
+- 76 unit tests discovered: 74 pass, 2 skip because human labels and the external
+  CPU prediction archive are absent.
+- The mean archived gate score \(S\) remains an author-input conflict. The visible
+  marker in the revised source must stay until the author selects the intended
+  statistic.
 - The PDF rebuild from a byte-identical source copy has identical extracted text
   (36,634 characters); all seven fonts are embedded; zero overfull boxes and
   zero missing characters.
@@ -48,6 +52,19 @@ annotation was produced.
   required strings, the Persian refusal and reference [22] are present, with
   96.8 % token overlap against the original PDF (the remainder is PDF
   hyphenation and math-glyph extraction).
+
+## Checks and CI
+
+Run `python src/check_tables.py`, `python src/check_table1.py`,
+`python -m src.check_live_alignment` and `python -m src.reconciliation_checks` from
+the repository root. The table and citation checks default to the revised bundle
+source; pass `--tex paper/paper_en_ieee.tex` only for legacy compatibility.
+
+The workflow at `.github/workflows/checks.yml` runs deterministic checks and an
+XeLaTeX build on pushes, pull requests and manual dispatch. It does not run model
+inference and does not download model weights. The final author-input gate fails
+while mean \(S\) is unresolved. See the repository README for the exact commands,
+skips, artifacts and branch-protection settings.
 
 ## Not included
 

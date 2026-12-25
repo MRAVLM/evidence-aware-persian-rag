@@ -1,0 +1,3 @@
+$ /tmp/tectonic-bin/tectonic --version
+Tectonic 0.17.0
+EXIT=0

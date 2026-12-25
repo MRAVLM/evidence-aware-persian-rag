@@ -11,6 +11,8 @@ __pycache__/
 
 # PDF generation logs
 *.log
+!paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.log
+!paper/evidence-aware-persian-rag/check_logs/*.log
 *.aux
 *.bbl
 *.blg

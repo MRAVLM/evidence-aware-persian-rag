@@ -1,0 +1,12 @@
+$ /tmp/review-venv/bin/python <model settings check>
+config generator: Qwen/Qwen2.5-1.5B-Instruct-GGUF Q4_K_M
+config generation: {'temperature': 0.3, 'top_p': 0.9, 'top_k': 40, 'repeat_penalty': 1.1, 'max_tokens': 130, 'seeds': [1, 2, 3]}
+PASS manuscript contains Qwen2.5-1.5B-Instruct
+PASS manuscript contains Q4\_K\_M
+PASS manuscript contains context 4096
+PASS manuscript contains temperature 0.3
+PASS manuscript contains top-$p$ 0.9
+PASS manuscript contains top-$k$ 40
+PASS manuscript contains repeat penalty 1.1
+PASS manuscript contains at most 130 new tokens
+EXIT=0

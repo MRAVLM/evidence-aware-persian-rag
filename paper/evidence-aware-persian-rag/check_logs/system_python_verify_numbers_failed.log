@@ -1,0 +1,18 @@
+$ python3 src/verify_numbers.py
+matched-coverage variants in the CSV: ['a_relevance_only', 'b_term_coverage_only', 'c_coverage_only', 'd_coverage_consistency', 'deployed_frozen_tau_0.75', 'e_full_with_conflict']
+
+--- Phase 5 bootstrap, coverage 0.700 ---
+  comparison          UAR(relevance) - UAR(gate) = 0.2222 - 0.1778 = +0.0444
+  resampling unit     question, stratified over 90 answerable and 90 IE items
+  resamples           10000
+  paper prints        rethresholded [-0.078, +0.178], fixed thresholds [-0.044, +0.133]
+  includes zero       True
+Traceback (most recent call last):
+  File "/workspace/chats/39f61d71ffc55c0c7d36854e/src/verify_numbers.py", line 207, in <module>
+    from src.final_revision_audit import curve_summary, strict_summary
+  File "/workspace/chats/39f61d71ffc55c0c7d36854e/src/final_revision_audit.py", line 18, in <module>
+    from . import measurement_fixes as f
+  File "/workspace/chats/39f61d71ffc55c0c7d36854e/src/measurement_fixes.py", line 12, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+EXIT=1

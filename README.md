@@ -1,5 +1,7 @@
 # Transparent Retrieval Thresholds for Abstention in Local Persian RAG
 
+[![checks](https://github.com/MRAVLM/evidence-aware-persian-rag/actions/workflows/checks.yml/badge.svg)](https://github.com/MRAVLM/evidence-aware-persian-rag/actions/workflows/checks.yml)
+
 Research package for **“Transparent Retrieval Thresholds for Abstention in Local
 Persian RAG: A Controlled Replay-Based Evaluation.”** Earlier drafts used the title
 “Evidence-Aware Abstention in Local Persian Retrieval-Augmented Generation”.
@@ -64,9 +66,10 @@ does not establish a general deployment-cost claim or human-validated accuracy.
   python -m src.live_end_to_end --host http://127.0.0.1:11435 --out results/my_live_e2e --judge --judge-model qwen2.5:3b
   ```
 
-With the existing Python environment, from this directory (no `pip install` needed):
+Install the pinned check dependencies, then run from this directory:
 
 ```powershell
+python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python -m src.review_supplement --out results/my_new_review
 python -m src.local_validation generate --model qwen2.5:1.5b-instruct --seed 1 --out results/my_fresh_C
@@ -142,15 +145,21 @@ chunk Recall@5 is 0.9889, Recall@1 0.7667 and MRR@5 0.8526; the historical 50 %-
 
 ## Reproducing the tables
 
-Use the existing environment; `requirements.txt` documents the measurement
-dependencies. No installation is part of this local repair. From this directory:
+Install the pinned dependencies from `requirements.txt`. Then run from this directory:
 
 ```powershell
-python -m unittest discover -s tests -v          # 32 discovered, 31 passed, 1 skipped
-python src/verify_numbers.py                     # 73/73 checks against results/ and reports/
-python src/check_table1.py                       # Table I citation column vs Section IV-D definition
-python src/check_tables.py                       # every printed cell of Tables I-V vs results/ (119 cells)
+python -m unittest discover -s tests -v
+python src/verify_numbers.py                     # 97/97 headline checks against results/ and reports/
+python src/check_table1.py                       # revised bundle Table I citation column
+python src/check_tables.py                       # revised bundle printed Table cells (127/127)
 python src/cohen_kappa.py --validate              # structure only, not human agreement
+python -m src.check_live_alignment                # 26/26 live-scope checks from revised TeX
+python -m src.reconciliation_checks               # 44/44 deterministic checks; mean-S remains open
+python -m src.reconciliation_checks --enforce-author-decisions  # exits 1 until mean-S is resolved
+
+# Optional legacy compatibility checks:
+python src/check_table1.py --tex paper/paper_en_ieee.tex
+python src/check_tables.py --tex paper/paper_en_ieee.tex
 
 # For a fresh measurement derivation, choose a NEW output path:
 New-Item -ItemType Directory -Path results/my_measurement_run
@@ -167,7 +176,27 @@ predictions or result tables need replacing. `results/measurement_revision_v2_re
 is an earlier clean rerun whose 17 CSVs match v1 byte for byte. `src/recompute.py` and
 `src/matched_bootstrap.py` are legacy derivations, not the repaired measurement entry points.
 
-To build with the portable compiler already present on this machine, run from `paper/`:
+### Continuous integration (CI)
+
+`.github/workflows/checks.yml` runs on pushes, pull requests and manual dispatch.
+It uses Python 3.12.3 and the pinned packages in `requirements.txt`. It runs the
+unit tests and deterministic checks against the revised bundle source, prints the
+source hash, and builds the revised manuscript with XeLaTeX. The PDF and TeX log
+are uploaded as workflow artifacts. A second source-text check verifies the
+extracted PDF text.
+
+CI does not run model inference, download model weights, create human labels, or
+perform visual inspection. The unit tests that need human labels or the external
+CPU archive skip with an explicit reason. The final author-input gate exits nonzero
+while the mean archived gate score \(S\) remains unresolved. A green CI result is
+not a submission-readiness claim.
+
+An administrator should require the `numbers` job and the `latex` job on the
+default branch after the workflow has run. The author-input gate stays required
+until the mean-S decision is recorded.
+
+To build locally with the portable compiler used by the original author, run from
+`paper/` (this local compiler is not redistributed):
 
 ```powershell
 ..\.tmpbuild\msvc\tectonic.exe --only-cached --keep-logs paper_en_ieee.tex

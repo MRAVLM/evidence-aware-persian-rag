@@ -1,0 +1,105 @@
+$ /tmp/review-venv-noyaml/bin/python -m unittest discover -s tests -v
+test_authorized_cell_inverse_and_field_newlines (test_authorized_edit_audit.AuthorizedEditTests.test_authorized_cell_inverse_and_field_newlines) ... ok
+test_duplicate_or_wrong_before_cell_rejected (test_authorized_edit_audit.AuthorizedEditTests.test_duplicate_or_wrong_before_cell_rejected) ... ok
+test_forged_hash_does_not_authorize_extra_cell (test_authorized_edit_audit.AuthorizedEditTests.test_forged_hash_does_not_authorize_extra_cell) ... ok
+test_missing_backup_fails_for_cell_proof (test_authorized_edit_audit.AuthorizedEditTests.test_missing_backup_fails_for_cell_proof) ... ok
+test_mixed_newlines_recovered_only_from_exact_template (test_authorized_edit_audit.AuthorizedEditTests.test_mixed_newlines_recovered_only_from_exact_template) ... ok
+test_only_two_specific_suggestion_destinations (test_authorized_edit_audit.AuthorizedEditTests.test_only_two_specific_suggestion_destinations) ... ok
+test_private_key_exclusion_requires_absence_and_original_hash (test_authorized_edit_audit.AuthorizedEditTests.test_private_key_exclusion_requires_absence_and_original_hash) ... ok
+test_test_human_label_cannot_be_cleared (test_authorized_edit_audit.AuthorizedEditTests.test_test_human_label_cannot_be_cleared) ... ok
+test_updated_ledger_is_not_a_general_exemption (test_authorized_edit_audit.AuthorizedEditTests.test_updated_ledger_is_not_a_general_exemption) ... ok
+test_bom_and_mixed_embedded_newlines_are_preserved (test_dev_label_audit.DevLabelByteTests.test_bom_and_mixed_embedded_newlines_are_preserved) ... ok
+test_empty_final_field_without_final_newline (test_dev_label_audit.DevLabelByteTests.test_empty_final_field_without_final_newline) ... ok
+test_missing_or_duplicate_key_is_rejected (test_dev_label_audit.DevLabelByteTests.test_missing_or_duplicate_key_is_rejected) ... ok
+test_newline_mutation_is_rejected (test_dev_label_audit.DevLabelByteTests.test_newline_mutation_is_rejected) ... ok
+test_only_authorised_cell_is_cleared (test_dev_label_audit.DevLabelByteTests.test_only_authorised_cell_is_cleared) ... ok
+test_other_column_mutation_is_rejected (test_dev_label_audit.DevLabelByteTests.test_other_column_mutation_is_rejected) ... ok
+test_quoted_label_keeps_empty_quotes (test_dev_label_audit.DevLabelByteTests.test_quoted_label_keeps_empty_quotes) ... ok
+test_test_key_cannot_be_cleared (test_dev_label_audit.DevLabelByteTests.test_test_key_cannot_be_cleared) ... ok
+test_canonical_count_excludes_five_other_changes (test_final_revision_audit.FinalRevisionTests.test_canonical_count_excludes_five_other_changes) ... ok
+test_citation_tie_is_rounded_not_exact (test_final_revision_audit.FinalRevisionTests.test_citation_tie_is_rounded_not_exact) ... ok
+test_cpu_archive_uses_same_test_questions (test_final_revision_audit.FinalRevisionTests.test_cpu_archive_uses_same_test_questions) ... skipped 'External CPU archive not present'
+test_lowest_threshold_counts_are_per_seed (test_final_revision_audit.FinalRevisionTests.test_lowest_threshold_counts_are_per_seed) ... ok
+test_lowest_threshold_mean_is_not_five_over_ninety (test_final_revision_audit.FinalRevisionTests.test_lowest_threshold_mean_is_not_five_over_ninety) ... ok
+test_taxonomy_totals_include_unflagged (test_final_revision_audit.FinalRevisionTests.test_taxonomy_totals_include_unflagged) ... ok
+test_abstract_limit_and_retained_rates (test_live_alignment.LiveAlignmentTests.test_abstract_limit_and_retained_rates) ... ok
+test_forward_slash_path_redaction (test_live_alignment.LiveAlignmentTests.test_forward_slash_path_redaction) ... ok
+test_json_path_redaction_preserves_measurement_values (test_live_alignment.LiveAlignmentTests.test_json_path_redaction_preserves_measurement_values) ... ok
+test_rounding_sentence_moved_without_duplication (test_live_alignment.LiveAlignmentTests.test_rounding_sentence_moved_without_duplication) ... ok
+test_live_end_to_end (unittest.loader._FailedTest.test_live_end_to_end) ... ERROR
+test_bootstrap_reestimates_quantile (test_measurement_fixes.AblationTests.test_bootstrap_reestimates_quantile) ... ok
+test_d_really_excludes_conflict (test_measurement_fixes.AblationTests.test_d_really_excludes_conflict) ... ok
+test_e_includes_conflict (test_measurement_fixes.AblationTests.test_e_includes_conflict) ... ok
+test_ties_are_reported_not_broken (test_measurement_fixes.AblationTests.test_ties_are_reported_not_broken) ... ok
+test_complete_span_normalization (test_measurement_fixes.GoldTests.test_complete_span_normalization) ... ok
+test_micro_macro_are_different (test_measurement_fixes.GoldTests.test_micro_macro_are_different) ... ok
+test_overlap_is_only_proxy (test_measurement_fixes.GoldTests.test_overlap_is_only_proxy) ... ok
+test_cannot_accept_missing_human_identity (test_measurement_fixes.HumanBoundaryTests.test_cannot_accept_missing_human_identity) ... ok
+test_canonical_plus_extra_is_candidate_not_label (test_measurement_fixes.HumanBoundaryTests.test_canonical_plus_extra_is_candidate_not_label) ... ok
+test_human_dev_cases (test_measurement_fixes.HumanBoundaryTests.test_human_dev_cases) ... skipped 'نیازمند ورودی کاربر: HUMAN_DEV_LABELS؛ هیچ برچسب انسانی جعل نشده'
+test_no_label_no_strict_decision (test_measurement_fixes.HumanBoundaryTests.test_no_label_no_strict_decision) ... ok
+test_arabic_output_persian_evidence (test_measurement_fixes.NumericTests.test_arabic_output_persian_evidence) ... ok
+test_legacy_digit_bug_is_exposed (test_measurement_fixes.NumericTests.test_legacy_digit_bug_is_exposed) ... ok
+test_new_number_is_still_found (test_measurement_fixes.NumericTests.test_new_number_is_still_found) ... ok
+test_persian_output_latin_evidence (test_measurement_fixes.NumericTests.test_persian_output_latin_evidence) ... ok
+test_reference_denominator_retains_invalid_refs (test_measurement_fixes.NumericTests.test_reference_denominator_retains_invalid_refs) ... ok
+test_reference_only_is_not_quantity (test_measurement_fixes.NumericTests.test_reference_only_is_not_quantity) ... ok
+test_review_supplement (unittest.loader._FailedTest.test_review_supplement) ... ERROR
+test_absent_historical_private_file_is_not_silently_exempted (test_verified_path_redaction.VerifiedRedactionTests.test_absent_historical_private_file_is_not_silently_exempted) ... ok
+test_binary_is_never_accepted (test_verified_path_redaction.VerifiedRedactionTests.test_binary_is_never_accepted) ... ok
+test_binary_newline_comparison_cannot_create_match (test_verified_path_redaction.VerifiedRedactionTests.test_binary_newline_comparison_cannot_create_match) ... ok
+test_csv_and_jsonl_records_are_preserved (test_verified_path_redaction.VerifiedRedactionTests.test_csv_and_jsonl_records_are_preserved) ... ok
+test_exact_inverse_preserves_preexisting_token_and_newline (test_verified_path_redaction.VerifiedRedactionTests.test_exact_inverse_preserves_preexisting_token_and_newline) ... ok
+test_historical_direct_redaction_is_independent_of_newlines (test_verified_path_redaction.VerifiedRedactionTests.test_historical_direct_redaction_is_independent_of_newlines) ... ok
+test_historical_exact_is_not_called_normalized (test_verified_path_redaction.VerifiedRedactionTests.test_historical_exact_is_not_called_normalized) ... ok
+test_historical_line_endings_need_the_reference_hash (test_verified_path_redaction.VerifiedRedactionTests.test_historical_line_endings_need_the_reference_hash) ... ok
+test_historical_nonredaction_edit_remains_unresolved (test_verified_path_redaction.VerifiedRedactionTests.test_historical_nonredaction_edit_remains_unresolved) ... ok
+test_historical_redaction_and_newlines_need_private_inverse (test_verified_path_redaction.VerifiedRedactionTests.test_historical_redaction_and_newlines_need_private_inverse) ... ok
+test_incorrect_replacement_count_is_rejected (test_verified_path_redaction.VerifiedRedactionTests.test_incorrect_replacement_count_is_rejected) ... ok
+test_json_escaped_and_forward_separators_remain_valid (test_verified_path_redaction.VerifiedRedactionTests.test_json_escaped_and_forward_separators_remain_valid) ... ok
+test_missing_or_tampered_backup_is_not_accepted (test_verified_path_redaction.VerifiedRedactionTests.test_missing_or_tampered_backup_is_not_accepted) ... ok
+test_newline_change_is_rejected (test_verified_path_redaction.VerifiedRedactionTests.test_newline_change_is_rejected) ... ok
+test_nonprefix_bytes_are_rejected_even_with_forged_after_hash (test_verified_path_redaction.VerifiedRedactionTests.test_nonprefix_bytes_are_rejected_even_with_forged_after_hash) ... ok
+test_path_escape_is_rejected (test_verified_path_redaction.VerifiedRedactionTests.test_path_escape_is_rejected) ... ok
+test_staged_content_edit_is_not_accepted_by_redaction_hash (test_verified_path_redaction.VerifiedRedactionTests.test_staged_content_edit_is_not_accepted_by_redaction_hash) ... ok
+
+======================================================================
+ERROR: test_live_end_to_end (unittest.loader._FailedTest.test_live_end_to_end)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_live_end_to_end
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 394, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 337, in _get_module_from_name
+    __import__(name)
+  File "/workspace/chats/39f61d71ffc55c0c7d36854e/tests/test_live_end_to_end.py", line 10, in <module>
+    from src import live_end_to_end as live  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/chats/39f61d71ffc55c0c7d36854e/src/live_end_to_end.py", line 38, in <module>
+    import yaml
+ModuleNotFoundError: No module named 'yaml'
+
+
+======================================================================
+ERROR: test_review_supplement (unittest.loader._FailedTest.test_review_supplement)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_review_supplement
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/unittest/loader.py", line 394, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/loader.py", line 337, in _get_module_from_name
+    __import__(name)
+  File "/workspace/chats/39f61d71ffc55c0c7d36854e/tests/test_review_supplement.py", line 10, in <module>
+    from src.local_validation import InstalledOllama, messages_for, policy_pass, verdict
+  File "/workspace/chats/39f61d71ffc55c0c7d36854e/src/local_validation.py", line 19, in <module>
+    import yaml
+ModuleNotFoundError: No module named 'yaml'
+
+
+----------------------------------------------------------------------
+Ran 63 tests in 0.747s
+
+FAILED (errors=2, skipped=2)
+EXIT=1

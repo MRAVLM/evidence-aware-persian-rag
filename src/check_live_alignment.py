@@ -5,12 +5,14 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LIVE = ROOT / "results/live_e2e_2026-12-11_v1/summary.json"
+DEFAULT_TEX = ROOT / "paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex"
 
 
 def plain_tex(text):
@@ -36,8 +38,15 @@ def manuscript_sections(tex):
     }
 
 
-def audit(pdf_text=None):
-    tex = (ROOT / "paper/paper_en_ieee.tex").read_text(encoding="utf-8")
+def audit(pdf_text=None, tex_path=None):
+    tex_file = tex_path or DEFAULT_TEX
+    if not tex_file.is_absolute():
+        tex_file = ROOT / tex_file
+    if not tex_file.exists():
+        raise SystemExit(f"FAIL  manuscript not found: {tex_file}")
+    tex = tex_file.read_text(encoding="utf-8")
+    print(f"Manuscript: {tex_file.relative_to(ROOT) if tex_file.is_relative_to(ROOT) else tex_file}")
+    print(f"Manuscript sha256: {hashlib.sha256(tex_file.read_bytes()).hexdigest()}")
     summary = json.loads(LIVE.read_text(encoding="utf-8"))
     protocol = json.loads((LIVE.parent / "protocol.json").read_text(encoding="utf-8"))
     checks = []
@@ -69,7 +78,9 @@ def audit(pdf_text=None):
     footnote = vb.split(r"\parbox{\textwidth}", 1)[1].split(r"\end{table*}", 1)[0]
     check("rounding coincidence is only in Table I footnote", "rounding coincidence" in footnote and "rounding coincidence" not in body and tex.count("rounding coincidence") == 1)
     check("Table V labels historical VRAM separately", "VRAM above, hist." in tex)
-    check("Table V has separate measured live rows", "Live C latency (s/query)" in tex and "Live system GPU delta (MiB)" in tex)
+    check("Table V has separate measured live rows",
+          ("Live-stage sum (s/query)" in tex or "Live C latency (s/query)" in tex)
+          and "Live system GPU delta (MiB)" in tex)
     if pdf_text:
         text = pdf_text.read_text(encoding="utf-8")
         pdf_abstract = text.split("Abstract—", 1)[1].split("Index Terms—", 1)[0]
@@ -86,8 +97,10 @@ def audit(pdf_text=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pdf-text", type=Path)
+    parser.add_argument("--tex", type=Path, default=DEFAULT_TEX,
+                        help="LaTeX manuscript to check (default: revised release-bundle manuscript)")
     args = parser.parse_args()
-    raise SystemExit(0 if audit(args.pdf_text) else 1)
+    raise SystemExit(0 if audit(args.pdf_text, args.tex) else 1)
 
 
 if __name__ == "__main__":

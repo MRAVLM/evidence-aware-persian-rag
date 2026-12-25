@@ -115,7 +115,7 @@ The following rows report checks, not a submission-readiness determination.
 | Printed table cells | 127/127, exit 0; includes live Table V rows and Table IV totals | `python src/check_tables.py` |
 | Table I citation column | 9/9, exit 0 | `python src/check_table1.py` |
 | Live alignment | 30/30, exit 0; PDF sections, summary.json, Abstract, Table I/V, memory scope | `python -m src.check_live_alignment --pdf-text results/final_revision_2026-12-11/release_ff_v1/final_pdf.txt` |
-| Unit tests | 50 discovered, 49 pass, 1 skip (needs `HUMAN_DEV_LABELS`), exit 0; includes 8 new byte-preservation tests | `python -m unittest discover -s tests -v` |
+| Unit tests | 76 discovered, 74 pass, 2 skip (needs `HUMAN_DEV_LABELS`; external CPU archive absent), exit 0 | `python -m unittest discover -s tests -v` |
 | Review supplement audit | staged-blob classification: exact, verified redaction, line-ending-only, verified redaction + line-ending, and 4 unresolved expected files; full supplement remains 28/29 on the working tree | `results/final_revision_2026-12-11/release_ff_v1/`, staged-blob audit ledger |
 | Annotation cells | four CSVs each 15 -> 0; 60 cells only, all other bytes identical to backup; TEST remains empty | `option_b_v1/annotation_changes.json`, four `*.cells.diff` files |
 | Annotation structure | full pair 1/1 and DEV pair 1/1, exit 0; no double-labelled DEV pairs, kappa unavailable (exit 1) | `annotation_validate.stdout.txt`, `annotation_dev_validate.stdout.txt`, `annotation_kappa.stdout.txt` |

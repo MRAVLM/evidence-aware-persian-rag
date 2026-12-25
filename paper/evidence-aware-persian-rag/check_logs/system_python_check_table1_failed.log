@@ -1,0 +1,6 @@
+$ python3 src/check_table1.py
+Traceback (most recent call last):
+  File "/workspace/chats/39f61d71ffc55c0c7d36854e/src/check_table1.py", line 17, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+EXIT=1

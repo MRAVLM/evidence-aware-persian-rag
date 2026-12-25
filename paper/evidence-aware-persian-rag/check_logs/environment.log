@@ -1,0 +1,6 @@
+$ bash -lc python3 --version; /tmp/review-venv/bin/python -c "import numpy,yaml; print(\"numpy\",numpy.__version__,\"PyYAML\",yaml.__version__)"; git rev-parse HEAD; sha256sum paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
+Python 3.12.3
+numpy 2.4.3 PyYAML 6.0.3
+ed2d6a9eb68386ae1b01e66ada47c020472d8712
+2b0cc266bdb39b2305e1705ecdea07cbd5c725ef160ac72046e66820b21a4ff1  paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
+EXIT=0

@@ -10,7 +10,9 @@ macro so the abandoned denominator stays auditable.
 """
 from __future__ import annotations
 
+import argparse
 import csv
+import hashlib
 import re
 from pathlib import Path
 
@@ -18,7 +20,15 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results" / "measurement_revision_v1"
-TEX = ROOT / "paper" / "paper_en_ieee.tex"
+DEFAULT_TEX = ROOT / "paper" / "evidence-aware-persian-rag" / "evidence-aware-persian-rag-revised.tex"
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--tex", type=Path, default=DEFAULT_TEX,
+                    help="LaTeX manuscript to check (default: revised release-bundle manuscript)")
+args = parser.parse_args()
+TEX = args.tex if args.tex.is_absolute() else ROOT / args.tex
+if not TEX.exists():
+    raise SystemExit(f"FAIL  manuscript not found: {TEX}")
 SYSTEMS = ("baseline", "prompted", "evidence_aware")
 LABELS = {"baseline": "A: Baseline RAG", "prompted": "B: Prompted RAG", "evidence_aware": "C: Evidence-aware RAG"}
 
@@ -51,6 +61,8 @@ with (RESULTS / "citation_before_after_pooled.csv").open(encoding="utf-8-sig") a
               f"pooled citations {r['historical_citation_count']}")
 
 tex = TEX.read_text(encoding="utf-8")
+print(f"\n# manuscript: {TEX.relative_to(ROOT) if TEX.is_relative_to(ROOT) else TEX}")
+print(f"# manuscript sha256: {hashlib.sha256(TEX.read_bytes()).hexdigest()}")
 cells = {}
 for system in SYSTEMS:
     m = re.search(r"^" + re.escape(LABELS[system]) + r".*?&.*?&.*?&.*?&.*?&\s*([0-9.]+)\$\\pm\$([0-9.]+)(?: \((\d+)\))?", tex, re.M)

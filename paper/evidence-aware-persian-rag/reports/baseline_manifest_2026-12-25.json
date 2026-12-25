@@ -1,24 +1,10 @@
 {
-  "created_utc": "2026-12-25T22:25:56.509062+00:00",
+  "created_utc": "2026-12-25T22:46:24.231740+00:00",
   "repository": "https://github.com/MRAVLM/evidence-aware-persian-rag",
   "branch": "freebuff/39f61d71ffc55c0c7d36854e",
-  "head": "ed2d6a9eb68386ae1b01e66ada47c020472d8712",
+  "head": "cfe15d7b58af14a25560a0207c9c77b901bf601f",
   "worktree_status": [
-    " M .github/workflows/checks.yml",
-    " M README.md",
-    " M SUBMISSION_CHECKLIST.md",
-    " M configs/config.yaml",
-    " M data/splits/split_summary.json",
-    " M paper/evidence-aware-persian-rag/README.md",
-    " M src/check_live_alignment.py",
-    " M src/check_table1.py",
-    " M src/check_tables.py",
-    "?? paper/evidence-aware-persian-rag/REVIEW_DELIVERABLES.md",
-    "?? paper/evidence-aware-persian-rag/check_logs/",
-    "?? paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf",
-    "?? paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex",
-    "?? paper/evidence-aware-persian-rag/reconciliation_checks.py",
-    "?? src/reconciliation_checks.py"
+    " M paper/evidence-aware-persian-rag/REVIEW_DELIVERABLES.md"
   ],
   "sha256": {
     "paper/evidence-aware-persian-rag/evidence-aware-persian-rag.tex": "fd916a6dec2fc851acc4c11061e5271938a26febede25ca440c325fa1c7e6314",
@@ -55,7 +41,7 @@
     "src/verify_numbers.py": "19f1b9c1d7e1ca2faf61667df0ab2606eed016ba82bcf057357b2c1d0f6b6308",
     "src/check_live_alignment.py": "033ffd43e81155378f88e3286fb13ac61d0c36c5ba02541fb86da0f1d116f640",
     "src/reconciliation_checks.py": "88baf06b68089ba6a19841e40bb94f1804f6218220ca288c11d9538537d77f96",
-    ".github/workflows/checks.yml": "925ec301c5aba991fa8498124944607ef25195920df34b9d4f44b5dab1a111d5",
+    ".github/workflows/checks.yml": "9766c2808faf98c816a884a6e6f07b77c2e615005db7872ab5efa8e333657c86",
     "README.md": "756fee490a532d454c09c19ba9267eb24f511be33d20f2fc60820d6d09345fa4"
   },
   "missing_optional_inputs": [

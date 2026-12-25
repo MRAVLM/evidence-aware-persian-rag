@@ -9,6 +9,8 @@ Date: 25 December 2026
 - Local shell: read/write access confirmed.
 - Repository read access: confirmed with `git ls-remote`.
 - GitHub write access from the shell: not available. `git push --dry-run` failed with `fatal: could not read Username for 'https://github.com'`.
+- GitHub push through the connected integration: confirmed. Branch `freebuff/39f61d71ffc55c0c7d36854e` was pushed at commits `b3d9557` and `cfe15d7`.
+- GitHub Actions: the workflow ran on commit `cfe15d7`. The LaTeX job passed. The numbers job passed every check except the intended author-input gate.
 - GitHub Actions administration and branch protection: not available.
 - Final manuscript: `paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex`.
 - Release bundle: `paper/evidence-aware-persian-rag/`, added at commit `669953e7cca0a2b5deeb67c3368d01aa85061db2`; its README records base commit `9e7a96c0b305c26fab7269b63651df93b7ff9cf1`.
@@ -31,7 +33,7 @@ A full working-tree manifest is in `paper/evidence-aware-persian-rag/reports/bas
 | `data/splits/split_summary.json` | `8d0c0e55a54c6521872f858a67dc0345ae4a32ec223cebb8f1a48a93c8262553` | corrected derived summary |
 | `configs/config.yaml` | `d7ea06925ee4c2b11329ad3da44dfdc79e18c137afe671659734dca248adcca7` | configuration; comments clarified |
 | `requirements.txt` | `2e665f4f55fb46704d53ef4f0f03d696073993fb8c23300bd598f1bf27730b3f` | pinned check dependencies |
-| `.github/workflows/checks.yml` | `925ec301c5aba991fa8498124944607ef25195920df34b9d4f44b5dab1a111d5` | CI workflow |
+| `.github/workflows/checks.yml` | `9766c2808faf98c816a884a6e6f07b77c2e615005db7872ab5efa8e333657c86` | CI workflow |
 | `src/check_tables.py` | `fc0aef789771763bb6fb5b15618df879abb3921f29bb9c88305c41d04cd0bf76` | manuscript-parameterized table check |
 | `src/check_table1.py` | `0cd9d937f9cac36b5c945d7d2c8bc2cf23d1fc35585c96ebbd2df3e3383d17ee` | manuscript-parameterized citation check |
 | `src/check_live_alignment.py` | `033ffd43e81155378f88e3286fb13ac61d0c36c5ba02541fb86da0f1d116f640` | manuscript-parameterized live-scope check |
@@ -160,7 +162,14 @@ Workflow: `.github/workflows/checks.yml`.
 - CI does not run model inference or download model weights. It does not perform visual inspection or create human labels.
 - Skips: two unit tests skip with an explicit reason (missing human labels and missing external CPU archive). Other missing required files cause errors.
 
-Current CI status: not run at the time this report was written. The shell lacks GitHub credentials. A push through the connected GitHub integration is attempted after commit; the run URL and status are reported in the final response and, if available, added here after the run.
+CI run: [run 51858672162](https://github.com/MRAVLM/evidence-aware-persian-rag/actions/runs/51858672162) on commit `cfe15d7b58af14a25560a0207c9c77b901bf601f`.
+
+- Overall status: completed with failure. This is expected while the mean-\(S\) marker remains.
+- `latex` job: success. The revised manuscript compiled; the PDF text and live-scope check passed.
+- `numbers` job: all steps passed except `Author-input gate (expected to fail while mean-S is unresolved)`. Unit tests, 97/97 number checks, revised 127/127 table cells, revised Table I, legacy checks, source live-scope, annotation structure and 44/44 reconciliation checks passed on the runner.
+- Artifact: `revised-manuscript-pdf`, 178,445 bytes, artifact id `17876843772`, created 25 December 2026. Download URL: `https://api.github.com/repos/MRAVLM/evidence-aware-persian-rag/actions/artifacts/17876843772/zip` (GitHub may require sign-in for artifact download).
+
+A later report-only commit triggers the same workflow; the run above is the code-and-manuscript run for the pin to Ubuntu 24.04.
 
 Required branch-protection settings for an administrator (not configured by this audit): require the `numbers` job and the `latex` job on the default branch. Keep the author-input gate required until the mean-\(S\) decision is recorded.
 
@@ -183,4 +192,4 @@ AI detection was not performed. No authorized detector was available. No score i
 
 ## 12. Completion statement
 
-The independent checks, manuscript revision, derived split correction, PDF build and CI workflow are complete to the extent supported by the available files. The project is not submission-ready because the mean-\(S\) conflict and author-only decisions remain open, and CI has not been run in this report.
+The independent checks, manuscript revision, derived split correction, PDF build and CI workflow are complete to the extent supported by the available files. CI ran on commit `cfe15d7`: the LaTeX job passed and the numbers job failed only at the intended author-input gate. The project is not submission-ready because the mean-\(S\) conflict and other author-only decisions remain open.

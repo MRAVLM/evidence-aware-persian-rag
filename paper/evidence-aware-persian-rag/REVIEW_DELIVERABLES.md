@@ -154,7 +154,7 @@ Workflow: `.github/workflows/checks.yml`.
 
 - Triggers: `push`, `pull_request`, `workflow_dispatch`.
 - Permissions: `contents: read`.
-- Python: 3.12.3, with packages from pinned `requirements.txt`.
+- Runner: Ubuntu 24.04. Python: 3.12.3, with packages from pinned `requirements.txt`.
 - `numbers` job: unit tests, headline numbers, revised table and Table I checks, legacy compatibility checks, live-scope source check, annotation structure, reconciliation, and the author-input gate. The final step exits 1 while mean \(S\) is unresolved.
 - `latex` job: `xu-cheng/latex-action@v3` with XeLaTeX, PDF text alignment, and artifact upload of the PDF and TeX log.
 - CI does not run model inference or download model weights. It does not perform visual inspection or create human labels.

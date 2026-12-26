@@ -1,0 +1,52 @@
+CI run: https://github.com/MRAVLM/evidence-aware-persian-rag/actions/runs/51988831743
+Run id: 51988831743
+Commit: 1bcb7fc97fd6825d6007f5f30f4f0cf8dadb7e81
+Status: completed
+Conclusion: failure
+Failure reason: numbers job failed only at the intended author-input gate while mean-S remains unresolved.
+
+Job results:
+- numbers: failure. All steps passed except "Author-input gate (expected to fail while mean-S is unresolved)".
+  - Split summary step passed; printed the independent recalculation line and summary SHA256.
+  - Deterministic reconciliation: 47/47 checks pass; AUTHOR INPUT STILL REQUIRED: mean archived gate score S.
+- latex: success. Tectonic 0.17.0 compile, PDF hash comparison, PDF text check, upload and artifact metadata steps passed.
+
+Split-summary check output from CI:
+Independent recalculation: expected counts built from raw DEV/TEST JSONL rows and dataset_summary.json totals (no generator code imported)
+Summary: data/splits/split_summary.json
+PASS  checked-in split summary equals the regenerated summary
+sha256: 8d0c0e55a54c6521872f858a67dc0345ae4a32ec223cebb8f1a48a93c8262553
+
+PDF hash comparison output from CI:
+Committed release PDF SHA256: 0bb29bded3787f9e684ce1bb5fcae2a46869fe6b3d7a1f016f0473fc8c8896d9
+Committed release PDF bytes: 176870
+CI-built PDF SHA256: 0bb29bded3787f9e684ce1bb5fcae2a46869fe6b3d7a1f016f0473fc8c8896d9
+CI-built PDF bytes: 176870
+RESULT: CI-built PDF is byte-identical to the committed release PDF
+
+PDF artifact metadata printed by CI:
+artifact name: revised-manuscript-pdf
+artifact id: 17927646921
+artifact url: https://github.com/MRAVLM/evidence-aware-persian-rag/actions/runs/51988831743/artifacts/17927646921
+artifact digest: be4950f3d1368cf6358a238a6ddd33a7460998dea7b17da391129ec508e43fad
+run id: 51988831743
+run attempt: 1
+commit: 1bcb7fc97fd6825d6007f5f30f4f0cf8dadb7e81
+CI-built PDF SHA256: 0bb29bded3787f9e684ce1bb5fcae2a46869fe6b3d7a1f016f0473fc8c8896d9
+
+Artifact API metadata:
+{"archive_download_url":"https://api.github.com/repos/MRAVLM/evidence-aware-persian-rag/actions/artifacts/17927646921/zip","created_at":"2026-12-26T18:20:29Z","digest":"sha256:be4950f3d1368cf6358a238a6ddd33a7460998dea7b17da391129ec508e43fad","expired":false,"id":17927646921,"name":"revised-manuscript-pdf","size_in_bytes":176742,"workflow_run":{"head_sha":"1bcb7fc97fd6825d6007f5f30f4f0cf8dadb7e81","id":51988831743}}
+
+Artifact downloaded with:
+gh run download 51988831743 -R MRAVLM/evidence-aware-persian-rag -n revised-manuscript-pdf -D /tmp/ci-art-new
+
+Extracted artifact contents:
+0bb29bded3787f9e684ce1bb5fcae2a46869fe6b3d7a1f016f0473fc8c8896d9  evidence-aware-persian-rag-revised.pdf
+b181ca6840521f5b64c0cb00cff76fde91987d22b9edc364405d95b3cfaa60db  evidence-aware-persian-rag-revised.log
+176870 bytes: evidence-aware-persian-rag-revised.pdf
+33661 bytes: evidence-aware-persian-rag-revised.log
+
+Notes:
+- size_in_bytes 176742 is the compressed artifact zip size; the extracted PDF is 176870 bytes.
+- The downloaded CI PDF SHA256 equals the committed release PDF SHA256: 0bb29bded3787f9e684ce1bb5fcae2a46869fe6b3d7a1f016f0473fc8c8896d9.
+- The build hash and artifact metadata are also printed in the workflow log, so they remain available if the artifact cannot be downloaded.

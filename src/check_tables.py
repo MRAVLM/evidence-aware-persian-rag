@@ -210,7 +210,7 @@ chk("cost C gate replay s/180 q", num(replay_row[3]), max(replays), 0.0006)
 results.append((vram_row[3] == "not measured" and "hist." in vram_row[0],
                 "cost table C historical VRAM is not measured; separate live row is scoped"))
 live = json.loads((RES / "live_e2e_2026-12-11_v1" / "summary.json").read_text(encoding="utf-8"))
-live_lat = t4.get("Live C latency (s/query)")
+live_lat = t4.get("Live C latency (s/query)") or t4.get("Live-stage sum (s/query)")
 live_gpu = t4.get("Live system GPU delta (MiB)")
 chk("cost live C end-to-end latency (s/query)", num(live_lat[3]) if live_lat else None,
     live["generation"]["per_query_total_s"]["mean"], 0.0005)

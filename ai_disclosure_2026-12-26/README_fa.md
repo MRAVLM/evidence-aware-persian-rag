@@ -22,7 +22,7 @@
 بخش **«VII. Declaration of AI Use»** پیش از بخش **References** به مقاله اضافه شد:
 
 - `paper/evidence-aware-persian-rag/evidence-aware-persian-rag.tex` — منبع LaTeX
-- `paper/evidence-aware-persian-rag/evidence-aware-persian-rag.pdf` — بازساخته‌شده با Tectonic، ۷ صفحه، بخش اعلامیه در **صفحهٔ ۶**
+- `paper/evidence-aware-persian-rag/evidence-aware-persian-rag.pdf` — بازساخته‌شده با Tectonic؛ پس از فشرده‌سازی ۲۶ دسامبر ۲۰۲۶، **۶ صفحه** و بخش اعلامیه همچنان در **صفحهٔ ۶**
 - `paper/evidence-aware-persian-rag/evidence-aware-persian-rag.docx` — نسخهٔ Word ویرایش شد
 - `research_audit_2026-12-13_v2/manuscript/paper_en_ieee.tex` و `paper_en_ieee.pdf` — همین تغییر، همان PDF
 

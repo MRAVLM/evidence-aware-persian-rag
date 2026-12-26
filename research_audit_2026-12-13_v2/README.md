@@ -15,7 +15,7 @@ branch; it does not modify `main` and does not replace the release paper.
 | Path | Contents |
 |---|---|
 | `manuscript/paper_en_ieee.tex` | revised IEEE manuscript |
-| `manuscript/paper_en_ieee.pdf` | 7-page compiled PDF (IEEEtran, Letter) |
+| `manuscript/paper_en_ieee.pdf` | 6-page compiled PDF (IEEEtran, Letter), revision of 26 December 2026 |
 | `manuscript/refs.bib`, `manuscript/figures/fig_risk.png` | bibliography and Fig. 1 |
 | `reports/02_FINAL_REPORT_fa.md` | final report: priority issues, corrections, human-sheet plan, PDF match, remaining limits and readiness |
 | `reports/01_PRE_EDIT_AUDIT_AND_PLAN_fa.md` | pre-edit audit and plan |
@@ -60,11 +60,15 @@ resources:
 tectonic --only-cached --keep-logs paper_en_ieee.tex
 ```
 
-The build has zero errors, zero overfull boxes and zero missing characters; seven
-underfull-box warnings remain. Tectonic exits non-zero when the TeX engine emits
-warnings. The delivered PDF and a rebuild from a byte-identical source copy have
-identical extracted text (36,634 characters); their byte hashes differ only
-because each build embeds its own creation date and document ID.
+The 26 December 2026 revision was compressed from 7 to 6 pages (tighter prose,
+compact table/figure layout; all tables, the figure, all 22 references and every
+reported number remain). Its build has zero errors, zero overfull boxes and zero
+missing characters; the 7-page build of 13 December 2026 had seven underfull-box
+warnings and identical extracted text to its source copy (36,634 characters).
+The 6-page PDF has 34,855 extracted characters and its AI-use declaration is on
+page 6. The Word export in `paper/evidence-aware-persian-rag/` predates the
+6-page compression. Decisions and open items are recorded in
+`docs/research_decisions_2026-12-26_fa.md`.
 
 ## Scope
 

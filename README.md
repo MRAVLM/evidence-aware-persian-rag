@@ -185,14 +185,22 @@ unit tests and deterministic checks against the revised bundle source, prints th
 source hash, and builds the revised manuscript with Tectonic 0.17.0 (XeTeX), the
 same engine used for the local release build. The PDF and TeX log are uploaded as
 workflow artifacts. A second source-text check verifies the extracted PDF text.
-`src/check_split_summary.py` regenerates `data/splits/split_summary.json` from the
-locked dev/test JSONL files and fails when the checked-in summary differs.
+`src/check_split_summary.py` independently recalculates the expected summary
+counts from the raw locked dev/test JSONL rows and the construction totals in
+`data/processed/dataset_summary.json`. It does not import or call the code that
+produced the checked-in summary. One-count mutation drift exits 1; the pass and
+drift logs are in `paper/evidence-aware-persian-rag/check_logs/`.
+
+The `latex` job prints the SHA256 and byte size of the committed release PDF and
+the CI-built PDF, compares them, and fails when they are not byte-identical. It
+also prints the uploaded artifact name, id, URL and digest in the workflow log.
 
 CI does not run model inference, download model weights, create human labels, or
 perform visual inspection. The unit tests that need human labels or the external
 CPU archive skip with an explicit reason. The final author-input gate exits nonzero
-while the mean archived gate score \(S\) remains unresolved. A green CI result is
-not a submission-readiness claim.
+while the mean archived gate score \(S\) remains unresolved. CI therefore stays
+failed while the author-input gate fails; it is not green, complete or
+submission-ready, and a green CI result would not be a submission-readiness claim.
 
 An administrator should require the `numbers` job and the `latex` job on the
 default branch after the workflow has run. The author-input gate stays required

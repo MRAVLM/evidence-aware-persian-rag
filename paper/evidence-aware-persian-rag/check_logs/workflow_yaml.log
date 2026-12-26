@@ -1,6 +1,26 @@
-jobs: ['numbers', 'latex']
+file: .github/workflows/checks.yml
 permissions: {'contents': 'read'}
-numbers runner: ubuntu-24.04
-  steps: ; ; Install pinned measurement dependencies; Print the target manuscript and hash; Unit tests; Headline numbers; Revised manuscript table cells; Revised manuscript Table I citation definition; Legacy table cells (backward compatibility); Legacy Table I citation definition (backward compatibility); Live-scope alignment from TeX source; Labelling sheets are structurally intact; Split summary is regenerated from the locked dev/test splits; Splits, scores, bootstrap and manuscript integrity; Author-input gate (expected to fail while mean-S is unresolved)
-latex runner: ubuntu-24.04
-  steps: ; ; Install Tectonic 0.17.0; Compile revised manuscript with Tectonic 0.17.0; Install poppler-utils; Check extracted PDF text and live-scope alignment; Upload compiled PDF and TeX logs
+job: numbers; runs-on: ubuntu-24.04
+  step: Install pinned measurement dependencies
+  step: Print the target manuscript and hash
+  step: Unit tests
+  step: Headline numbers
+  step: Revised manuscript table cells
+  step: Revised manuscript Table I citation definition
+  step: Legacy table cells (backward compatibility)
+  step: Legacy Table I citation definition (backward compatibility)
+  step: Live-scope alignment from TeX source
+  step: Labelling sheets are structurally intact
+  step: Split summary is regenerated from the locked dev/test splits
+  step: Splits, scores, bootstrap and manuscript integrity
+  step: Author-input gate (expected to fail while mean-S is unresolved)
+job: latex; runs-on: ubuntu-24.04
+  step: Install Tectonic 0.17.0
+  step: Record committed release PDF SHA256
+  step: Compile revised manuscript with Tectonic 0.17.0
+  step: Compare CI-built PDF SHA256 with committed release PDF
+  step: Install poppler-utils
+  step: Check extracted PDF text and live-scope alignment
+  step: Upload compiled PDF and TeX logs
+  step: Print PDF artifact metadata and build hash
+YAML_OK

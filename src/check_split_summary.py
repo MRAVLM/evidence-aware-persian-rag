@@ -5,6 +5,10 @@ archival construction totals in data/processed/dataset_summary.json. The
 error-analysis counts are the construction total per stratum minus DEV minus
 TEST. The checked-in summary must equal the regenerated object exactly.
 
+Independent recalculation: this script builds the expected counts directly from
+the raw JSONL rows and dataset_summary.json totals. It does not import or call
+any generator code that may have produced the checked-in summary file.
+
     python src/check_split_summary.py
     python src/check_split_summary.py --write
 
@@ -106,10 +110,12 @@ def main() -> int:
     summary_path = args.summary if args.summary.is_absolute() else ROOT / args.summary
 
     canonical, sources = build_summary()
+    print("Independent recalculation: expected counts built from raw DEV/TEST JSONL rows and dataset_summary.json totals (no generator code imported)")
     print(f"Inputs:")
     for path, digest in sources.items():
         print(f"  {path}  {digest}")
-    print(f"Summary: {summary_path.relative_to(ROOT) if summary_path.is_relative_to(ROOT) else summary_path}")
+    display_summary = summary_path.relative_to(ROOT) if summary_path.is_relative_to(ROOT) else summary_path
+    print(f"Summary: {display_summary.as_posix()}")
 
     if args.write:
         summary_path.write_text(

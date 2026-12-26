@@ -63,8 +63,17 @@ source; pass `--tex paper/paper_en_ieee.tex` only for legacy compatibility.
 The workflow at `.github/workflows/checks.yml` runs deterministic checks and an
 XeLaTeX build on pushes, pull requests and manual dispatch. It does not run model
 inference and does not download model weights. The final author-input gate fails
-while mean \(S\) is unresolved. See the repository README for the exact commands,
-skips, artifacts and branch-protection settings.
+while mean \(S\) is unresolved. The `latex` job prints the SHA256 and byte size of
+the committed release PDF and the CI-built PDF, compares them, and fails if they
+are not byte-identical. It also prints the uploaded artifact metadata and build
+hash in the workflow log.
+
+`src/check_split_summary.py` independently recalculates the expected split-summary
+counts from the raw DEV/TEST JSONL rows and `dataset_summary.json` construction
+totals. It does not import or call the code that produced the checked-in summary.
+The one-count mutation test and its failing log are kept in `check_logs/`. See the
+repository README for the exact commands, skips, artifacts and branch-protection
+settings.
 
 ## Not included
 

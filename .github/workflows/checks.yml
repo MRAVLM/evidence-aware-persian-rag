@@ -93,6 +93,17 @@ jobs:
           tar -xzf /tmp/tectonic.tar.gz -C /tmp/tectonic-bin
           /tmp/tectonic-bin/tectonic --version
 
+      - name: Record committed release PDF SHA256
+        id: committed_pdf
+        run: |
+          pdf=paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf
+          committed_hash=$(sha256sum "$pdf" | awk '{print $1}')
+          committed_bytes=$(stat -c '%s' "$pdf")
+          echo "hash=$committed_hash" >> "$GITHUB_OUTPUT"
+          echo "bytes=$committed_bytes" >> "$GITHUB_OUTPUT"
+          echo "Committed release PDF SHA256: $committed_hash"
+          echo "Committed release PDF bytes: $committed_bytes"
+
       - name: Compile revised manuscript with Tectonic 0.17.0
         working-directory: paper/evidence-aware-persian-rag
         env:
@@ -101,6 +112,26 @@ jobs:
           /tmp/tectonic-bin/tectonic --keep-logs --outdir /tmp/texbuild evidence-aware-persian-rag-revised.tex
           cp /tmp/texbuild/evidence-aware-persian-rag-revised.pdf .
           cp /tmp/texbuild/evidence-aware-persian-rag-revised.log .
+
+      - name: Compare CI-built PDF SHA256 with committed release PDF
+        id: compare_pdf
+        run: |
+          pdf=paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf
+          built_hash=$(sha256sum "$pdf" | awk '{print $1}')
+          built_bytes=$(stat -c '%s' "$pdf")
+          committed_hash="${{ steps.committed_pdf.outputs.hash }}"
+          committed_bytes="${{ steps.committed_pdf.outputs.bytes }}"
+          echo "hash=$built_hash" >> "$GITHUB_OUTPUT"
+          echo "Committed release PDF SHA256: $committed_hash"
+          echo "Committed release PDF bytes: $committed_bytes"
+          echo "CI-built PDF SHA256: $built_hash"
+          echo "CI-built PDF bytes: $built_bytes"
+          if [ "$built_hash" = "$committed_hash" ]; then
+            echo "RESULT: CI-built PDF is byte-identical to the committed release PDF"
+          else
+            echo "RESULT: CI-built PDF is NOT byte-identical to the committed release PDF"
+            exit 1
+          fi
 
       - name: Install poppler-utils
         run: |
@@ -115,6 +146,7 @@ jobs:
             --pdf-text /tmp/revised_pdf.txt
 
       - name: Upload compiled PDF and TeX logs
+        id: upload_pdf
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -123,3 +155,15 @@ jobs:
           path: |
             paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf
             paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.log
+
+      - name: Print PDF artifact metadata and build hash
+        if: always()
+        run: |
+          echo "artifact name: revised-manuscript-pdf"
+          echo "artifact id: ${{ steps.upload_pdf.outputs.artifact-id }}"
+          echo "artifact url: ${{ steps.upload_pdf.outputs.artifact-url }}"
+          echo "artifact digest: ${{ steps.upload_pdf.outputs.artifact-digest }}"
+          echo "run id: ${{ github.run_id }}"
+          echo "run attempt: ${{ github.run_attempt }}"
+          echo "commit: ${{ github.sha }}"
+          echo "CI-built PDF SHA256: ${{ steps.compare_pdf.outputs.hash }}"

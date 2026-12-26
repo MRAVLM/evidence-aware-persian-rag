@@ -11,7 +11,7 @@ annotation was produced.
 | File | Description |
 |---|---|
 | `evidence-aware-persian-rag.pdf` | 7-page IEEEtran manuscript (Letter) |
-| `evidence-aware-persian-rag.docx` | editable Word version: single column, 9 pages in Word, 5 real tables, 1 figure, 22 IEEE references |
+| `evidence-aware-persian-rag.docx` | editable Word version: single column, 5 real tables, 1 figure, 22 IEEE references, and the Declaration of AI Use section |
 | `evidence-aware-persian-rag.tex` | LaTeX source of the PDF |
 | `refs.bib` | bibliography used by the source |
 | `figures/fig_risk.png` | Fig. 1 (UAR–coverage operating curve) |
@@ -35,6 +35,15 @@ annotation was produced.
 - No multi-feature advantage over relevance alone is established: matched
   coverage intervals include zero and the ordering reverses at coverage 0.8.
   The conflict cue received zero weight.
+
+## AI disclosure (26 December 2026)
+
+- A `Declaration of AI Use` section now appears before the References section
+  (page 6 of the 7-page PDF), as required by the conference AI-use policy.
+  The LaTeX source, PDF and Word file were updated; the PDF was rebuilt with
+  Tectonic (7 pages, 0 errors).
+- The filled corresponding-author Disclosure and Undertaking Form is in
+  `ai_disclosure_2026-12-26/` at the repository root.
 
 ## Verification summary
 

@@ -1,11 +1,54 @@
-$ /tmp/review-venv/bin/python <pdf font/page audit>
-pages 7
-EMBEDDED /AKHCZK+Amiri-Regular first_page 2
-EMBEDDED /BZIVMZ+TeXGyreTermes-BoldItalic-Identity-H first_page 1
-EMBEDDED /IHAIZV+TeXGyreTermes-Regular-Identity-H first_page 7
-EMBEDDED /IXFAWU+TeXGyreTermes-Bold-Identity-H first_page 5
-EMBEDDED /TQTHRL+TeXGyreTermesMath-Regular-Identity-H first_page 6
-EMBEDDED /VDVGTR+TeXGyreCursor-Regular-Identity-H first_page 7
-EMBEDDED /YEUUOC+TeXGyreTermes-Italic-Identity-H first_page 7
-unique_fonts 7 all_embedded True
+$ python src/audit_pdf_fonts.py paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf
+--- page 1 ---
+    2798 chars  IHAIZV+TeXGyreTermes-Regular           sizes [10.0, 23.9, 11.0]  e.g. 'TransparentRetrievalThresholdsforAbste'
+    1619 chars  IXFAWU+TeXGyreTermes-Bold              sizes [9.0, 10.0]  e.g. '\u2014Weevaluatetransparentretrievalthresho'
+      18 chars  BZIVMZ+TeXGyreTermes-BoldItalic        sizes [9.0]  e.g. 'AbstractIndexTerms'
+--- page 2 ---
+    4338 chars  IHAIZV+TeXGyreTermes-Regular           sizes [10.0, 7.4]  e.g. 'Fengetal.identifyknowledgegapsthroughm'
+     263 chars  YEUUOC+TeXGyreTermes-Italic            sizes [10.0]  e.g. 'A.SystemA:BaselineRAGB.SystemB:Prompte'
+     111 chars  TQTHRL+TeXGyreTermesMath-Regular       sizes [10.0, 7.4]  e.g. '\U0001d458\U0001d458=5[1]\u2026[\U0001d458]\U0001d438\U0001d45e\U0001d446(\U0001d45e,\U0001d438)=\U0001d4641\u0302\U0001d436+\U0001d4642\u0302\U0001d436\u2212\U0001d4643\u0302\U0001d436,\U0001d4641+'
+      59 chars  IXFAWU+TeXGyreTermes-Bold              sizes [10.0]  e.g. 'Abstentionandselectiveprediction.Local'
+      31 chars  AKHCZK+Amiri-Regular                   sizes [10.0]  e.g. '.\u062a\u0633\u06cc\u0646\u06cc\u0641\u0627\u06a9\u06cc\u0639\u0637\u0642\u062e\u0633\u0627\u067e\u06cc\u0627\u0631\u0628\u062f\u0648\u062c\u0648\u0645\u062f\u0647\u0627\u0648\u0634'
+      17 chars  VDVGTR+TeXGyreCursor-Regular           sizes [10.0]  e.g. 'configs/config.yaml'
+--- page 3 ---
+    4812 chars  IHAIZV+TeXGyreTermes-Regular           sizes [10.0]  e.g. 'thereleasedpackage.AllsystemsuseBGE-M3'
+     218 chars  YEUUOC+TeXGyreTermes-Italic            sizes [10.0]  e.g. 'lexicalproxyB.Datasetmissingfactpartia'
+      43 chars  TQTHRL+TeXGyreTermesMath-Regular       sizes [10.0, 7.4]  e.g. '\U0001d45d\U0001d458\U0001d451\U0001d456=1\U0001d43c\U0001d434=|\U0001d43c|\u22121\u2211\U0001d456\u2208\U0001d43c\U0001d451\U0001d456|\U0001d434|\u22121\u2211\U0001d456\u2208\U0001d434\U0001d451\U0001d4561\u2212\U0001d458\U0001d458\xb1\U0001d705='
+--- page 4 ---
+    4814 chars  IHAIZV+TeXGyreTermes-Regular           sizes [10.0]  e.g. 'ForTableI,retrievaliscomputedoncepersp'
+     134 chars  TQTHRL+TeXGyreTermesMath-Regular       sizes [10.0, 7.4]  e.g. '1.5\xd710\u22124\U0001d464=0.5/0.3/0.2\U0001d70f=0.5\xb1\xb1[0.03,0.17'
+     102 chars  IXFAWU+TeXGyreTermes-Bold              sizes [10.0]  e.g. 'H1H2H3Thesamepromptonadifferentruntime'
+      53 chars  YEUUOC+TeXGyreTermes-Italic            sizes [10.0]  e.g. 'F.ProtocolandSamplingVarianceB.MainRes'
+      30 chars  VDVGTR+TeXGyreCursor-Regular           sizes [10.0]  e.g. 'generation_reused_fromreplayed'
+--- page 5 ---
+    3883 chars  IHAIZV+TeXGyreTermes-Regular           sizes [10.0, 8.0, 9.0]  e.g. 'TABLEIMAINRESULTSONTHETESTSPLIT(180QUE'
+     126 chars  TQTHRL+TeXGyreTermesMath-Regular       sizes [10.0, 8.0, 9.0, 6.0]  e.g. '\U0001d45b\xb1\u2193\u2191\u2191\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb1\u2020\u2020\U0001d70f\u2217=0.75\U0001d70f\U0001d70f\U0001d70f\U0001d45f\U0001d461\U0001d45f,\U0001d461'
+      45 chars  YEUUOC+TeXGyreTermes-Italic            sizes [10.0]  e.g. 'C.UAR\u2013CoverageOperatingCurveD.ErrorAna'
+      24 chars  IXFAWU+TeXGyreTermes-Bold              sizes [10.0]  e.g. 'Constructionsensitivity.'
+--- page 6 ---
+    4916 chars  IHAIZV+TeXGyreTermes-Regular           sizes [10.0, 8.0]  e.g. 'TABLEIVAUTOMATICPRIMARY-ERRORPROXIESUN'
+     108 chars  YEUUOC+TeXGyreTermes-Italic            sizes [10.0]  e.g. 'E.LatencyandMemoryF.LimitationsConstru'
+      18 chars  TQTHRL+TeXGyreTermesMath-Regular       sizes [10.0, 8.0]  e.g. '\U0001d446\xb1\xb1\xb1\xb1\xb1\xb1\xb1\xb13128\u22121337'
+--- page 7 ---
+    4277 chars  IHAIZV+TeXGyreTermes-Regular           sizes [8.0, 10.0]  e.g. '[11]S.Feng,W.Shi,Y.Wang,W.Ding,V.Balac'
+    1370 chars  YEUUOC+TeXGyreTermes-Italic            sizes [8.0]  e.g. 'Proceedingsofthe62ndAnnualMeetingofthe'
+       7 chars  VDVGTR+TeXGyreCursor-Regular           sizes [10.0]  e.g. '9e7a96c'
+=== totals over the document ===
+    29838  IHAIZV+TeXGyreTermes-Regular
+     2057  YEUUOC+TeXGyreTermes-Italic
+     1804  IXFAWU+TeXGyreTermes-Bold
+      432  TQTHRL+TeXGyreTermesMath-Regular
+       54  VDVGTR+TeXGyreCursor-Regular
+       31  AKHCZK+Amiri-Regular
+       18  BZIVMZ+TeXGyreTermes-BoldItalic
+Total characters: 34234; TeX Gyre Termes (Times): 34149 (99.8%)
+=== embedded font streams (pypdf resource walk) ===
+PASS  /IHAIZV+TeXGyreTermes-Regular-Identity-H embedded=True
+PASS  /BZIVMZ+TeXGyreTermes-BoldItalic-Identity-H embedded=True
+PASS  /IXFAWU+TeXGyreTermes-Bold-Identity-H embedded=True
+PASS  /TQTHRL+TeXGyreTermesMath-Regular-Identity-H embedded=True
+PASS  /YEUUOC+TeXGyreTermes-Italic-Identity-H embedded=True
+PASS  /AKHCZK+Amiri-Regular embedded=True
+PASS  /VDVGTR+TeXGyreCursor-Regular-Identity-H embedded=True
+Embedded fonts: 7/7; pages: 7
 EXIT=0

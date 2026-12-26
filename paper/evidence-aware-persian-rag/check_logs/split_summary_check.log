@@ -1,0 +1,9 @@
+$ /tmp/review-venv/bin/python src/check_split_summary.py
+Inputs:
+  data/splits/dev.jsonl  31c9f44881336e60ea4d38cee8029ac2b489e6134051dcf59ca1537d5a23619c
+  data/splits/test.jsonl  6c72f43fbe92b426231ca605f289214115242ea5b9cedb90cf5ff8634e67b942
+  data/processed/dataset_summary.json  f9f2a8a4f716a0977f0f195fd38392f8e64d46a0c59cbeffe0774dde9a9f5a51
+Summary: data/splits/split_summary.json
+PASS  checked-in split summary equals the regenerated summary
+sha256: 8d0c0e55a54c6521872f858a67dc0345ae4a32ec223cebb8f1a48a93c8262553
+EXIT=0

@@ -2,7 +2,7 @@ $ /tmp/review-venv/bin/python -m src.reconciliation_checks --tex paper/evidence-
 Repository root: /workspace/chats/39f61d71ffc55c0c7d36854e
 Manuscript: paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
 Manuscript sha256: 2b0cc266bdb39b2305e1705ecdea07cbd5c725ef160ac72046e66820b21a4ff1
-HEAD: ed2d6a9eb68386ae1b01e66ada47c020472d8712
+HEAD: 411a10c50d4523adbdad2977973d3c94258cf149
 
 SPLIT COUNTS AND HASHES
 PASS  dev education|answerable  [jsonl=15 summary=15]
@@ -38,6 +38,9 @@ PASS  mean S seed 3 insufficient_evidence  [n=90 mean=0.541836]
 PASS  mean S is identical across seeds for refused_answerable  [0.652746]
 PASS  mean S is identical across seeds for passed_answerable  [0.860200]
 PASS  mean S is identical across seeds for insufficient_evidence  [0.541836]
+PASS  exactly one mean-S source-conflict marker is present  [count=1]
+PASS  conflicting and recomputed mean-S values appear only inside the marker  [0.676, 0.856, 0.555, 0.653, 0.860, 0.542]
+PASS  mean-S is described in exactly one manuscript sentence  [count=1]
 AUTHOR_INPUT_REQUIRED  mean archived gate score S  [submitted 0.676/0.856/0.555; archived predictions give 0.653/0.860/0.542; author must choose the intended statistic or confirm the recomputed values]
 
 IE-SUBTYPE RESIDUAL UAR (three seeds pooled)
@@ -64,6 +67,6 @@ PLACEHOLDER  [SOURCE CONFLICT  count=1
 PLACEHOLDER  [AUTHOR INPUT NEEDED  count=1
 PASS  author-input placeholders are visible  [mean-S conflict and AI-use disclosure]
 
-44/44 deterministic checks pass; 0 fail
+47/47 deterministic checks pass; 0 fail
 AUTHOR INPUT STILL REQUIRED: mean archived gate score S
 EXIT=1

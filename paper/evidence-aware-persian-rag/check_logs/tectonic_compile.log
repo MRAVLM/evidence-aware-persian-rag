@@ -1,4 +1,4 @@
-$ /tmp/tectonic-bin/tectonic --keep-logs --outdir /tmp/texbuild evidence-aware-persian-rag-revised.tex
+$ SOURCE_DATE_EPOCH=1798243200 /tmp/tectonic-bin/tectonic --keep-logs --outdir /tmp/texbuild evidence-aware-persian-rag-revised.tex
 note: generating format "latex"
 note: downloading tectonic-format-latex.tex
 note: downloading xelatex.ini
@@ -323,7 +323,7 @@ note: downloading texglyphlist.txt
 note: downloading pdfglyphlist.txt
 note: downloading glyphlist.txt
 note: Writing `/tmp/texbuild/evidence-aware-persian-rag-revised.log` (32.8720703125 KiB)
-note: Writing `/tmp/texbuild/evidence-aware-persian-rag-revised.pdf` (172.7265625 KiB)
+note: Writing `/tmp/texbuild/evidence-aware-persian-rag-revised.pdf` (172.724609375 KiB)
 note: Writing `/tmp/texbuild/evidence-aware-persian-rag-revised.blg` (403 B)
 note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
 EXIT=0

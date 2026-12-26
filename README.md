@@ -154,7 +154,8 @@ python src/check_table1.py                       # revised bundle Table I citati
 python src/check_tables.py                       # revised bundle printed Table cells (127/127)
 python src/cohen_kappa.py --validate              # structure only, not human agreement
 python -m src.check_live_alignment                # 26/26 live-scope checks from revised TeX
-python -m src.reconciliation_checks               # 44/44 deterministic checks; mean-S remains open
+python src/check_split_summary.py                  # regenerates split summary from locked dev/test JSONL and fails on drift
+python -m src.reconciliation_checks               # deterministic checks; mean-S remains open
 python -m src.reconciliation_checks --enforce-author-decisions  # exits 1 until mean-S is resolved
 
 # Optional legacy compatibility checks:
@@ -181,9 +182,11 @@ is an earlier clean rerun whose 17 CSVs match v1 byte for byte. `src/recompute.p
 `.github/workflows/checks.yml` runs on pushes, pull requests and manual dispatch.
 It uses Python 3.12.3 and the pinned packages in `requirements.txt`. It runs the
 unit tests and deterministic checks against the revised bundle source, prints the
-source hash, and builds the revised manuscript with XeLaTeX. The PDF and TeX log
-are uploaded as workflow artifacts. A second source-text check verifies the
-extracted PDF text.
+source hash, and builds the revised manuscript with Tectonic 0.17.0 (XeTeX), the
+same engine used for the local release build. The PDF and TeX log are uploaded as
+workflow artifacts. A second source-text check verifies the extracted PDF text.
+`src/check_split_summary.py` regenerates `data/splits/split_summary.json` from the
+locked dev/test JSONL files and fails when the checked-in summary differs.
 
 CI does not run model inference, download model weights, create human labels, or
 perform visual inspection. The unit tests that need human labels or the external

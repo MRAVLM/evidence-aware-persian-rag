@@ -1,0 +1,10 @@
+$ /tmp/review-venv/bin/python src/check_split_summary.py --summary /tmp/split_summary_drift.json
+Inputs:
+  data/splits/dev.jsonl  31c9f44881336e60ea4d38cee8029ac2b489e6134051dcf59ca1537d5a23619c
+  data/splits/test.jsonl  6c72f43fbe92b426231ca605f289214115242ea5b9cedb90cf5ff8634e67b942
+  data/processed/dataset_summary.json  f9f2a8a4f716a0977f0f195fd38392f8e64d46a0c59cbeffe0774dde9a9f5a51
+Summary: /tmp/split_summary_drift.json
+FAIL  checked-in split summary differs from the locked dev/test splits
+  strata[org|insufficient_evidence]: regenerated={'dev': 17, 'test': 28, 'error_analysis': 5} checked={'dev': 16, 'test': 28, 'error_analysis': 5}
+sha256: d6ca8f2c65016e0f71c04d72dca7f5b481d92991125875b1591431401449eb70
+EXIT=1

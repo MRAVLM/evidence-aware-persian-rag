@@ -1,4 +1,4 @@
-$ /tmp/review-venv/bin/python -m src.check_live_alignment --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex --pdf-text /tmp/texbuild/revised_pdf.txt
+$ python -m src.check_live_alignment --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex --pdf-text /tmp/revised_pdf.txt
 Manuscript: paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
 Manuscript sha256: 2b0cc266bdb39b2305e1705ecdea07cbd5c725ef160ac72046e66820b21a4ff1
 Abstract source whitespace words: 231

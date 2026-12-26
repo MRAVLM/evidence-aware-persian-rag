@@ -141,7 +141,18 @@ for name in EXPECTED["mean_s"]:
           f"mean S is identical across seeds for {name}",
           f"{mean_results[(1, name)][1]:.6f}")
 
-if "[SOURCE CONFLICT --- AUTHOR INPUT NEEDED:" in tex:
+conflict_markers = re.findall(r"\[SOURCE CONFLICT --- AUTHOR INPUT NEEDED:([^\]]*)\]", tex)
+check(len(conflict_markers) == 1, "exactly one mean-S source-conflict marker is present",
+      f"count={len(conflict_markers)}")
+tex_outside_marker = re.sub(r"\[SOURCE CONFLICT --- AUTHOR INPUT NEEDED:[^\]]*\]", "", tex)
+conflict_values = ("0.676", "0.856", "0.555", "0.653", "0.860", "0.542")
+check(all(value not in tex_outside_marker for value in conflict_values),
+      "conflicting and recomputed mean-S values appear only inside the marker",
+      ", ".join(conflict_values))
+check(tex.count("Mean archived $S$") == 1,
+      "mean-S is described in exactly one manuscript sentence",
+      f"count={tex.count('Mean archived $S$')}")
+if conflict_markers:
     author_input(
         "mean archived gate score S",
         "submitted 0.676/0.856/0.555; archived predictions give 0.653/0.860/0.542; "

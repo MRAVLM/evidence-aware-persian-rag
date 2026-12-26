@@ -63,6 +63,9 @@ jobs:
       - name: Labelling sheets are structurally intact
         run: python src/cohen_kappa.py --validate
 
+      - name: Split summary is regenerated from the locked dev/test splits
+        run: python src/check_split_summary.py
+
       - name: Splits, scores, bootstrap and manuscript integrity
         run: python -m src.reconciliation_checks --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex
 
@@ -81,12 +84,23 @@ jobs:
         with:
           python-version: "3.12.3"
 
-      - name: Compile revised manuscript with XeLaTeX
-        uses: xu-cheng/latex-action@v3
-        with:
-          working_directory: paper/evidence-aware-persian-rag
-          root_file: evidence-aware-persian-rag-revised.tex
-          args: -xelatex -interaction=nonstopmode -halt-on-error -file-line-error
+      - name: Install Tectonic 0.17.0
+        run: |
+          curl -fsSL --retry 3 -o /tmp/tectonic.tar.gz \
+            https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%400.17.0/tectonic-0.17.0-x86_64-unknown-linux-musl.tar.gz
+          echo "8533d07f9ccbd7a65824b9e0459041bca34af1eb33daba48f59215593753a3b7  /tmp/tectonic.tar.gz" | sha256sum -c -
+          mkdir -p /tmp/tectonic-bin /tmp/texbuild
+          tar -xzf /tmp/tectonic.tar.gz -C /tmp/tectonic-bin
+          /tmp/tectonic-bin/tectonic --version
+
+      - name: Compile revised manuscript with Tectonic 0.17.0
+        working-directory: paper/evidence-aware-persian-rag
+        env:
+          SOURCE_DATE_EPOCH: "1798243200"
+        run: |
+          /tmp/tectonic-bin/tectonic --keep-logs --outdir /tmp/texbuild evidence-aware-persian-rag-revised.tex
+          cp /tmp/texbuild/evidence-aware-persian-rag-revised.pdf .
+          cp /tmp/texbuild/evidence-aware-persian-rag-revised.log .
 
       - name: Install poppler-utils
         run: |

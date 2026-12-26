@@ -1,6 +1,6 @@
 # Audit, reconciliation and CI report
 
-Date: 25 December 2026
+Date: 26 December 2026
 
 ## 1. Status and access
 
@@ -9,8 +9,7 @@ Date: 25 December 2026
 - Local shell: read/write access confirmed.
 - Repository read access: confirmed with `git ls-remote`.
 - GitHub write access from the shell: not available. `git push --dry-run` failed with `fatal: could not read Username for 'https://github.com'`.
-- GitHub push through the connected integration: confirmed. Branch `freebuff/39f61d71ffc55c0c7d36854e` was pushed at commits `b3d9557` and `cfe15d7`.
-- GitHub Actions: the workflow ran on commit `cfe15d7`. The LaTeX job passed. The numbers job passed every check except the intended author-input gate.
+- GitHub push through the connected integration: confirmed. Branch `freebuff/39f61d71ffc55c0c7d36854e` was pushed at commits `b3d9557`, `cfe15d7`, `411a10c` and `184b6a850a5d7d9046770cffa25df795f441d686`.
 - GitHub Actions administration and branch protection: not available.
 - Final manuscript: `paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex`.
 - Release bundle: `paper/evidence-aware-persian-rag/`, added at commit `669953e7cca0a2b5deeb67c3368d01aa85061db2`; its README records base commit `9e7a96c0b305c26fab7269b63651df93b7ff9cf1`.
@@ -19,41 +18,47 @@ Date: 25 December 2026
 
 ## 2. Versions and key hashes
 
-A full working-tree manifest is in `paper/evidence-aware-persian-rag/reports/baseline_manifest_2026-12-25.json` (36 key files).
+A full working-tree manifest is in `paper/evidence-aware-persian-rag/reports/baseline_manifest_2026-12-25.json`.
+Full log hashes are listed in `paper/evidence-aware-persian-rag/check_logs/SHA256SUMS`.
+This report's own SHA256 is recorded in the manifest and the delivery message; a file cannot contain its own hash.
 
 | File | SHA256 | Role |
 |---|---|---|
 | `paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex` | `2b0cc266bdb39b2305e1705ecdea07cbd5c725ef160ac72046e66820b21a4ff1` | final revised source |
-| `paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf` | `7026c00ccb2029fda02561d608de969d1050a29b5a8f76e25f750ce0326fa863` | 7-page PDF built in this audit |
+| `paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf` | `0bb29bded3787f9e684ce1bb5fcae2a46869fe6b3d7a1f016f0473fc8c8896d9` | release PDF, 7 pages, Tectonic 0.17.0 |
+| `paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.log` | `b181ca6840521f5b64c0cb00cff76fde91987d22b9edc364405d95b3cfaa60db` | Tectonic TeX log for the release PDF |
 | `paper/evidence-aware-persian-rag/evidence-aware-persian-rag.tex` | `fd916a6dec2fc851acc4c11061e5271938a26febede25ca440c325fa1c7e6314` | bundle source before revision |
 | `paper/evidence-aware-persian-rag/evidence-aware-persian-rag.pdf` | `8eaa8efb4e3e08f2ddd11177ee02ea09100d0d644691c2c735c62f62906e6ab0` | bundle PDF before revision |
 | `paper/evidence-aware-persian-rag/refs.bib` | `3756070f28e5a235a3d6d5cb8a86c804e4767207c55060cf48233a7c92cbbf5f` | bibliography |
 | `data/splits/dev.jsonl` | `31c9f44881336e60ea4d38cee8029ac2b489e6134051dcf59ca1537d5a23619c` | authoritative development split |
 | `data/splits/test.jsonl` | `6c72f43fbe92b426231ca605f289214115242ea5b9cedb90cf5ff8634e67b942` | test split |
-| `data/splits/split_summary.json` | `8d0c0e55a54c6521872f858a67dc0345ae4a32ec223cebb8f1a48a93c8262553` | corrected derived summary |
+| `data/splits/split_summary.json` | `8d0c0e55a54c6521872f858a67dc0345ae4a32ec223cebb8f1a48a93c8262553` | regenerated derived summary |
+| `data/processed/dataset_summary.json` | `f9f2a8a4f716a0977f0f195fd38392f8e64d46a0c59cbeffe0774dde9a9f5a51` | construction totals |
 | `configs/config.yaml` | `d7ea06925ee4c2b11329ad3da44dfdc79e18c137afe671659734dca248adcca7` | configuration; comments clarified |
 | `requirements.txt` | `2e665f4f55fb46704d53ef4f0f03d696073993fb8c23300bd598f1bf27730b3f` | pinned check dependencies |
-| `.github/workflows/checks.yml` | `9766c2808faf98c816a884a6e6f07b77c2e615005db7872ab5efa8e333657c86` | CI workflow |
+| `.github/workflows/checks.yml` | `b7f6d3db4aa335bcfd068f169386d4b5d7bc32f98e086bcf8b53bd78782eaac1` | CI workflow |
+| `src/check_split_summary.py` | `23a93677a4a38c70e5a934d9162ee6082ce6517d48b116e39257ed0259ab32d4` | deterministic split-summary regeneration check |
 | `src/check_tables.py` | `fc0aef789771763bb6fb5b15618df879abb3921f29bb9c88305c41d04cd0bf76` | manuscript-parameterized table check |
 | `src/check_table1.py` | `0cd9d937f9cac36b5c945d7d2c8bc2cf23d1fc35585c96ebbd2df3e3383d17ee` | manuscript-parameterized citation check |
 | `src/check_live_alignment.py` | `033ffd43e81155378f88e3286fb13ac61d0c36c5ba02541fb86da0f1d116f640` | manuscript-parameterized live-scope check |
-| `src/reconciliation_checks.py` | `88baf06b68089ba6a19841e40bb94f1804f6218220ca288c11d9538537d77f96` | new deterministic reconciliation script |
-| `README.md` | `756fee490a532d454c09c19ba9267eb24f511be33d20f2fc60820d6d09345fa4` | local commands and CI instructions |
+| `src/reconciliation_checks.py` | `ad71c86d24ee65a578c3b85c983c6df47645d2ad0c86028c14a6f22040fa8753` | reconciliation and mean-S marker checks |
+| `README.md` | `71e4171fcc83bdcfe5a813c2e6b8809f9e4190436398ab1331c1c83682bd237c` | local commands and CI instructions |
 
-The old `results/measurement_revision_v1/preservation_manifest.json` records the pre-correction hash `f0a961e9906adb9a295c094cee3ef8011358030fba4e044c5c925d9aa31c7fd2` for `split_summary.json`. That hash is kept as history; the corrected summary hash is listed above.
+The old `results/measurement_revision_v1/preservation_manifest.json` records the pre-correction hash `f0a961e9906adb9a295c094cee3ef8011358030fba4e044c5c925d9aa31c7fd2` for `split_summary.json`. That hash is kept as history.
 
 ## 3. Audit table
 
 | Claim or inconsistency | Manuscript value | Source file and field | Source revision / hash | Recomputed or checked value | Exact command | Result | Status |
 |---|---|---|---|---|---|---|---|
 | Test size | 180 questions, 90 answerable and 90 IE | `data/splits/test.jsonl`; `domain`, `label` | `6c72f43f...` | 180 rows: education 30/31, IT 30/31, `org` 30/28 | `/tmp/review-venv/bin/python -m src.reconciliation_checks --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex` | 180 rows; all strata match summary | verified |
-| Development split counts | development 15 answerable; 14–17 IE | `data/splits/dev.jsonl`; `domain`, `label` | `31c9f448...` | 90 rows: education 15/14, IT 15/14, `org` 15/17 | same reconciliation command | matches corrected summary and manifests | verified after correction |
-| Split summary before correction | not printed | `data/splits/split_summary.json`; `strata.*.dev` | old `f0a961e9...` | 8/9, 8/9, 9/8; did not match 90-row JSONL | same reconciliation command | corrected to match `dev.jsonl`; old hash kept in report | conflict resolved |
+| Development split counts | development 15 answerable; 14–17 IE | `data/splits/dev.jsonl`; `domain`, `label` | `31c9f448...` | 90 rows: education 15/14, IT 15/14, `org` 15/17 | same reconciliation command | matches regenerated summary | verified |
+| Split summary regeneration | not printed | `data/splits/split_summary.json`; all fields | `8d0c0e55...` | regenerated from DEV/TEST JSONL and construction totals | `/tmp/review-venv/bin/python src/check_split_summary.py` | exit 0; 1-count mutation exits 1 | verified in CI step |
 | Mean archived gate score \(S\) | 0.676 refused answerable, 0.856 passed answerable, 0.555 IE | `results/predictions/evidence_aware_test_seed{1,2,3}.jsonl`; `gate.S`, `gate.passed`, `label` | seeds 1–3; all three files | 0.652746 (`n=28`), 0.860200 (`n=62`), 0.541836 (`n=90`), same in every seed | same reconciliation command | submitted values cannot be rebuilt from released item scores | author input required |
-| Printed table cells | 5 tables in revised source | `paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex` | `2b0cc266...` | 127 checks | `/tmp/review-venv/bin/python src/check_tables.py --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex` | 127/127 pass | verified |
+| Mean-\(S\) marker placement | one sentence, visible marker | revised TeX lines 235–236 | `2b0cc266...` | one `[SOURCE CONFLICT --- AUTHOR INPUT NEEDED: ...]` marker; all six old and recomputed values occur only inside it | same reconciliation command | 3 extra marker checks pass | verified until author decision |
+| Printed table cells | 5 tables in revised source | revised TeX | `2b0cc266...` | 127 checks | `/tmp/review-venv/bin/python src/check_tables.py --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex` | 127/127 pass | verified |
 | Table I citation precision | 65.7/60.3/60.3 percent | `results/measurement_revision_v1/citations_micro_macro.csv`; `correct_citations`, `total_citations` | `9d27a034...` | 65.7/60.3/60.3; 9 checks | `/tmp/review-venv/bin/python src/check_table1.py --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex` | 9/9 pass | verified |
 | Headline numbers | 0.996/0.896/0.178 UAR; 1.000/0.959/0.689 coverage | `results/recomputed.json`; `aggregate.*` | `fc95dc79...` | 97 checks | `/tmp/review-venv/bin/python src/verify_numbers.py` | 97/97 pass | verified |
-| H2 paired bootstrap | reduction 0.100, 95% interval in each seed | `results/predictions/{baseline,prompted}_test_seed{1,2,3}.jsonl`; `is_abstention`, `label` | six prediction files | seed 1 [0.033,0.167]; seeds 2–3 [0.044,0.167] | same reconciliation command | revised source now prints [0.03,0.17] for seed 1 and [0.04,0.17] for seeds 2–3 | verified and clarified |
+| H2 paired bootstrap | reduction 0.100, 95% interval in each seed | `results/predictions/{baseline,prompted}_test_seed{1,2,3}.jsonl`; `is_abstention`, `label` | six prediction files | seed 1 [0.033,0.167]; seeds 2–3 [0.044,0.167] | same reconciliation command | revised source prints [0.03,0.17] and [0.04,0.17] | verified |
 | IE-subtype residual UAR | 0.111 missing fact, 0.037 out of corpus, 0.407 partial coverage | `results/predictions/evidence_aware_test_seed{1,2,3}.jsonl`; `ie_subtype`, `gate.passed` | seeds 1–3 | 12/108, 3/81, 33/81 | same reconciliation command | matches printed values | verified |
 | Live top-five agreement | 176/180 sets, 165/180 ordered, 180/180 top-1 in top-5 | `results/live_e2e_2026-12-11_v1/predictions.jsonl`; archived test predictions | live summary and prediction files | 176, 165, 180 of 180 | same reconciliation command | matches | verified |
 | Live and historical latency scope | 0.398 s summed live stages; 0.44 s historical composite | `results/live_e2e_2026-12-11_v1/summary.json`; TeX sections | summary `0ffc86ff...` | 26 source checks; 30 source-plus-PDF checks | `python -m src.check_live_alignment --tex ... --pdf-text ...` | 26/26 source; 30/30 with PDF | verified |
@@ -88,9 +93,16 @@ The manuscript values 0.676, 0.856 and 0.555 first appear in commit `27c18a8` in
 1. confirm that the statistic is the mean of stored `gate.S` over the released test predictions, which gives 0.652746/0.860200/0.541836; or
 2. identify the exact earlier item set, score file or aggregation rule that gives 0.676/0.856/0.555.
 
-Until then, the revised manuscript keeps a visible `[SOURCE CONFLICT --- AUTHOR INPUT NEEDED: ...]` marker. The CI author-input gate exits nonzero while the marker remains.
+Marker audit:
 
-## 6. Development split reconciliation
+- The revised manuscript has exactly one `Mean archived $S$` sentence.
+- The abstract does not report \(S\). No table or other section reports \(S\).
+- Exactly one visible `[SOURCE CONFLICT --- AUTHOR INPUT NEEDED: ...]` marker is present.
+- The three submitted values and the three recomputed values occur only inside that marker. No conflicting value is presented as verified.
+- The historical `paper/paper_en_ieee.tex` still contains the old sentence. It is a separate earlier manuscript, not the revised target.
+- The CI author-input gate exits nonzero while the marker remains.
+
+## 6. Development split reconciliation and deterministic regeneration
 
 `data/splits/dev.jsonl` contains 90 rows and is the file consumed by the development-lock records. Its SHA256 matches:
 
@@ -98,22 +110,33 @@ Until then, the revised manuscript keeps a visible `[SOURCE CONFLICT --- AUTHOR 
 - `results/measurement_revision_v1/ablation_dev_lock.json` (`dev_split_sha256`),
 - the review-revision development locks.
 
-`data/splits/split_summary.json` described the development split as 8/9, 8/9 and 9/8 for answerable/IE. This was wrong: those numbers sum to 51, not 90. The summary file was a derived description, not a locked source of truth. I corrected only the six `dev` counts in the summary to 15/14, 15/14 and 15/17. The test counts were unchanged and already matched `test.jsonl` (education 30/31, IT 30/31, `org` 30/28).
+`data/splits/split_summary.json` originally described the development split as 8/9, 8/9 and 9/8 for answerable/IE. Those numbers sum to 51, not 90. The summary file was a derived description, not a locked source of truth.
 
-The old summary hash is retained in this report and in the historical preservation manifest. A new hash for the corrected file is in `baseline_manifest_2026-12-25.json`.
+`src/check_split_summary.py` now regenerates the entire summary from authoritative released inputs:
+
+- `dev.jsonl` and `test.jsonl`: row counts, IDs, split labels and all DEV/TEST stratum counts;
+- `data/processed/dataset_summary.json`: selection seed 42 and the 300-question construction totals;
+- error-analysis counts: construction total per stratum minus DEV minus TEST.
+
+The check compares the entire JSON object with the checked-in summary and exits 1 on any difference. Local result: exit 0, 6 strata and 270 released rows match. Negative drift test: changing one development count from 17 to 16 gives exit 1. Exact logs:
+
+- pass: `paper/evidence-aware-persian-rag/check_logs/split_summary_check.log`
+- drift: `paper/evidence-aware-persian-rag/check_logs/split_summary_drift_test.log`
+
+The corrected summary hash is `8d0c0e55a54c6521872f858a67dc0345ae4a32ec223cebb8f1a48a93c8262553`. The old summary hash remains historical evidence only.
 
 ## 7. Other consistency findings
 
 - The manuscript's 300-question construction total, 150/150 label totals and 100 questions per domain match `data/processed/dataset_summary.json`.
 - The corpus counts 304 articles, 8,863 chunks and 845,029 words match `data/processed/corpus_summary.json`.
 - Generator settings and seeds in the manuscript match `configs/config.yaml`.
-- The historical deployed gate uses weights 0.8/0.2/0.0 and \(\tau^\*=0.75\), from the development lock. `configs/config.yaml` stores the original pre-specified defaults 0.5/0.3/0.2 and \(\tau=0.5\), used for live-fit tie-breaking. I clarified the comments; I did not change the values or the method.
-- The H2 interval text was corrected to give seed-specific bounds. No other manuscript numeric token was removed.
+- The historical deployed gate uses weights 0.8/0.2/0.0 and \(\tau^\*=0.75\), from the development lock. `configs/config.yaml` stores the original pre-specified defaults 0.5/0.3/0.2 and \(\tau=0.5\), used for live-fit tie-breaking. The comments now distinguish these values; the values and method did not change.
+- The H2 interval text uses the seed-specific bounds. No other manuscript numeric token was removed.
 - The manuscript keeps the diagnostic test-set analyses labelled as diagnostic. No threshold was changed in this audit.
 
-## 8. Validation suite, build logs and status
+## 8. Validation suite, build logs and visual review
 
-Runtime: `/tmp/review-venv`, Python 3.12.3, numpy 2.4.3, PyYAML 6.0.3, pypdf 6.20.0, pdfminer.six 20260107. Logs: `paper/evidence-aware-persian-rag/check_logs/`.
+Runtime: `/tmp/review-venv`, Python 3.12.3, numpy 2.4.3, PyYAML 6.0.3, pypdf 6.20.0, pdfminer.six 20260107, PyMuPDF 1.28.7 for page rendering. Logs: `paper/evidence-aware-persian-rag/check_logs/`.
 
 | Check | Input | Command | Result | Log |
 |---|---|---|---|---|
@@ -124,31 +147,47 @@ Runtime: `/tmp/review-venv`, Python 3.12.3, numpy 2.4.3, PyYAML 6.0.3, pypdf 6.2
 | Legacy table cells | `paper/paper_en_ieee.tex` | `/tmp/review-venv/bin/python src/check_tables.py --tex paper/paper_en_ieee.tex` | 127/127 pass | `check_tables_legacy.log` |
 | Legacy Table I | legacy TeX | `/tmp/review-venv/bin/python src/check_table1.py --tex paper/paper_en_ieee.tex` | 9/9 pass | `check_table1_legacy.log` |
 | Live-scope source | revised TeX | `/tmp/review-venv/bin/python -m src.check_live_alignment --tex paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex` | 26/26 pass | `live_alignment_source.log` |
-| Live-scope with PDF text | revised PDF | same command with `--pdf-text` | 30/30 pass | `pdf_text_alignment.log` |
+| Live-scope with PDF text | release PDF | same command with `--pdf-text /tmp/revised_pdf.txt` | 30/30 pass | `pdf_text_alignment.log` |
+| PDF fonts | release PDF | `/tmp/review-venv/bin/python src/audit_pdf_fonts.py paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf` | 7/7 embedded; 7 pages | `pdf_fonts.log` |
+| Split summary regeneration | locked splits and summary | `/tmp/review-venv/bin/python src/check_split_summary.py` | exit 0; full object matches | `split_summary_check.log` |
+| Split summary drift test | one-count mutated copy | `/tmp/review-venv/bin/python src/check_split_summary.py --summary /tmp/split_summary_drift.json` | exit 1 as intended; reports `17` versus `16` | `split_summary_drift_test.log` |
 | Annotation structure | `annotation/*.csv` | `/tmp/review-venv/bin/python src/cohen_kappa.py --validate` | structure passes; no human agreement claimed | `cohen_kappa_validate.log` |
-| Reconciliation | revised TeX and results | `/tmp/review-venv/bin/python -m src.reconciliation_checks --tex ...` | 44/44 deterministic checks pass; mean-S author input reported | `reconciliation.log` |
+| Reconciliation | revised TeX and results | `/tmp/review-venv/bin/python -m src.reconciliation_checks --tex ...` | 47/47 deterministic checks pass; mean-S author input reported | `reconciliation.log` |
 | Author-input gate | revised TeX | same command with `--enforce-author-decisions` | exit 1 as intended; mean-S decision open | `reconciliation_author_gate.log` |
 | Config defaults | config and lock files | logged config check | defaults and deployed values distinguished | `config_vs_results.log` |
 | Model settings | config and revised TeX | logged model-settings check | 8/8 phrase checks pass | `model_settings.log` |
-| Workflow syntax | `.github/workflows/checks.yml` | PyYAML load | jobs `numbers`, `latex`; permission `contents: read`; three triggers | `workflow_yaml.log` |
+| Workflow syntax | `.github/workflows/checks.yml` | PyYAML load | jobs `numbers`, `latex`; permission `contents: read`; Tectonic step | `workflow_yaml.log` |
 | Whitespace | working tree | `git diff --check` | exit 0 | `git_diff_check.log` |
 
-Build:
+Build and release artifact:
 
-- Engine: Tectonic 0.17.0 (XeTeX).
-- Command: `/tmp/tectonic-bin/tectonic --keep-logs --outdir /tmp/texbuild evidence-aware-persian-rag-revised.tex`.
-- Result: exit 0; 7 pages; PDF SHA256 `7026c00ccb2029fda02561d608de969d1050a29b5a8f76e25f750ce0326fa863`.
-- Warnings: 7 underfull boxes, 0 overfull boxes, font-shape substitution warnings. The PDF contains 7 unique fonts and all are embedded. No missing-character warning was found in the text check.
+- Release engine: Tectonic 0.17.0 (XeTeX). Local and CI use the same binary version and official Linux musl archive, SHA256 `8533d07f9ccbd7a65824b9e0459041bca34af1eb33daba48f59215593753a3b7`.
+- Build environment: `SOURCE_DATE_EPOCH=1798243200`.
+- Command: `SOURCE_DATE_EPOCH=1798243200 /tmp/tectonic-bin/tectonic --keep-logs --outdir /tmp/texbuild evidence-aware-persian-rag-revised.tex`.
+- Result: exit 0; 7 pages; PDF SHA256 `0bb29bded3787f9e684ce1bb5fcae2a46869fe6b3d7a1f016f0473fc8c8896d9`.
+- Determinism: two clean local builds with the same engine, source and epoch produced byte-identical PDFs.
+- Release artifact: `paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf`. The CI artifact `revised-manuscript-pdf` is built from the same source, engine and epoch.
+- Warnings: 7 underfull boxes, 0 overfull boxes, font-shape substitution warnings. The PDF contains 7 unique fonts and all are embedded.
 - PDF text check: abstract 234 words; forbidden draft strings absent; 30/30 live-scope checks pass.
-- Visual review: not performed. No PDF renderer was available in this environment. Compilation and text extraction do not establish visual quality.
-- Raw build log: `paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.log`; command log: `check_logs/tectonic_compile.log`; font log: `check_logs/pdf_fonts.log`.
+- Raw build log: `paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.log`; command log: `check_logs/tectonic_compile.log`.
+
+Visual page review:
+
+- Method: rendered all 7 pages with PyMuPDF 1.28.7 at 130 dpi and inspected each page image.
+- Page 1: title, author block, abstract, index terms and both columns are clear; no clipping.
+- Page 2: section headings, two-column text and equation (1) fit inside the columns; no overlap.
+- Page 3: headings and paragraphs fit; no clipped lines.
+- Page 4: paragraph flow and section headings fit; no overlap.
+- Page 5: Tables I–III, Fig. 1 and surrounding text fit; table rules and caption are inside the page; no overlap.
+- Page 6: Table IV, Table V and the visible mean-\(S\) conflict marker are readable; no clipping. The marker wraps across lines as intended.
+- Page 7: conclusion and references are complete within both columns; no cut-off references.
+- Finding: no visible layout defect. Underfull warnings did not create visible overlap, clipping or unreadable text.
 
 Not run:
 
 - AI-text detection: no authorized detector is available (Section 11).
 - Model inference or downloads: not run.
 - Human annotation: not run.
-- PDF page-image visual review: not run.
 
 ## 9. GitHub Actions CI
 
@@ -157,21 +196,27 @@ Workflow: `.github/workflows/checks.yml`.
 - Triggers: `push`, `pull_request`, `workflow_dispatch`.
 - Permissions: `contents: read`.
 - Runner: Ubuntu 24.04. Python: 3.12.3, with packages from pinned `requirements.txt`.
-- `numbers` job: unit tests, headline numbers, revised table and Table I checks, legacy compatibility checks, live-scope source check, annotation structure, reconciliation, and the author-input gate. The final step exits 1 while mean \(S\) is unresolved.
-- `latex` job: `xu-cheng/latex-action@v3` with XeLaTeX, PDF text alignment, and artifact upload of the PDF and TeX log.
+- `numbers` job: unit tests, headline numbers, revised table and Table I checks, legacy compatibility checks, live-scope source check, annotation structure, split-summary regeneration check, reconciliation, and the author-input gate. The final step exits 1 while mean \(S\) is unresolved.
+- `latex` job: Tectonic 0.17.0 with pinned archive checksum and `SOURCE_DATE_EPOCH=1798243200`; PDF text alignment; artifact upload of the PDF and TeX log.
 - CI does not run model inference or download model weights. It does not perform visual inspection or create human labels.
 - Skips: two unit tests skip with an explicit reason (missing human labels and missing external CPU archive). Other missing required files cause errors.
 
-CI run: [run 51858672162](https://github.com/MRAVLM/evidence-aware-persian-rag/actions/runs/51858672162) on commit `cfe15d7b58af14a25560a0207c9c77b901bf601f`.
+Code run: [run 51906972651](https://github.com/MRAVLM/evidence-aware-persian-rag/actions/runs/51906972651) on commit `184b6a850a5d7d9046770cffa25df795f441d686`.
 
-- Overall status: completed with failure. This is expected while the mean-\(S\) marker remains.
-- `latex` job: success. The revised manuscript compiled; the PDF text and live-scope check passed.
-- `numbers` job: all steps passed except `Author-input gate (expected to fail while mean-S is unresolved)`. Unit tests, 97/97 number checks, revised 127/127 table cells, revised Table I, legacy checks, source live-scope, annotation structure and 44/44 reconciliation checks passed on the runner.
-- Artifact: `revised-manuscript-pdf`, 178,445 bytes, artifact id `17876843772`, created 25 December 2026. Download URL: `https://api.github.com/repos/MRAVLM/evidence-aware-persian-rag/actions/artifacts/17876843772/zip` (GitHub may require sign-in for artifact download).
+- Overall status: completed with failure. This is not a green run. It fails for the explicit reason that the mean-\(S\) author-input gate remains unresolved.
+- `latex` job: success. Steps passed: Tectonic 0.17.0 install, Tectonic compile with `SOURCE_DATE_EPOCH=1798243200`, `pdftotext`, live-scope PDF text check, and artifact upload.
+- `numbers` job: completed with failure. Unit tests, 97/97 number checks, 127/127 revised table cells, revised Table I, both legacy checks, source live-scope, annotation structure, split-summary regeneration, and 47/47 reconciliation checks all passed. The only failed step is `Author-input gate (expected to fail while mean-S is unresolved)`.
+- The split-summary regeneration step passed on the runner, so CI now fails on drift in the checked-in summary.
+- Artifact: `revised-manuscript-pdf`, 176,742 bytes, artifact id `17896475708`, created 26 December 2026. Download URL: `https://api.github.com/repos/MRAVLM/evidence-aware-persian-rag/actions/artifacts/17896475708/zip`. The API download requires GitHub authentication; the artifact is available from the run page to signed-in users.
+- The committed PDF is the release artifact. It was rebuilt locally with the same Tectonic 0.17.0 engine, source and epoch as CI. The CI artifact is the CI verification copy.
 
-A later report-only commit triggers the same workflow; the run above is the code-and-manuscript run for the pin to Ubuntu 24.04.
+Required branch-protection settings for an administrator (not configured by this audit):
 
-Required branch-protection settings for an administrator (not configured by this audit): require the `numbers` job and the `latex` job on the default branch. Keep the author-input gate required until the mean-\(S\) decision is recorded.
+- Require the `numbers` job and the `latex` job on the default branch.
+- Keep the author-input gate required until the mean-\(S\) decision is recorded.
+- Because the `numbers` job will fail while the gate is unresolved, a required `numbers` status check will block merges. This is intentional: merges must remain blocked until the author resolves \(S\).
+
+The code-and-manuscript run above verifies the new split check, reconciliation marker checks, Tectonic workflow and rebuilt PDF. A later report-only commit triggers the same workflow.
 
 ## 10. Unresolved items
 
@@ -183,8 +228,8 @@ Required branch-protection settings for an administrator (not configured by this
 6. **Corpus provenance** — no Wikipedia revision IDs or download dates, so exact source text cannot be reproduced.
 7. **External bibliographic metadata** — keys and references resolve mechanically; publisher metadata and DOIs were not independently re-verified.
 8. **Venue and length** — the revised PDF is 7 pages; the target page limit and declarations need author checking.
-9. **Visual PDF review** — text and fonts were checked; page-image layout was not reviewed.
-10. **CI and branch protection** — workflow is installed in the working tree; run status and administrator settings remain as reported in Section 9.
+9. **CI and branch protection** — the workflow is installed; administrator branch-protection settings remain unconfigured.
+10. **Post-author-gate rerun** — after the author resolves the remaining items, rerun CI and require a passing `numbers` and `latex` result before submission.
 
 ## 11. AI-detection note
 
@@ -192,4 +237,4 @@ AI detection was not performed. No authorized detector was available. No score i
 
 ## 12. Completion statement
 
-The independent checks, manuscript revision, derived split correction, PDF build and CI workflow are complete to the extent supported by the available files. CI ran on commit `cfe15d7`: the LaTeX job passed and the numbers job failed only at the intended author-input gate. The project is not submission-ready because the mean-\(S\) conflict and other author-only decisions remain open.
+The mean-\(S\) marker audit, deterministic split-summary check, Tectonic engine alignment, release PDF rebuild, page-image visual review, CI documentation and full artifact hashes are complete to the extent supported by the available files. CI is not green: run `51906972651` fails only at the intended author-input gate while the required `numbers` check remains blocked. The project is not submission-ready because the mean-\(S\) conflict and other author-only decisions remain open.

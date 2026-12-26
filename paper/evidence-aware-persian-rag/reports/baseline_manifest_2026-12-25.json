@@ -1,16 +1,17 @@
 {
-  "created_utc": "2026-12-25T22:46:24.231740+00:00",
+  "created_utc": "2026-12-26T06:15:46.169133+00:00",
   "repository": "https://github.com/MRAVLM/evidence-aware-persian-rag",
   "branch": "freebuff/39f61d71ffc55c0c7d36854e",
-  "head": "cfe15d7b58af14a25560a0207c9c77b901bf601f",
+  "head": "184b6a850a5d7d9046770cffa25df795f441d686",
   "worktree_status": [
-    " M paper/evidence-aware-persian-rag/REVIEW_DELIVERABLES.md"
+    " M paper/evidence-aware-persian-rag/REVIEW_DELIVERABLES.md",
+    " M paper/evidence-aware-persian-rag/reports/baseline_manifest_2026-12-25.json"
   ],
   "sha256": {
     "paper/evidence-aware-persian-rag/evidence-aware-persian-rag.tex": "fd916a6dec2fc851acc4c11061e5271938a26febede25ca440c325fa1c7e6314",
     "paper/evidence-aware-persian-rag/evidence-aware-persian-rag.pdf": "8eaa8efb4e3e08f2ddd11177ee02ea09100d0d644691c2c735c62f62906e6ab0",
     "paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.tex": "2b0cc266bdb39b2305e1705ecdea07cbd5c725ef160ac72046e66820b21a4ff1",
-    "paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf": "7026c00ccb2029fda02561d608de969d1050a29b5a8f76e25f750ce0326fa863",
+    "paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.pdf": "0bb29bded3787f9e684ce1bb5fcae2a46869fe6b3d7a1f016f0473fc8c8896d9",
     "paper/evidence-aware-persian-rag/evidence-aware-persian-rag-revised.log": "b181ca6840521f5b64c0cb00cff76fde91987d22b9edc364405d95b3cfaa60db",
     "paper/evidence-aware-persian-rag/refs.bib": "3756070f28e5a235a3d6d5cb8a86c804e4767207c55060cf48233a7c92cbbf5f",
     "paper/paper_en_ieee.tex": "0b2352487665ea54def7079f12b1f01ee9ba4cc8ec017cc26ec121d1fd48e530",
@@ -40,9 +41,12 @@
     "src/check_table1.py": "0cd9d937f9cac36b5c945d7d2c8bc2cf23d1fc35585c96ebbd2df3e3383d17ee",
     "src/verify_numbers.py": "19f1b9c1d7e1ca2faf61667df0ab2606eed016ba82bcf057357b2c1d0f6b6308",
     "src/check_live_alignment.py": "033ffd43e81155378f88e3286fb13ac61d0c36c5ba02541fb86da0f1d116f640",
-    "src/reconciliation_checks.py": "88baf06b68089ba6a19841e40bb94f1804f6218220ca288c11d9538537d77f96",
-    ".github/workflows/checks.yml": "9766c2808faf98c816a884a6e6f07b77c2e615005db7872ab5efa8e333657c86",
-    "README.md": "756fee490a532d454c09c19ba9267eb24f511be33d20f2fc60820d6d09345fa4"
+    "src/reconciliation_checks.py": "ad71c86d24ee65a578c3b85c983c6df47645d2ad0c86028c14a6f22040fa8753",
+    ".github/workflows/checks.yml": "b7f6d3db4aa335bcfd068f169386d4b5d7bc32f98e086bcf8b53bd78782eaac1",
+    "README.md": "71e4171fcc83bdcfe5a813c2e6b8809f9e4190436398ab1331c1c83682bd237c",
+    "paper/evidence-aware-persian-rag/REVIEW_DELIVERABLES.md": "ecf59c9f05d531392800aec6c641a8714475138adc2270b68db6fa3dcbbe7303",
+    "paper/evidence-aware-persian-rag/check_logs/SHA256SUMS": "fe502ef57813f079c57226539e6934d9ed0fe59c420edbeecb030c82cd040ebc",
+    "src/check_split_summary.py": "23a93677a4a38c70e5a934d9162ee6082ce6517d48b116e39257ed0259ab32d4"
   },
   "missing_optional_inputs": [
     "results/_archive_cpu_llamacpp/",

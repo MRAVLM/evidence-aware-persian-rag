@@ -88,8 +88,11 @@ annotation was produced.
 - 76 unit tests discovered: 74 pass, 2 skip because human labels are absent.
 - Word copy checked programmatically: 5 tables (captions Table I-V), Fig. 1,
   22 numbered references, author block, Declaration of AI Use, and pooled mean
-  S values 0.653/0.860/0.542; old 0.676/0.555 are absent. The Word file is not a
-  visual two-column replica of the PDF.
+  S values 0.653/0.860/0.542; old 0.676/0.555 are absent. A Microsoft Word 16
+  export of the Word file (10 pages, single column) was inspected page by page on
+  27 December 2026; missing inline math in three captions (1/90, tau, tau*=0.75)
+  and a spurious "2-6" from a table rule in the Table II header were fixed. The
+  Word file is not a visual two-column replica of the PDF.
 - The 6-page PDF was built with Tectonic: zero errors, zero overfull boxes,
   zero missing characters, all seven fonts embedded (34,862 extracted
   characters). sha256 `e4b43ff8afd83e3a232df493d27aca45c8b90f7843ebeb5f4b790c86f10f766c`.

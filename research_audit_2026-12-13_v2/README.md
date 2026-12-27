@@ -72,10 +72,12 @@ missing characters; the 7-page build of 13 December 2026 had seven underfull-box
 warnings and identical extracted text to its source copy (36,634 characters).
 The current 6-page PDF has 34,862 extracted characters, sha256
 `e4b43ff8afd83e3a232df493d27aca45c8b90f7843ebeb5f4b790c86f10f766c`, and its
-AI-use declaration is on page 6. The old 7-page Word export was removed and no Word version is included; the
-PDF is the only authoritative version. Decisions, open items, the mean-S
-correction and its evidence log (`reports/mean_s_evidence_2026-12-27.txt`) are
-recorded in `docs/research_decisions_2026-12-26_fa.md`.
+AI-use declaration is on page 6. The old 7-page Word export was removed and an
+editable Word copy was rebuilt from the final 6-page TeX source
+(`paper/evidence-aware-persian-rag/evidence-aware-persian-rag.docx`); the PDF
+is the authoritative version. Decisions, open items, the mean-S correction and
+its evidence log (`reports/mean_s_evidence_2026-12-27.txt`) are recorded in
+`docs/research_decisions_2026-12-26_fa.md`.
 
 ## Scope
 

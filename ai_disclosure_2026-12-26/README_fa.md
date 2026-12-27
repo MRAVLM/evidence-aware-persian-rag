@@ -23,7 +23,7 @@
 
 - `paper/evidence-aware-persian-rag/evidence-aware-persian-rag.tex` — منبع LaTeX
 - `paper/evidence-aware-persian-rag/evidence-aware-persian-rag.pdf` — بازساخته‌شده با Tectonic؛ پس از فشرده‌سازی ۲۶ دسامبر ۲۰۲۶، **۶ صفحه** و بخش اعلامیه همچنان در **صفحهٔ ۶**
-- نسخهٔ Word قدیمی (۷صفحه‌ای) حذف شد و نسخهٔ Word جاری وجود ندارد. فقط PDF شش‌صفحه‌ای رسمی است و اعلامیه در صفحهٔ ۶ آن است.
+- نسخهٔ Word قدیمی (۷صفحه‌ای) حذف شد و `paper/evidence-aware-persian-rag/evidence-aware-persian-rag.docx` از منبع نهایی بازساخته شد (قابل‌ویرایش، شامل Declaration). PDF شش‌صفحه‌ای نسخهٔ رسمی است و اعلامیه در صفحهٔ ۶ آن است.
 - `research_audit_2026-12-13_v2/manuscript/paper_en_ieee.tex` و `paper_en_ieee.pdf` — همین تغییر، همان PDF
 
 متن دقیق اعلامیه در مقاله (همان متن بخش ۱-۵ فرم):

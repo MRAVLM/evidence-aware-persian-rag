@@ -10,7 +10,8 @@ annotation was produced.
 
 | File | Description |
 |---|---|
-| `evidence-aware-persian-rag.pdf` | 6-page IEEEtran manuscript (Letter), revision of 26 December 2026 |
+| `evidence-aware-persian-rag.pdf` | 6-page IEEEtran manuscript (Letter), revision of 26 December 2026 (authoritative version) |
+| `evidence-aware-persian-rag.docx` | editable Word copy rebuilt from the final 6-page TeX source: single column, 5 tables, Fig. 1, 22 numbered references, AI-use declaration; content checked programmatically |
 | `evidence-aware-persian-rag.tex` | LaTeX source of the PDF |
 | `refs.bib` | bibliography used by the source |
 | `figures/fig_risk.png` | Fig. 1 (UAR–coverage operating curve) |
@@ -65,8 +66,9 @@ annotation was produced.
   17.8 % UAR at 68.9 % coverage in Table I is the `executed, tau* frozen` row
   of Table II; rows at 70.0 % coverage are diagnostic thresholds.
 - Decisions and open items: `docs/research_decisions_2026-12-26_fa.md`.
-- No preprint has been posted. The old 7-page Word export was removed and no
-  Word version is included; the PDF is the only authoritative version.
+- No preprint has been posted. The old 7-page Word export was removed and a
+  fresh editable Word copy was rebuilt from the final 6-page TeX source
+  (`evidence-aware-persian-rag.docx`); the PDF remains the authoritative version.
 - Mean $S$ values were corrected after independent review: the archived test
   gate outputs give pooled means 0.653 (refused answerable), 0.860 (passed
   answerable) and 0.542 (IE), replacing values that could not be reproduced from
@@ -84,6 +86,10 @@ annotation was produced.
   26/26 live-scope checks and 73/73 independent raw-count/paired-bootstrap
   checks remain as recorded in the audit reports.
 - 76 unit tests discovered: 74 pass, 2 skip because human labels are absent.
+- Word copy checked programmatically: 5 tables (captions Table I-V), Fig. 1,
+  22 numbered references, author block, Declaration of AI Use, and pooled mean
+  S values 0.653/0.860/0.542; old 0.676/0.555 are absent. The Word file is not a
+  visual two-column replica of the PDF.
 - The 6-page PDF was built with Tectonic: zero errors, zero overfull boxes,
   zero missing characters, all seven fonts embedded (34,862 extracted
   characters). sha256 `e4b43ff8afd83e3a232df493d27aca45c8b90f7843ebeb5f4b790c86f10f766c`.

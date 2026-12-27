@@ -11,7 +11,6 @@ annotation was produced.
 | File | Description |
 |---|---|
 | `evidence-aware-persian-rag.pdf` | 6-page IEEEtran manuscript (Letter), revision of 26 December 2026 |
-| `evidence-aware-persian-rag.docx` | editable Word version: single column, 5 real tables, 1 figure, 22 IEEE references, and the Declaration of AI Use section (text exported before the 6-page compression) |
 | `evidence-aware-persian-rag.tex` | LaTeX source of the PDF |
 | `refs.bib` | bibliography used by the source |
 | `figures/fig_risk.png` | Fig. 1 (UAR–coverage operating curve) |
@@ -39,8 +38,9 @@ annotation was produced.
 ## AI disclosure (26 December 2026)
 
 - A `Declaration of AI Use` section appears before the References section
-  (page 6 of the PDF), as required by the conference AI-use policy. Its text
-  is identical to section 1-5 of the signed form.
+  (page 6 of the PDF). Its text is identical to section 1-5 of the signed form.
+  The authors must check the target venue's current AI-use policy; this bundle
+  does not claim that the section satisfies a specific policy.
 - The filled corresponding-author Disclosure and Undertaking Form is in
   `ai_disclosure_2026-12-26/` at the repository root.
 
@@ -65,19 +65,28 @@ annotation was produced.
   17.8 % UAR at 68.9 % coverage in Table I is the `executed, tau* frozen` row
   of Table II; rows at 70.0 % coverage are diagnostic thresholds.
 - Decisions and open items: `docs/research_decisions_2026-12-26_fa.md`.
-- No preprint has been posted. The Word file was not regenerated for this
-  revision; the PDF is the authoritative version.
+- No preprint has been posted. The old 7-page Word export was removed and no
+  Word version is included; the PDF is the only authoritative version.
+- Mean $S$ values were corrected after independent review: the archived test
+  gate outputs give pooled means 0.653 (refused answerable), 0.860 (passed
+  answerable) and 0.542 (IE), replacing values that could not be reproduced from
+  the released predictions. Three checks were added to `verify_numbers.py`.
+- This is a revised version for author review, not a final submission-ready
+  version: human evaluation, policy lock, TEST adjudication and at least five
+  latency/memory runs remain open (see `docs/research_decisions_2026-12-26_fa.md`).
+  No AI detector was run or claimed; only the AI-use declaration is present.
 
 ## Verification summary
 
-- On the 6-page source and PDF: 97/97 numeric claims in the repository checker,
-  127/127 printed table cells, and the Table I citation definition agrees.
+- On the 6-page source and PDF: 100/100 numeric claims in the repository checker
+  (including the three mean-S checks), 127/127 printed table cells, and the
+  Table I citation definition agrees.
   26/26 live-scope checks and 73/73 independent raw-count/paired-bootstrap
   checks remain as recorded in the audit reports.
 - 76 unit tests discovered: 74 pass, 2 skip because human labels are absent.
 - The 6-page PDF was built with Tectonic: zero errors, zero overfull boxes,
-  zero missing characters, all seven fonts embedded (34,855 extracted
-  characters).
+  zero missing characters, all seven fonts embedded (34,862 extracted
+  characters). sha256 `e4b43ff8afd83e3a232df493d27aca45c8b90f7843ebeb5f4b790c86f10f766c`.
 - The earlier 7-page Word export was opened and re-exported to PDF by Microsoft
   Word 16; all required strings, the Persian refusal and reference [22] were
   present (96.8 % token overlap against the earlier 7-page PDF).

@@ -228,6 +228,22 @@ for _key, _printed in (("canonical_changes_ie", 13), ("canonical_changes_answera
     chk(f"strict B {_key} {_printed}", _printed, _changes[_key], 0)
 chk("strict B changed IE instances 16", 16, _changes["deltas"]["uar"]["changed_instances"], 0)
 chk("strict B changed answerable instances 8", 8, _changes["deltas"]["coverage"]["changed_instances"], 0)
+
+# --- mean gate score S on test instances (pooled over three seeds) -----------
+_s_by = {"refused answerable": [], "passed answerable": [], "IE": []}
+for _seed in (1, 2, 3):
+    for _line in (RES / "predictions" / f"evidence_aware_test_seed{_seed}.jsonl").open(encoding="utf-8"):
+        if not _line.strip():
+            continue
+        _row = json.loads(_line)
+        _S = _row["gate"]["S"]
+        if _row["label"] == "answerable":
+            _s_by["passed answerable" if _row["gate"]["passed"] else "refused answerable"].append(_S)
+        else:
+            _s_by["IE"].append(_S)
+chk("Mean S refused answerable 0.653", 0.653, _st.mean(_s_by["refused answerable"]))
+chk("Mean S passed answerable 0.860", 0.860, _st.mean(_s_by["passed answerable"]))
+chk("Mean S IE 0.542", 0.542, _st.mean(_s_by["IE"]))
 with open(RES / "measurement_revision_v1" / "paired_C_vs_B_strict.csv", encoding="utf-8-sig") as fh:
     _sp = [row for row in _csv.DictReader(fh) if row["definition"] == "strict_rule"]
 for _row in _sp:

@@ -29,9 +29,14 @@ branch; it does not modify `main` and does not replace the release paper.
 
 ## What the audit found
 
-The headline decision numbers reproduce from the raw prediction files: 97/97
+The headline decision numbers reproduce from the raw prediction files: 100/100
 numeric claims in the repository's checker, 127/127 printed table cells, 26/26
-live-scope checks and 73/73 independent checks. No headline number was changed.
+live-scope checks and 73/73 independent checks. One claim was corrected after
+independent review: pooled mean gate score S was 0.676/0.856/0.555 in the
+previous PDF and could not be reproduced from the released predictions; the
+archived test gate outputs give 0.653 (refused answerable), 0.860 (passed
+answerable) and 0.542 (IE). The three values are now checked by
+`verify_numbers.py`. No other headline number was changed.
 
 The scientific interpretation is bounded, not enlarged:
 
@@ -65,10 +70,12 @@ compact table/figure layout; all tables, the figure, all 22 references and every
 reported number remain). Its build has zero errors, zero overfull boxes and zero
 missing characters; the 7-page build of 13 December 2026 had seven underfull-box
 warnings and identical extracted text to its source copy (36,634 characters).
-The 6-page PDF has 34,855 extracted characters and its AI-use declaration is on
-page 6. The Word export in `paper/evidence-aware-persian-rag/` predates the
-6-page compression. Decisions and open items are recorded in
-`docs/research_decisions_2026-12-26_fa.md`.
+The current 6-page PDF has 34,862 extracted characters, sha256
+`e4b43ff8afd83e3a232df493d27aca45c8b90f7843ebeb5f4b790c86f10f766c`, and its
+AI-use declaration is on page 6. The old 7-page Word export was removed and no Word version is included; the
+PDF is the only authoritative version. Decisions, open items, the mean-S
+correction and its evidence log (`reports/mean_s_evidence_2026-12-27.txt`) are
+recorded in `docs/research_decisions_2026-12-26_fa.md`.
 
 ## Scope
 

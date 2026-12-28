@@ -11,7 +11,7 @@ annotation was produced.
 | File | Description |
 |---|---|
 | `evidence-aware-persian-rag.pdf` | 6-page IEEEtran manuscript (Letter), revision of 26 December 2026 (authoritative version) |
-| `evidence-aware-persian-rag.docx` | editable Word copy rebuilt from the final 6-page TeX source: single column, 5 tables, Fig. 1, 22 numbered references, AI-use declaration; content checked programmatically |
+| `evidence-aware-persian-rag.docx` | editable Word copy rebuilt from the final 6-page PDF by Microsoft Word PDF Reflow: two-column layout, 6 pages, 5 tables, Fig. 1, 22 numbered references, AI-use declaration; content checked programmatically |
 | `evidence-aware-persian-rag.tex` | LaTeX source of the PDF |
 | `refs.bib` | bibliography used by the source |
 | `figures/fig_risk.png` | Fig. 1 (UAR–coverage operating curve) |
@@ -66,9 +66,11 @@ annotation was produced.
   17.8 % UAR at 68.9 % coverage in Table I is the `executed, tau* frozen` row
   of Table II; rows at 70.0 % coverage are diagnostic thresholds.
 - Decisions and open items: `docs/research_decisions_2026-12-26_fa.md`.
-- No preprint has been posted. The old 7-page Word export was removed and a
-  fresh editable Word copy was rebuilt from the final 6-page TeX source
-  (`evidence-aware-persian-rag.docx`); the PDF remains the authoritative version.
+- No preprint has been posted. The old 7-page Word export was removed and the
+  editable Word copy was rebuilt from the final 6-page PDF by Microsoft Word
+  PDF Reflow (`evidence-aware-persian-rag.docx`): two-column body, 6 pages,
+  same tables, Fig. 1, references and Declaration as the PDF; the PDF remains
+  the authoritative version.
 - Mean $S$ values were corrected after independent review: the archived test
   gate outputs give pooled means 0.653 (refused answerable), 0.860 (passed
   answerable) and 0.542 (IE), replacing values that could not be reproduced from
@@ -89,10 +91,12 @@ annotation was produced.
 - Word copy checked programmatically: 5 tables (captions Table I-V), Fig. 1,
   22 numbered references, author block, Declaration of AI Use, and pooled mean
   S values 0.653/0.860/0.542; old 0.676/0.555 are absent. A Microsoft Word 16
-  export of the Word file (10 pages, single column) was inspected page by page on
-  27 December 2026; missing inline math in three captions (1/90, tau, tau*=0.75)
-  and a spurious "2-6" from a table rule in the Table II header were fixed. The
-  Word file is not a visual two-column replica of the PDF.
+  export of the Word file (6 pages, two columns) was inspected page by page on
+  28 December 2026 (5134 words, 4 native Word tables, 396,649-byte PDF export).
+  Small layout differences from the PDF remain: small-caps labels are stored as
+  uppercase text, Table III is a tabbed paragraph instead of a Word table, and
+  body/table line spacing is tightened (230 twips) to keep 6 pages.
+  sha256 `c09dc51d81cb87cae137ae710e17c274bdac7225f25bb02a0f0332abb43999c7`.
 - The 6-page PDF was built with Tectonic: zero errors, zero overfull boxes,
   zero missing characters, all seven fonts embedded (34,862 extracted
   characters). sha256 `e4b43ff8afd83e3a232df493d27aca45c8b90f7843ebeb5f4b790c86f10f766c`.
